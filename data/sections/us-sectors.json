@@ -4,8 +4,8 @@
  "title": "US sectors (GICS)",
  "page": "us-sectors",
  "kind": "funds",
- "generated_at": "2026-12-01T09:07:11Z",
- "as_of": "2026-11-27",
+ "generated_at": "2026-12-01T11:10:12Z",
+ "as_of": "2026-11-30",
  "lookbacks": [
   "1D",
   "1W",
@@ -30,54 +30,54 @@
    "hedged": false,
    "fund_name": "iShares S&P 500 Communication Sector UCITS ETF USD Acc",
    "first_close": "2018-09-27",
-   "last_close": "2026-11-27",
+   "last_close": "2026-11-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-01T09:07:11Z",
+   "last_success": "2026-12-01T11:10:12Z",
    "returns": {
     "1D": {
-     "value": 1.47,
-     "start": "2026-11-26",
+     "value": 2.11,
+     "start": "2026-11-27",
      "status": "ok"
     },
     "1W": {
-     "value": 4.59,
-     "start": "2026-11-20",
+     "value": 4.83,
+     "start": "2026-11-23",
      "status": "ok"
     },
     "1M": {
-     "value": 3.01,
-     "start": "2026-10-27",
+     "value": 9.54,
+     "start": "2026-10-30",
      "status": "ok"
     },
     "3M": {
-     "value": -0.08,
-     "start": "2026-08-27",
+     "value": -0.2,
+     "start": "2026-08-28",
      "status": "ok"
     },
     "6M": {
-     "value": -6.47,
-     "start": "2026-05-27",
+     "value": -3.14,
+     "start": "2026-05-29",
      "status": "ok"
     },
     "YTD": {
-     "value": 0.17,
+     "value": 2.28,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -1.84,
-     "start": "2025-11-27",
+     "value": 0.15,
+     "start": "2025-11-28",
      "status": "ok"
     },
     "2Y": {
-     "value": 16.26,
-     "start": "2024-11-27",
+     "value": 17.78,
+     "start": "2024-11-29",
      "status": "ok"
     },
     "5Y": {
-     "value": 58.53,
-     "start": "2021-11-26",
+     "value": 63.61,
+     "start": "2021-11-30",
      "status": "ok"
     },
     "10Y": {
@@ -85,7 +85,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 175.43,
+      "value": 181.25,
       "start": "2018-09-27"
      }
     }
@@ -102,59 +102,59 @@
    "hedged": false,
    "fund_name": "iShares S&P 500 Consumer Discretionary Sector UCITS ETF USD (Acc)",
    "first_close": "2015-12-03",
-   "last_close": "2026-11-27",
+   "last_close": "2026-11-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-01T09:07:11Z",
+   "last_success": "2026-12-01T11:10:12Z",
    "returns": {
     "1D": {
-     "value": 1.7,
-     "start": "2026-11-26",
+     "value": 0.89,
+     "start": "2026-11-27",
      "status": "ok"
     },
     "1W": {
-     "value": 4.68,
-     "start": "2026-11-20",
+     "value": 2.39,
+     "start": "2026-11-23",
      "status": "ok"
     },
     "1M": {
-     "value": 5.37,
-     "start": "2026-10-27",
+     "value": 6.91,
+     "start": "2026-10-30",
      "status": "ok"
     },
     "3M": {
-     "value": 9.69,
-     "start": "2026-08-27",
+     "value": 8.88,
+     "start": "2026-08-28",
      "status": "ok"
     },
     "6M": {
-     "value": 5.21,
-     "start": "2026-05-27",
+     "value": 6.72,
+     "start": "2026-05-29",
      "status": "ok"
     },
     "YTD": {
-     "value": 8.98,
+     "value": 9.95,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 10.4,
-     "start": "2025-11-27",
+     "value": 10.49,
+     "start": "2025-11-28",
      "status": "ok"
     },
     "2Y": {
-     "value": 9.69,
-     "start": "2024-11-27",
+     "value": 9.93,
+     "start": "2024-11-29",
      "status": "ok"
     },
     "5Y": {
-     "value": 31.89,
-     "start": "2021-11-26",
+     "value": 32.71,
+     "start": "2021-11-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 217.61,
-     "start": "2016-11-25",
+     "value": 221.88,
+     "start": "2016-11-30",
      "status": "ok"
     }
    }
@@ -170,54 +170,54 @@
    "hedged": false,
    "fund_name": "iShares S&P 500 Consumer Staples Sector UCITS ETF USD (Acc)",
    "first_close": "2017-03-22",
-   "last_close": "2026-11-27",
+   "last_close": "2026-11-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-01T09:07:11Z",
+   "last_success": "2026-12-01T11:10:12Z",
    "returns": {
     "1D": {
-     "value": 0.19,
-     "start": "2026-11-26",
+     "value": -0.64,
+     "start": "2026-11-27",
      "status": "ok"
     },
     "1W": {
-     "value": 1.23,
-     "start": "2026-11-20",
+     "value": 1.16,
+     "start": "2026-11-23",
      "status": "ok"
     },
     "1M": {
-     "value": 8.38,
-     "start": "2026-10-27",
+     "value": 4.78,
+     "start": "2026-10-30",
      "status": "ok"
     },
     "3M": {
-     "value": 18.72,
-     "start": "2026-08-27",
+     "value": 17.77,
+     "start": "2026-08-28",
      "status": "ok"
     },
     "6M": {
-     "value": 17.63,
-     "start": "2026-05-27",
+     "value": 21.03,
+     "start": "2026-05-29",
      "status": "ok"
     },
     "YTD": {
-     "value": 30.54,
+     "value": 29.71,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 27.94,
-     "start": "2025-11-27",
+     "value": 26.75,
+     "start": "2025-11-28",
      "status": "ok"
     },
     "2Y": {
-     "value": 15.99,
-     "start": "2024-11-27",
+     "value": 15.29,
+     "start": "2024-11-29",
      "status": "ok"
     },
     "5Y": {
-     "value": 58.77,
-     "start": "2021-11-26",
+     "value": 59.08,
+     "start": "2021-11-30",
      "status": "ok"
     },
     "10Y": {
@@ -225,7 +225,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 107.16,
+      "value": 105.84,
       "start": "2017-03-22"
      }
     }
@@ -242,59 +242,59 @@
    "hedged": false,
    "fund_name": "iShares S&P 500 Energy Sector UCITS ETF USD (Acc)",
    "first_close": "2015-12-03",
-   "last_close": "2026-11-27",
+   "last_close": "2026-11-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-01T09:07:11Z",
+   "last_success": "2026-12-01T11:10:12Z",
    "returns": {
     "1D": {
-     "value": 1.27,
-     "start": "2026-11-26",
+     "value": 1.58,
+     "start": "2026-11-27",
      "status": "ok"
     },
     "1W": {
-     "value": 1.47,
-     "start": "2026-11-20",
+     "value": 3.48,
+     "start": "2026-11-23",
      "status": "ok"
     },
     "1M": {
-     "value": -7.86,
-     "start": "2026-10-27",
+     "value": -8.16,
+     "start": "2026-10-30",
      "status": "ok"
     },
     "3M": {
-     "value": 7.56,
-     "start": "2026-08-27",
+     "value": 7.87,
+     "start": "2026-08-28",
      "status": "ok"
     },
     "6M": {
-     "value": 16.95,
-     "start": "2026-05-27",
+     "value": 21.19,
+     "start": "2026-05-29",
      "status": "ok"
     },
     "YTD": {
-     "value": 50.6,
+     "value": 52.98,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 50.67,
-     "start": "2025-11-27",
+     "value": 50.88,
+     "start": "2025-11-28",
      "status": "ok"
     },
     "2Y": {
-     "value": 32.17,
-     "start": "2024-11-27",
+     "value": 34.4,
+     "start": "2024-11-29",
      "status": "ok"
     },
     "5Y": {
-     "value": 173.78,
-     "start": "2021-11-26",
+     "value": 175.38,
+     "start": "2021-11-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 134.32,
-     "start": "2016-11-25",
+     "value": 132.05,
+     "start": "2016-11-30",
      "status": "ok"
     }
    }
@@ -310,59 +310,59 @@
    "hedged": false,
    "fund_name": "iShares S&P 500 Financials Sector UCITS ETF USD (Acc)",
    "first_close": "2015-12-03",
-   "last_close": "2026-11-27",
+   "last_close": "2026-11-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-01T09:07:11Z",
+   "last_success": "2026-12-01T11:10:12Z",
    "returns": {
     "1D": {
-     "value": 0.95,
-     "start": "2026-11-26",
+     "value": 0.12,
+     "start": "2026-11-27",
      "status": "ok"
     },
     "1W": {
-     "value": 3.5,
-     "start": "2026-11-20",
+     "value": 2.2,
+     "start": "2026-11-23",
      "status": "ok"
     },
     "1M": {
-     "value": 4.26,
-     "start": "2026-10-27",
+     "value": 3.13,
+     "start": "2026-10-30",
      "status": "ok"
     },
     "3M": {
-     "value": 5.24,
-     "start": "2026-08-27",
+     "value": 4.49,
+     "start": "2026-08-28",
      "status": "ok"
     },
     "6M": {
-     "value": 19.04,
-     "start": "2026-05-27",
+     "value": 18.98,
+     "start": "2026-05-29",
      "status": "ok"
     },
     "YTD": {
-     "value": 12.19,
+     "value": 12.32,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 16.0,
-     "start": "2025-11-27",
+     "value": 14.9,
+     "start": "2025-11-28",
      "status": "ok"
     },
     "2Y": {
-     "value": 10.12,
-     "start": "2024-11-27",
+     "value": 10.05,
+     "start": "2024-11-29",
      "status": "ok"
     },
     "5Y": {
-     "value": 64.89,
-     "start": "2021-11-26",
+     "value": 65.4,
+     "start": "2021-11-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 188.4,
-     "start": "2016-11-25",
+     "value": 186.08,
+     "start": "2016-11-30",
      "status": "ok"
     }
    }
@@ -378,59 +378,59 @@
    "hedged": false,
    "fund_name": "iShares S&P 500 Health Care Sector UCITS ETF USD (Acc)",
    "first_close": "2015-12-03",
-   "last_close": "2026-11-27",
+   "last_close": "2026-11-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-01T09:07:11Z",
+   "last_success": "2026-12-01T11:10:12Z",
    "returns": {
     "1D": {
-     "value": -0.16,
-     "start": "2026-11-26",
+     "value": -0.19,
+     "start": "2026-11-27",
      "status": "ok"
     },
     "1W": {
-     "value": 3.2,
-     "start": "2026-11-20",
+     "value": 1.92,
+     "start": "2026-11-23",
      "status": "ok"
     },
     "1M": {
-     "value": 4.79,
-     "start": "2026-10-27",
+     "value": 0.83,
+     "start": "2026-10-30",
      "status": "ok"
     },
     "3M": {
-     "value": 13.88,
-     "start": "2026-08-27",
+     "value": 14.1,
+     "start": "2026-08-28",
      "status": "ok"
     },
     "6M": {
-     "value": 31.72,
-     "start": "2026-05-27",
+     "value": 32.03,
+     "start": "2026-05-29",
      "status": "ok"
     },
     "YTD": {
-     "value": 28.22,
+     "value": 27.97,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 24.81,
-     "start": "2025-11-27",
+     "value": 25.4,
+     "start": "2025-11-28",
      "status": "ok"
     },
     "2Y": {
-     "value": 23.81,
-     "start": "2024-11-27",
+     "value": 23.46,
+     "start": "2024-11-29",
      "status": "ok"
     },
     "5Y": {
-     "value": 53.39,
-     "start": "2021-11-26",
+     "value": 54.77,
+     "start": "2021-11-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 195.48,
-     "start": "2016-11-25",
+     "value": 195.88,
+     "start": "2016-11-30",
      "status": "ok"
     }
    }
@@ -446,54 +446,54 @@
    "hedged": false,
    "fund_name": "iShares S&P 500 Industrials Sector UCITS ETF USD (Acc)",
    "first_close": "2017-03-22",
-   "last_close": "2026-11-27",
+   "last_close": "2026-11-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-01T09:07:11Z",
+   "last_success": "2026-12-01T11:10:12Z",
    "returns": {
     "1D": {
-     "value": 1.07,
-     "start": "2026-11-26",
+     "value": 1.39,
+     "start": "2026-11-27",
      "status": "ok"
     },
     "1W": {
-     "value": 4.2,
-     "start": "2026-11-20",
+     "value": 2.62,
+     "start": "2026-11-23",
      "status": "ok"
     },
     "1M": {
-     "value": 0.39,
-     "start": "2026-10-27",
+     "value": 1.41,
+     "start": "2026-10-30",
      "status": "ok"
     },
     "3M": {
-     "value": -1.61,
-     "start": "2026-08-27",
+     "value": 0.32,
+     "start": "2026-08-28",
      "status": "ok"
     },
     "6M": {
-     "value": 1.11,
-     "start": "2026-05-27",
+     "value": 3.41,
+     "start": "2026-05-29",
      "status": "ok"
     },
     "YTD": {
-     "value": 13.75,
+     "value": 15.33,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 15.57,
-     "start": "2025-11-27",
+     "value": 16.47,
+     "start": "2025-11-28",
      "status": "ok"
     },
     "2Y": {
-     "value": 13.53,
-     "start": "2024-11-27",
+     "value": 14.54,
+     "start": "2024-11-29",
      "status": "ok"
     },
     "5Y": {
-     "value": 76.61,
-     "start": "2021-11-26",
+     "value": 80.29,
+     "start": "2021-11-30",
      "status": "ok"
     },
     "10Y": {
@@ -501,7 +501,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 159.68,
+      "value": 163.29,
       "start": "2017-03-22"
      }
     }
@@ -518,54 +518,54 @@
    "hedged": false,
    "fund_name": "iShares S&P 500 Materials Sector UCITS ETF USD (Acc)",
    "first_close": "2017-03-22",
-   "last_close": "2026-11-27",
+   "last_close": "2026-11-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-01T09:07:11Z",
+   "last_success": "2026-12-01T11:10:12Z",
    "returns": {
     "1D": {
-     "value": 1.59,
-     "start": "2026-11-26",
+     "value": 0.43,
+     "start": "2026-11-27",
      "status": "ok"
     },
     "1W": {
-     "value": 6.35,
-     "start": "2026-11-20",
+     "value": 4.66,
+     "start": "2026-11-23",
      "status": "ok"
     },
     "1M": {
-     "value": 2.2,
-     "start": "2026-10-27",
+     "value": 1.97,
+     "start": "2026-10-30",
      "status": "ok"
     },
     "3M": {
-     "value": 3.32,
-     "start": "2026-08-27",
+     "value": 3.99,
+     "start": "2026-08-28",
      "status": "ok"
     },
     "6M": {
-     "value": 8.61,
-     "start": "2026-05-27",
+     "value": 9.47,
+     "start": "2026-05-29",
      "status": "ok"
     },
     "YTD": {
-     "value": 21.66,
+     "value": 22.19,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 25.08,
-     "start": "2025-11-27",
+     "value": 24.52,
+     "start": "2025-11-28",
      "status": "ok"
     },
     "2Y": {
-     "value": 9.31,
-     "start": "2024-11-27",
+     "value": 9.35,
+     "start": "2024-11-29",
      "status": "ok"
     },
     "5Y": {
-     "value": 35.21,
-     "start": "2021-11-26",
+     "value": 36.42,
+     "start": "2021-11-30",
      "status": "ok"
     },
     "10Y": {
@@ -573,7 +573,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 114.02,
+      "value": 114.95,
       "start": "2017-03-22"
      }
     }
@@ -590,59 +590,59 @@
    "hedged": false,
    "fund_name": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
    "first_close": "2015-12-03",
-   "last_close": "2026-11-27",
+   "last_close": "2026-11-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-01T09:07:11Z",
+   "last_success": "2026-12-01T11:10:12Z",
    "returns": {
     "1D": {
-     "value": 1.25,
-     "start": "2026-11-26",
+     "value": 2.14,
+     "start": "2026-11-27",
      "status": "ok"
     },
     "1W": {
-     "value": 4.22,
-     "start": "2026-11-20",
+     "value": -0.47,
+     "start": "2026-11-23",
      "status": "ok"
     },
     "1M": {
-     "value": -13.65,
-     "start": "2026-10-27",
+     "value": -7.37,
+     "start": "2026-10-30",
      "status": "ok"
     },
     "3M": {
-     "value": -7.93,
-     "start": "2026-08-27",
+     "value": -7.17,
+     "start": "2026-08-28",
      "status": "ok"
     },
     "6M": {
-     "value": -5.16,
-     "start": "2026-05-27",
+     "value": -6.32,
+     "start": "2026-05-29",
      "status": "ok"
     },
     "YTD": {
-     "value": 13.08,
+     "value": 15.5,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 13.17,
-     "start": "2025-11-27",
+     "value": 15.27,
+     "start": "2025-11-28",
      "status": "ok"
     },
     "2Y": {
-     "value": 30.78,
-     "start": "2024-11-27",
+     "value": 31.38,
+     "start": "2024-11-29",
      "status": "ok"
     },
     "5Y": {
-     "value": 120.25,
-     "start": "2021-11-26",
+     "value": 122.01,
+     "start": "2021-11-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 677.89,
-     "start": "2016-11-25",
+     "value": 694.55,
+     "start": "2016-11-30",
      "status": "ok"
     }
    }
@@ -658,54 +658,54 @@
    "hedged": false,
    "fund_name": "iShares S&P 500 Utilities Sector UCITS ETF USD (Acc)",
    "first_close": "2017-03-22",
-   "last_close": "2026-11-27",
+   "last_close": "2026-11-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-01T09:07:11Z",
+   "last_success": "2026-12-01T11:10:12Z",
    "returns": {
     "1D": {
-     "value": -0.47,
-     "start": "2026-11-26",
+     "value": 0.18,
+     "start": "2026-11-27",
      "status": "ok"
     },
     "1W": {
-     "value": 1.3,
-     "start": "2026-11-20",
+     "value": 0.76,
+     "start": "2026-11-23",
      "status": "ok"
     },
     "1M": {
-     "value": 4.34,
-     "start": "2026-10-27",
+     "value": 2.46,
+     "start": "2026-10-30",
      "status": "ok"
     },
     "3M": {
-     "value": 8.83,
-     "start": "2026-08-27",
+     "value": 8.33,
+     "start": "2026-08-28",
      "status": "ok"
     },
     "6M": {
-     "value": 4.07,
-     "start": "2026-05-27",
+     "value": 6.29,
+     "start": "2026-05-29",
      "status": "ok"
     },
     "YTD": {
-     "value": 11.37,
+     "value": 11.57,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 5.25,
-     "start": "2025-11-27",
+     "value": 4.77,
+     "start": "2025-11-28",
      "status": "ok"
     },
     "2Y": {
-     "value": 6.16,
-     "start": "2024-11-27",
+     "value": 6.52,
+     "start": "2024-11-29",
      "status": "ok"
     },
     "5Y": {
-     "value": 53.23,
-     "start": "2021-11-26",
+     "value": 52.31,
+     "start": "2021-11-30",
      "status": "ok"
     },
     "10Y": {
@@ -713,7 +713,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 97.25,
+      "value": 97.6,
       "start": "2017-03-22"
      }
     }
