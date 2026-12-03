@@ -1,94 +1,56 @@
 {
-  "schema_version": 1,
-  "generated_at": "2026-12-03T05:38:05Z",
-  "run": {
-    "workflow": "volatility",
-    "run_id": 47043960886,
-    "run_url": "https://github.com/vlaranjo/vasconomics-dashboard-data/actions/runs/47043960886",
-    "started_at": "2026-12-03T05:38:05Z",
-    "finished_at": "2026-12-03T05:38:33Z"
+ "schema_version": 1,
+ "generated_at": "2026-12-03T13:51:07Z",
+ "run": {
+  "workflow": "markets",
+  "run_id": 47120012740,
+  "run_url": "https://github.com/vlaranjo/vasconomics-dashboard-data/actions/runs/47120012740",
+  "started_at": "2026-12-03T13:51:07Z",
+  "finished_at": "2026-12-03T13:51:07Z"
+ },
+ "sources": {
+  "yahoo_markets": {
+   "last_attempt": "2026-12-03T13:51:07Z",
+   "last_success": "2026-12-03T13:51:07Z",
+   "ok": true,
+   "expected_cadence_hours": 24,
+   "stale": false,
+   "items_ok": 112,
+   "items_total": 112,
+   "failed": []
   },
-  "sources": {
-    "yahoo_markets": {
-      "last_attempt": "2026-12-03T05:37:00Z",
-      "last_success": "2026-12-03T05:37:00Z",
-      "ok": false,
-      "expected_cadence_hours": 24,
-      "stale": false,
-      "items_ok": 25,
-      "items_total": 112,
-      "failed": [
-        "asset-classes: kept as published, newer data not available (ACWIE.MI (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); VAGF.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); EPRA.PA (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); CMOE.MI (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); XAD1.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); PEU.PA (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01))",
-        "equity-regions: kept as published, newer data not available (ACWIE.MI (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); UBUJ.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); EUNK.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); IBCG.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); SXR1.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); EUNM.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); AASI.MI (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); ALAT.PA (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01))",
-        "equity-countries: kept as published, newer data not available (IBCF.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); LYP6.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); SXRW.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); 540J.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); IBCG.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); SAUS.MI (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); XCS6.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); QDV5.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); LBRA.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); LKOR.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); D5BI.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); IBC4.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); LTUR.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); IUSS.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); IBCJ.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); INDO.MI (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); DBX5.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01))",
-        "us-majors: kept as published, newer data not available (SXR8.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); SXRV.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); SXRU.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); ZPRR.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01))",
-        "us-factors: kept as published, newer data not available (SXR4.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); QDVI.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); QDVC.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); QDVB.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); QDVA.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); SPYD.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); MVEA.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01))",
-        "us-sectors: kept as published, newer data not available (IU5C.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); QDVK.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); 2B7D.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); QDVF.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); QDVH.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); QDVG.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); 2B7C.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); 2B7B.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); QDVE.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); 2B7A.DE (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01))",
-        "commodity-sectors: kept as published, newer data not available (AIGE.MI (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); AIGA.MI (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); EIMT.MI (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); AIGP.MI (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01); AIGS.MI (newest bar 2026-12-01, published 2026-12-02, Yahoo's last raw bar 2026-12-01))",
-        "eu-sectors/STSX.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "eu-sectors/STNX.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "eu-sectors/STZX.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "eu-sectors/STWX.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "eu-sectors/STQX.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "eu-sectors/STPX.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "eu-sectors/STKX.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "eu-sectors/STUX.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "fixed-income/SYBT.DE: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "fixed-income/VGEA.DE: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "fixed-income/IUST.DE: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "fixed-income/IBCI.AS: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "fixed-income/IGLT.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "fixed-income/SPFA.DE: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "fixed-income/IBCD.DE: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "fixed-income/IHYU.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "fixed-income/VECA.DE: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "fixed-income/IHYG.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "fixed-income/QDVP.DE: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "commodity-components/EBRT.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "commodity-components/ENGS.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "commodity-components/ECRN.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "commodity-components/EWAT.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "commodity-components/XAD1.DE: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "commodity-components/ESVR.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "commodity-components/PHPT.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "commodity-components/ECOP.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "commodity-components/ENIK.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "commodity-components/ESUG.MI: newest bar 2026-12-01 is older than the published 2026-12-02",
-        "commodity-components/ECTN.MI: newest bar 2026-12-01 is older than the published 2026-12-02"
-      ]
-    },
-    "worldperatio": {
-      "last_attempt": "2026-11-29T11:47:26Z",
-      "last_success": "2026-11-29T11:47:26Z",
-      "ok": true,
-      "expected_cadence_hours": 168,
-      "stale": false,
-      "items_ok": 34,
-      "items_total": 34,
-      "failed": []
-    },
-    "yield_curves": {
-      "last_attempt": "2026-11-28T15:51:44Z",
-      "last_success": "2026-11-28T15:51:44Z",
-      "ok": true,
-      "expected_cadence_hours": 168,
-      "stale": false,
-      "items_ok": 18,
-      "items_total": 18,
-      "failed": [],
-      "skipped": [],
-      "warnings": []
-    },
-    "volatility": {
-      "last_attempt": "2026-12-03T05:38:05Z",
-      "last_success": "2026-12-03T05:38:05Z",
-      "ok": true,
-      "expected_cadence_hours": 24,
-      "stale": false,
-      "items_ok": 4,
-      "items_total": 4,
-      "failed": []
-    }
+  "worldperatio": {
+   "last_attempt": "2026-11-29T11:47:26Z",
+   "last_success": "2026-11-29T11:47:26Z",
+   "ok": true,
+   "expected_cadence_hours": 168,
+   "stale": false,
+   "items_ok": 34,
+   "items_total": 34,
+   "failed": []
   },
-  "heartbeat": "2026-12-03T05:38:05Z"
+  "yield_curves": {
+   "last_attempt": "2026-11-28T15:51:44Z",
+   "last_success": "2026-11-28T15:51:44Z",
+   "ok": true,
+   "expected_cadence_hours": 168,
+   "stale": false,
+   "items_ok": 18,
+   "items_total": 18,
+   "failed": [],
+   "skipped": [],
+   "warnings": []
+  },
+  "volatility": {
+   "last_attempt": "2026-12-03T05:38:05Z",
+   "last_success": "2026-12-03T05:38:05Z",
+   "ok": true,
+   "expected_cadence_hours": 24,
+   "stale": false,
+   "items_ok": 4,
+   "items_total": 4,
+   "failed": []
+  }
+ },
+ "heartbeat": "2026-12-03T13:51:07Z"
 }
