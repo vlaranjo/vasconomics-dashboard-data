@@ -4,7 +4,7 @@
  "title": "US style factors",
  "page": "us-majors-factors",
  "kind": "funds",
- "generated_at": "2026-12-03T21:46:21Z",
+ "generated_at": "2026-12-04T11:13:55Z",
  "as_of": "2026-12-03",
  "lookbacks": [
   "1D",
@@ -33,7 +33,7 @@
    "last_close": "2026-12-03",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-03T21:46:21Z",
+   "last_success": "2026-12-04T11:13:55Z",
    "returns": {
     "1D": {
      "value": 0.23,
@@ -101,7 +101,7 @@
    "last_close": "2026-12-03",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-03T21:46:21Z",
+   "last_success": "2026-12-04T11:13:55Z",
    "returns": {
     "1D": {
      "value": 1.03,
@@ -169,7 +169,7 @@
    "last_close": "2026-12-03",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-03T21:46:21Z",
+   "last_success": "2026-12-04T11:13:55Z",
    "returns": {
     "1D": {
      "value": 0.32,
@@ -237,7 +237,7 @@
    "last_close": "2026-12-03",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-03T21:46:21Z",
+   "last_success": "2026-12-04T11:13:55Z",
    "returns": {
     "1D": {
      "value": 0.05,
@@ -305,7 +305,7 @@
    "last_close": "2026-12-03",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-03T21:46:21Z",
+   "last_success": "2026-12-04T11:13:55Z",
    "returns": {
     "1D": {
      "value": 2.47,
@@ -373,7 +373,7 @@
    "last_close": "2026-12-03",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-03T21:46:21Z",
+   "last_success": "2026-12-04T11:13:55Z",
    "returns": {
     "1D": {
      "value": -0.11,
@@ -441,7 +441,7 @@
    "last_close": "2026-12-03",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-03T21:46:21Z",
+   "last_success": "2026-12-04T11:13:55Z",
    "returns": {
     "1D": {
      "value": 0.42,
