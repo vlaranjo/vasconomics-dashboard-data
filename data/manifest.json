@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T19:53:57Z",
+ "generated_at": "2026-12-05T00:15:01Z",
  "status": "status.json",
  "sections": {
   "asset-classes": {
@@ -574,27 +574,27 @@
  "volatility": {
   "vix": {
    "path": "volatility/vix.json",
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "skew": {
    "path": "volatility/skew.json",
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "move": {
    "path": "volatility/move.json",
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "vx-history": {
    "path": "volatility/vx-history.json",
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "vx-term": {
    "path": "volatility/vx-term.json",
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "summary": {
    "path": "volatility/summary.json",
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   }
  },
  "momentum": {
