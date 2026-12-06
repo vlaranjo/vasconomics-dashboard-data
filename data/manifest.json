@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T19:29:52Z",
+ "generated_at": "2026-12-06T11:42:46Z",
  "status": "status.json",
  "sections": {
   "asset-classes": {
@@ -135,7 +135,7 @@
  "pe": {
   "sp-500": {
    "path": "pe/sp-500.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "S&P 500",
    "group": "Countries",
    "pages": [
@@ -146,7 +146,7 @@
   },
   "sp-500-energy": {
    "path": "pe/sp-500-energy.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "S&P 500 Energy",
    "group": "Sectors",
    "pages": [
@@ -155,7 +155,7 @@
   },
   "all-world": {
    "path": "pe/all-world.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "FTSE Global All Cap",
    "group": "Regions",
    "pages": [
@@ -164,7 +164,7 @@
   },
   "united-states": {
    "path": "pe/united-states.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "CRSP US Total Market",
    "group": "Regions",
    "pages": [
@@ -174,7 +174,7 @@
   },
   "europe": {
    "path": "pe/europe.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "FTSE Developed Europe All Cap",
    "group": "Regions",
    "pages": [
@@ -183,7 +183,7 @@
   },
   "japan": {
    "path": "pe/japan.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI Japan",
    "group": "Regions",
    "pages": [
@@ -192,7 +192,7 @@
   },
   "asia-ex-japan": {
    "path": "pe/asia-ex-japan.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI AC Asia ex Japan",
    "group": "Regions",
    "pages": [
@@ -201,7 +201,7 @@
   },
   "emerging-markets": {
    "path": "pe/emerging-markets.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI Emerging Markets",
    "group": "Regions",
    "pages": [
@@ -210,7 +210,7 @@
   },
   "latin-america": {
    "path": "pe/latin-america.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "FTSE Latin America RIC Capped",
    "group": "Regions",
    "pages": [
@@ -219,7 +219,7 @@
   },
   "united-kingdom": {
    "path": "pe/united-kingdom.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI United Kingdom",
    "group": "Countries",
    "pages": [
@@ -228,7 +228,7 @@
   },
   "switzerland": {
    "path": "pe/switzerland.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI Switzerland",
    "group": "Countries",
    "pages": [
@@ -237,7 +237,7 @@
   },
   "australia": {
    "path": "pe/australia.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI Australia",
    "group": "Countries",
    "pages": [
@@ -246,7 +246,7 @@
   },
   "china": {
    "path": "pe/china.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "FTSE China 50",
    "group": "Countries",
    "pages": [
@@ -255,7 +255,7 @@
   },
   "india": {
    "path": "pe/india.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI India",
    "group": "Countries",
    "pages": [
@@ -264,7 +264,7 @@
   },
   "brazil": {
    "path": "pe/brazil.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI Brazil",
    "group": "Countries",
    "pages": [
@@ -273,7 +273,7 @@
   },
   "south-korea": {
    "path": "pe/south-korea.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI South Korea",
    "group": "Countries",
    "pages": [
@@ -282,7 +282,7 @@
   },
   "south-africa": {
    "path": "pe/south-africa.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI South Africa",
    "group": "Countries",
    "pages": [
@@ -291,7 +291,7 @@
   },
   "mexico": {
    "path": "pe/mexico.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI Mexico",
    "group": "Countries",
    "pages": [
@@ -300,7 +300,7 @@
   },
   "turkey": {
    "path": "pe/turkey.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI Turkey",
    "group": "Countries",
    "pages": [
@@ -309,7 +309,7 @@
   },
   "poland": {
    "path": "pe/poland.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI Poland",
    "group": "Countries",
    "pages": [
@@ -318,7 +318,7 @@
   },
   "indonesia": {
    "path": "pe/indonesia.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI Indonesia",
    "group": "Countries",
    "pages": [
@@ -327,7 +327,7 @@
   },
   "taiwan": {
    "path": "pe/taiwan.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "MSCI Taiwan",
    "group": "Countries",
    "pages": [
@@ -336,7 +336,7 @@
   },
   "nasdaq-100": {
    "path": "pe/nasdaq-100.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "Nasdaq 100",
    "group": "US indices",
    "pages": [
@@ -345,7 +345,7 @@
   },
   "dow-jones": {
    "path": "pe/dow-jones.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "Dow Jones Industrial Average",
    "group": "US indices",
    "pages": [
@@ -354,7 +354,7 @@
   },
   "sp-500-information-technology": {
    "path": "pe/sp-500-information-technology.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "S&P 500 Information Technology",
    "group": "Sectors",
    "pages": [
@@ -363,7 +363,7 @@
   },
   "sp-500-real-estate": {
    "path": "pe/sp-500-real-estate.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "S&P 500 Real Estate",
    "group": "Sectors",
    "pages": [
@@ -372,7 +372,7 @@
   },
   "sp-500-consumer-discretionary": {
    "path": "pe/sp-500-consumer-discretionary.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "S&P 500 Consumer Discretionary",
    "group": "Sectors",
    "pages": [
@@ -381,7 +381,7 @@
   },
   "sp-500-consumer-staples": {
    "path": "pe/sp-500-consumer-staples.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "S&P 500 Consumer Staples",
    "group": "Sectors",
    "pages": [
@@ -390,7 +390,7 @@
   },
   "sp-500-industrials": {
    "path": "pe/sp-500-industrials.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "S&P 500 Industrials",
    "group": "Sectors",
    "pages": [
@@ -399,7 +399,7 @@
   },
   "sp-500-health-care": {
    "path": "pe/sp-500-health-care.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "S&P 500 Health Care",
    "group": "Sectors",
    "pages": [
@@ -408,7 +408,7 @@
   },
   "sp-500-materials": {
    "path": "pe/sp-500-materials.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "S&P 500 Materials",
    "group": "Sectors",
    "pages": [
@@ -417,7 +417,7 @@
   },
   "sp-500-utilities": {
    "path": "pe/sp-500-utilities.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "S&P 500 Utilities",
    "group": "Sectors",
    "pages": [
@@ -426,7 +426,7 @@
   },
   "sp-500-communication-services": {
    "path": "pe/sp-500-communication-services.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "S&P 500 Communication Services",
    "group": "Sectors",
    "pages": [
@@ -435,7 +435,7 @@
   },
   "sp-500-financials": {
    "path": "pe/sp-500-financials.json",
-   "last_point": "2026-11",
+   "last_point": "2026-12",
    "name": "S&P 500 Financials",
    "group": "Sectors",
    "pages": [
