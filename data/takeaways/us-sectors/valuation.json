@@ -1,0 +1,264 @@
+{
+ "schema_version": 1,
+ "page": "us-sectors",
+ "topic": "valuation",
+ "job": "pe",
+ "generated_at": "2026-12-08T18:29:47Z",
+ "as_of": "2026-12",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "us-sectors",
+   "cards": [
+    {
+     "id": "valuation",
+     "label": "Valuation",
+     "as_of": "2026-12",
+     "as_of_from": null,
+     "as_of_kind": "month",
+     "last_success": "2026-12-08T18:29:47Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "above",
+       "parts": [
+        {
+         "t": "Furthest above the 10-year average: "
+        },
+        {
+         "name": "S&P 500 Health Care",
+         "ref": {
+          "k": "pe",
+          "slug": "sp-500-health-care"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "31.4",
+         "value": 31.3668,
+         "src": {
+          "k": "pe",
+          "slug": "sp-500-health-care"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "+39.6%",
+         "value": 39.6,
+         "src": {
+          "k": "pct",
+          "slug": "sp-500-health-care"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "S&P 500 Consumer Staples",
+         "ref": {
+          "k": "pe",
+          "slug": "sp-500-consumer-staples"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "26.0",
+         "value": 25.985,
+         "src": {
+          "k": "pe",
+          "slug": "sp-500-consumer-staples"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "+21.6%",
+         "value": 21.6,
+         "src": {
+          "k": "pct",
+          "slug": "sp-500-consumer-staples"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Furthest above the 10-year average: S&P 500 Health Care 31.4 (+39.6%), S&P 500 Consumer Staples 26.0 (+21.6%)."
+      },
+      {
+       "key": "below",
+       "parts": [
+        {
+         "t": "Furthest below the 10-year average: "
+        },
+        {
+         "name": "S&P 500 Energy",
+         "ref": {
+          "k": "pe",
+          "slug": "sp-500-energy"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "13.7",
+         "value": 13.6599,
+         "src": {
+          "k": "pe",
+          "slug": "sp-500-energy"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "−23.2%",
+         "value": -23.2,
+         "src": {
+          "k": "pct",
+          "slug": "sp-500-energy"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "S&P 500 Real Estate",
+         "ref": {
+          "k": "pe",
+          "slug": "sp-500-real-estate"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "30.3",
+         "value": 30.2513,
+         "src": {
+          "k": "pe",
+          "slug": "sp-500-real-estate"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "−20.3%",
+         "value": -20.3,
+         "src": {
+          "k": "pct",
+          "slug": "sp-500-real-estate"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Furthest below the 10-year average: S&P 500 Energy 13.7 (−23.2%), S&P 500 Real Estate 30.3 (−20.3%)."
+      }
+     ],
+     "notes": [
+      {
+       "key": "basis",
+       "parts": [
+        {
+         "t": "Current P/E against the 10-year average P/E. December 2026 is the current month, so its value is provisional, as on the chart."
+        }
+       ],
+       "text": "Current P/E against the 10-year average P/E. December 2026 is the current month, so its value is provisional, as on the chart."
+      }
+     ],
+     "facts": {
+      "month": "2026-12",
+      "provisional": true,
+      "above": [
+       {
+        "id": "sp-500-health-care",
+        "label": "S&P 500 Health Care",
+        "pe": 31.3668,
+        "avg_10y": 22.4676,
+        "pct": 39.6,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "sp-500-health-care"
+        }
+       },
+       {
+        "id": "sp-500-consumer-staples",
+        "label": "S&P 500 Consumer Staples",
+        "pe": 25.985,
+        "avg_10y": 21.3662,
+        "pct": 21.6,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "sp-500-consumer-staples"
+        }
+       }
+      ],
+      "below": [
+       {
+        "id": "sp-500-energy",
+        "label": "S&P 500 Energy",
+        "pe": 13.6599,
+        "avg_10y": 17.7965,
+        "pct": -23.2,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "sp-500-energy"
+        }
+       },
+       {
+        "id": "sp-500-real-estate",
+        "label": "S&P 500 Real Estate",
+        "pe": 30.2513,
+        "avg_10y": 37.9616,
+        "pct": -20.3,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "sp-500-real-estate"
+        }
+       }
+      ],
+      "n": 12,
+      "excluded": []
+     }
+    }
+   ]
+  }
+ ]
+}

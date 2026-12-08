@@ -4,15 +4,15 @@
  "name": "MSCI South Korea",
  "source": "worldperatio.com",
  "source_url": "https://worldperatio.com/area/south-korea/",
- "fetched_at": "2026-12-06T11:42:46Z",
- "last_success": "2026-12-06T11:42:46Z",
+ "fetched_at": "2026-12-08T18:29:47Z",
+ "last_success": "2026-12-08T18:29:47Z",
  "stale": false,
  "stale_reason": null,
  "frequency": "monthly",
- "last_point": "2026-12",
- "n_points": 385,
- "avg_10y": 10.85,
- "avg_full": 10.22,
+ "last_point": "2026-11",
+ "n_points": 384,
+ "avg_10y": 10.88,
+ "avg_full": 10.23,
  "series": [
   [
    "1994-12",
@@ -1549,10 +1549,6 @@
   [
    "2026-11",
    10.9453
-  ],
-  [
-   "2026-12",
-   6.77
   ]
  ]
 }

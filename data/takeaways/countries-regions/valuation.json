@@ -1,0 +1,516 @@
+{
+ "schema_version": 1,
+ "page": "countries-regions",
+ "topic": "valuation",
+ "job": "pe",
+ "generated_at": "2026-12-08T18:29:47Z",
+ "as_of": "2026-12",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "equity-regions",
+   "cards": [
+    {
+     "id": "valuation",
+     "label": "Valuation",
+     "as_of": "2026-12",
+     "as_of_from": null,
+     "as_of_kind": "month",
+     "last_success": "2026-12-08T18:29:47Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "above",
+       "parts": [
+        {
+         "t": "Furthest above the 10-year average: "
+        },
+        {
+         "name": "FTSE Developed Europe All Cap",
+         "ref": {
+          "k": "pe",
+          "slug": "europe"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "17.5",
+         "value": 17.5134,
+         "src": {
+          "k": "pe",
+          "slug": "europe"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "+22.9%",
+         "value": 22.9,
+         "src": {
+          "k": "pct",
+          "slug": "europe"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "FTSE Global All Cap",
+         "ref": {
+          "k": "pe",
+          "slug": "all-world"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "20.4",
+         "value": 20.4128,
+         "src": {
+          "k": "pe",
+          "slug": "all-world"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "+15.2%",
+         "value": 15.2,
+         "src": {
+          "k": "pct",
+          "slug": "all-world"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Furthest above the 10-year average: FTSE Developed Europe All Cap 17.5 (+22.9%), FTSE Global All Cap 20.4 (+15.2%)."
+      },
+      {
+       "key": "below",
+       "parts": [
+        {
+         "t": "Furthest below the 10-year average: "
+        },
+        {
+         "name": "MSCI AC Asia ex Japan",
+         "ref": {
+          "k": "pe",
+          "slug": "asia-ex-japan"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "12.0",
+         "value": 11.9838,
+         "src": {
+          "k": "pe",
+          "slug": "asia-ex-japan"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "−18.0%",
+         "value": -18.0,
+         "src": {
+          "k": "pct",
+          "slug": "asia-ex-japan"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "FTSE Latin America RIC Capped",
+         "ref": {
+          "k": "pe",
+          "slug": "latin-america"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "9.8",
+         "value": 9.7584,
+         "src": {
+          "k": "pe",
+          "slug": "latin-america"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "−9.9%",
+         "value": -9.9,
+         "src": {
+          "k": "pct",
+          "slug": "latin-america"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Furthest below the 10-year average: MSCI AC Asia ex Japan 12.0 (−18.0%), FTSE Latin America RIC Capped 9.8 (−9.9%)."
+      }
+     ],
+     "notes": [
+      {
+       "key": "basis",
+       "parts": [
+        {
+         "t": "Current P/E against the 10-year average P/E. December 2026 is the current month, so its value is provisional, as on the chart."
+        }
+       ],
+       "text": "Current P/E against the 10-year average P/E. December 2026 is the current month, so its value is provisional, as on the chart."
+      }
+     ],
+     "facts": {
+      "month": "2026-12",
+      "provisional": true,
+      "above": [
+       {
+        "id": "europe",
+        "label": "FTSE Developed Europe All Cap",
+        "pe": 17.5134,
+        "avg_10y": 14.2446,
+        "pct": 22.9,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "europe"
+        }
+       },
+       {
+        "id": "all-world",
+        "label": "FTSE Global All Cap",
+        "pe": 20.4128,
+        "avg_10y": 17.721,
+        "pct": 15.2,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "all-world"
+        }
+       }
+      ],
+      "below": [
+       {
+        "id": "asia-ex-japan",
+        "label": "MSCI AC Asia ex Japan",
+        "pe": 11.9838,
+        "avg_10y": 14.6071,
+        "pct": -18.0,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "asia-ex-japan"
+        }
+       },
+       {
+        "id": "latin-america",
+        "label": "FTSE Latin America RIC Capped",
+        "pe": 9.7584,
+        "avg_10y": 10.8323,
+        "pct": -9.9,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "latin-america"
+        }
+       }
+      ],
+      "n": 7,
+      "excluded": []
+     }
+    }
+   ]
+  },
+  {
+   "section": "equity-countries",
+   "cards": [
+    {
+     "id": "valuation",
+     "label": "Valuation",
+     "as_of": "2026-12",
+     "as_of_from": null,
+     "as_of_kind": "month",
+     "last_success": "2026-12-08T18:29:47Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "above",
+       "parts": [
+        {
+         "t": "Furthest above the 10-year average: "
+        },
+        {
+         "name": "MSCI Taiwan",
+         "ref": {
+          "k": "pe",
+          "slug": "taiwan"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "27.8",
+         "value": 27.8007,
+         "src": {
+          "k": "pe",
+          "slug": "taiwan"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "+72.0%",
+         "value": 72.0,
+         "src": {
+          "k": "pct",
+          "slug": "taiwan"
+         },
+         "tone": null
+        },
+        {
+         "t": ", Nov 2026)"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "MSCI Switzerland",
+         "ref": {
+          "k": "pe",
+          "slug": "switzerland"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "26.8",
+         "value": 26.8076,
+         "src": {
+          "k": "pe",
+          "slug": "switzerland"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "+40.1%",
+         "value": 40.1,
+         "src": {
+          "k": "pct",
+          "slug": "switzerland"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Furthest above the 10-year average: MSCI Taiwan 27.8 (+72.0%, Nov 2026), MSCI Switzerland 26.8 (+40.1%)."
+      },
+      {
+       "key": "below",
+       "parts": [
+        {
+         "t": "Furthest below the 10-year average: "
+        },
+        {
+         "name": "MSCI Indonesia",
+         "ref": {
+          "k": "pe",
+          "slug": "indonesia"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "8.0",
+         "value": 8.0469,
+         "src": {
+          "k": "pe",
+          "slug": "indonesia"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "−40.6%",
+         "value": -40.6,
+         "src": {
+          "k": "pct",
+          "slug": "indonesia"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "FTSE China 50",
+         "ref": {
+          "k": "pe",
+          "slug": "china"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "9.6",
+         "value": 9.5764,
+         "src": {
+          "k": "pe",
+          "slug": "china"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "−14.6%",
+         "value": -14.6,
+         "src": {
+          "k": "pct",
+          "slug": "china"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Furthest below the 10-year average: MSCI Indonesia 8.0 (−40.6%), FTSE China 50 9.6 (−14.6%)."
+      }
+     ],
+     "notes": [
+      {
+       "key": "basis",
+       "parts": [
+        {
+         "t": "Current P/E against the 10-year average P/E. December 2026 is the current month, so its value is provisional, as on the chart."
+        }
+       ],
+       "text": "Current P/E against the 10-year average P/E. December 2026 is the current month, so its value is provisional, as on the chart."
+      }
+     ],
+     "facts": {
+      "month": "2026-12",
+      "provisional": true,
+      "above": [
+       {
+        "id": "taiwan",
+        "label": "MSCI Taiwan",
+        "pe": 27.8007,
+        "avg_10y": 16.1604,
+        "pct": 72.0,
+        "month": "2026-11",
+        "ref": {
+         "k": "pe",
+         "slug": "taiwan"
+        }
+       },
+       {
+        "id": "switzerland",
+        "label": "MSCI Switzerland",
+        "pe": 26.8076,
+        "avg_10y": 19.1303,
+        "pct": 40.1,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "switzerland"
+        }
+       }
+      ],
+      "below": [
+       {
+        "id": "indonesia",
+        "label": "MSCI Indonesia",
+        "pe": 8.0469,
+        "avg_10y": 13.5559,
+        "pct": -40.6,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "indonesia"
+        }
+       },
+       {
+        "id": "china",
+        "label": "FTSE China 50",
+        "pe": 9.5764,
+        "avg_10y": 11.2118,
+        "pct": -14.6,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "china"
+        }
+       }
+      ],
+      "n": 14,
+      "excluded": []
+     }
+    }
+   ]
+  }
+ ]
+}

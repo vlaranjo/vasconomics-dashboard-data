@@ -1,0 +1,264 @@
+{
+ "schema_version": 1,
+ "page": "us-majors-factors",
+ "topic": "valuation",
+ "job": "pe",
+ "generated_at": "2026-12-08T18:29:47Z",
+ "as_of": "2026-12",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "us-majors",
+   "cards": [
+    {
+     "id": "valuation",
+     "label": "Valuation",
+     "as_of": "2026-12",
+     "as_of_from": null,
+     "as_of_kind": "month",
+     "last_success": "2026-12-08T18:29:47Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "above",
+       "parts": [
+        {
+         "t": "Furthest above the 10-year average: "
+        },
+        {
+         "name": "CRSP US Total Market",
+         "ref": {
+          "k": "pe",
+          "slug": "united-states"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "24.0",
+         "value": 23.9597,
+         "src": {
+          "k": "pe",
+          "slug": "united-states"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "+14.5%",
+         "value": 14.5,
+         "src": {
+          "k": "pct",
+          "slug": "united-states"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "S&P 500",
+         "ref": {
+          "k": "pe",
+          "slug": "sp-500"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "22.1",
+         "value": 22.0957,
+         "src": {
+          "k": "pe",
+          "slug": "sp-500"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "+5.6%",
+         "value": 5.6,
+         "src": {
+          "k": "pct",
+          "slug": "sp-500"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Furthest above the 10-year average: CRSP US Total Market 24.0 (+14.5%), S&P 500 22.1 (+5.6%)."
+      },
+      {
+       "key": "below",
+       "parts": [
+        {
+         "t": "Furthest below the 10-year average: "
+        },
+        {
+         "name": "Nasdaq 100",
+         "ref": {
+          "k": "pe",
+          "slug": "nasdaq-100"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "24.6",
+         "value": 24.5587,
+         "src": {
+          "k": "pe",
+          "slug": "nasdaq-100"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "−11.1%",
+         "value": -11.1,
+         "src": {
+          "k": "pct",
+          "slug": "nasdaq-100"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Dow Jones Industrial Average",
+         "ref": {
+          "k": "pe",
+          "slug": "dow-jones"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "19.6",
+         "value": 19.6152,
+         "src": {
+          "k": "pe",
+          "slug": "dow-jones"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "−7.2%",
+         "value": -7.2,
+         "src": {
+          "k": "pct",
+          "slug": "dow-jones"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Furthest below the 10-year average: Nasdaq 100 24.6 (−11.1%), Dow Jones Industrial Average 19.6 (−7.2%)."
+      }
+     ],
+     "notes": [
+      {
+       "key": "basis",
+       "parts": [
+        {
+         "t": "Current P/E against the 10-year average P/E. December 2026 is the current month, so its value is provisional, as on the chart."
+        }
+       ],
+       "text": "Current P/E against the 10-year average P/E. December 2026 is the current month, so its value is provisional, as on the chart."
+      }
+     ],
+     "facts": {
+      "month": "2026-12",
+      "provisional": true,
+      "above": [
+       {
+        "id": "united-states",
+        "label": "CRSP US Total Market",
+        "pe": 23.9597,
+        "avg_10y": 20.9204,
+        "pct": 14.5,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "united-states"
+        }
+       },
+       {
+        "id": "sp-500",
+        "label": "S&P 500",
+        "pe": 22.0957,
+        "avg_10y": 20.9297,
+        "pct": 5.6,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "sp-500"
+        }
+       }
+      ],
+      "below": [
+       {
+        "id": "nasdaq-100",
+        "label": "Nasdaq 100",
+        "pe": 24.5587,
+        "avg_10y": 27.6147,
+        "pct": -11.1,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "nasdaq-100"
+        }
+       },
+       {
+        "id": "dow-jones",
+        "label": "Dow Jones Industrial Average",
+        "pe": 19.6152,
+        "avg_10y": 21.135,
+        "pct": -7.2,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "dow-jones"
+        }
+       }
+      ],
+      "n": 4,
+      "excluded": []
+     }
+    }
+   ]
+  }
+ ]
+}

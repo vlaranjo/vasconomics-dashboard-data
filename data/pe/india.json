@@ -4,8 +4,8 @@
  "name": "MSCI India",
  "source": "worldperatio.com",
  "source_url": "https://worldperatio.com/area/india",
- "fetched_at": "2026-12-06T11:42:46Z",
- "last_success": "2026-12-06T11:42:46Z",
+ "fetched_at": "2026-12-08T18:29:47Z",
+ "last_success": "2026-12-08T18:29:47Z",
  "stale": false,
  "stale_reason": null,
  "frequency": "monthly",
@@ -1552,7 +1552,7 @@
   ],
   [
    "2026-12",
-   22.83
+   23.0709
   ]
  ]
 }
