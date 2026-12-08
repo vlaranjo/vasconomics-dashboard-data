@@ -4,8 +4,8 @@
  "title": "Asset classes",
  "page": "asset-classes",
  "kind": "funds",
- "generated_at": "2026-12-08T07:51:52Z",
- "as_of": "2026-12-04",
+ "generated_at": "2026-12-08T17:11:53Z",
+ "as_of": "2026-12-08",
  "lookbacks": [
   "1D",
   "1W",
@@ -30,59 +30,59 @@
    "hedged": true,
    "fund_name": "UBS MSCI ACWI SF UCITS ETF hEUR acc",
    "first_close": "2016-01-13",
-   "last_close": "2026-12-04",
+   "last_close": "2026-12-08",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T07:51:52Z",
+   "last_success": "2026-12-08T17:11:53Z",
    "returns": {
     "1D": {
-     "value": -0.98,
-     "start": "2026-12-03",
+     "value": -0.02,
+     "start": "2026-12-07",
      "status": "ok"
     },
     "1W": {
-     "value": 1.41,
-     "start": "2026-11-27",
+     "value": -1.96,
+     "start": "2026-12-01",
      "status": "ok"
     },
     "1M": {
-     "value": -3.15,
-     "start": "2026-11-04",
+     "value": -1.44,
+     "start": "2026-11-06",
      "status": "ok"
     },
     "3M": {
-     "value": -4.46,
-     "start": "2026-09-04",
+     "value": -5.7,
+     "start": "2026-09-08",
      "status": "ok"
     },
     "6M": {
-     "value": -2.51,
-     "start": "2026-06-04",
+     "value": -2.06,
+     "start": "2026-06-08",
      "status": "ok"
     },
     "YTD": {
-     "value": 8.1,
+     "value": 6.6,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 9.25,
-     "start": "2025-12-04",
+     "value": 7.72,
+     "start": "2025-12-08",
      "status": "ok"
     },
     "2Y": {
-     "value": 23.6,
-     "start": "2024-12-04",
+     "value": 21.64,
+     "start": "2024-12-06",
      "status": "ok"
     },
     "5Y": {
-     "value": 55.08,
-     "start": "2021-12-03",
+     "value": 48.15,
+     "start": "2021-12-08",
      "status": "ok"
     },
     "10Y": {
-     "value": 168.9,
-     "start": "2016-12-02",
+     "value": 162.14,
+     "start": "2016-12-07",
      "status": "ok"
     }
    }
@@ -98,54 +98,54 @@
    "hedged": true,
    "fund_name": "Vanguard Global Aggregate Bond UCITS ETF EUR Hedged Accumulation",
    "first_close": "2019-06-18",
-   "last_close": "2026-12-04",
+   "last_close": "2026-12-08",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T07:51:52Z",
+   "last_success": "2026-12-08T17:11:53Z",
    "returns": {
     "1D": {
-     "value": 0.33,
-     "start": "2026-12-03",
+     "value": 0.17,
+     "start": "2026-12-07",
      "status": "ok"
     },
     "1W": {
-     "value": -0.12,
-     "start": "2026-11-27",
+     "value": 0.48,
+     "start": "2026-12-01",
      "status": "ok"
     },
     "1M": {
-     "value": -0.04,
-     "start": "2026-11-04",
+     "value": -0.07,
+     "start": "2026-11-06",
      "status": "ok"
     },
     "3M": {
-     "value": -0.13,
-     "start": "2026-09-04",
+     "value": 0.14,
+     "start": "2026-09-08",
      "status": "ok"
     },
     "6M": {
-     "value": -1.02,
-     "start": "2026-06-04",
+     "value": -0.4,
+     "start": "2026-06-08",
      "status": "ok"
     },
     "YTD": {
-     "value": -1.69,
+     "value": -1.46,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -1.52,
-     "start": "2025-12-04",
+     "value": -0.89,
+     "start": "2025-12-08",
      "status": "ok"
     },
     "2Y": {
-     "value": -0.12,
-     "start": "2024-12-04",
+     "value": 0.17,
+     "start": "2024-12-06",
      "status": "ok"
     },
     "5Y": {
-     "value": -9.7,
-     "start": "2021-12-03",
+     "value": -9.08,
+     "start": "2021-12-08",
      "status": "ok"
     },
     "10Y": {
@@ -153,7 +153,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": -6.23,
+      "value": -6.0,
       "start": "2019-06-18"
      }
     }
@@ -170,59 +170,59 @@
    "hedged": false,
    "fund_name": "Amundi FTSE EPRA NAREIT Global UCITS ETF DR",
    "first_close": "2016-11-11",
-   "last_close": "2026-12-04",
+   "last_close": "2026-12-08",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T07:51:52Z",
+   "last_success": "2026-12-08T17:11:53Z",
    "returns": {
     "1D": {
-     "value": 0.49,
-     "start": "2026-12-03",
+     "value": -0.5,
+     "start": "2026-12-07",
      "status": "ok"
     },
     "1W": {
-     "value": 1.23,
-     "start": "2026-11-27",
+     "value": 0.59,
+     "start": "2026-12-01",
      "status": "ok"
     },
     "1M": {
-     "value": 2.57,
-     "start": "2026-11-04",
+     "value": 1.52,
+     "start": "2026-11-06",
      "status": "ok"
     },
     "3M": {
-     "value": 5.59,
-     "start": "2026-09-04",
+     "value": 5.01,
+     "start": "2026-09-08",
      "status": "ok"
     },
     "6M": {
-     "value": 7.64,
-     "start": "2026-06-04",
+     "value": 5.93,
+     "start": "2026-06-08",
      "status": "ok"
     },
     "YTD": {
-     "value": 16.29,
+     "value": 15.21,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": 15.62,
-     "start": "2025-12-04",
+     "value": 15.08,
+     "start": "2025-12-08",
      "status": "ok"
     },
     "2Y": {
-     "value": 8.3,
-     "start": "2024-12-04",
+     "value": 8.56,
+     "start": "2024-12-06",
      "status": "ok"
     },
     "5Y": {
-     "value": 7.77,
-     "start": "2021-12-03",
+     "value": 3.95,
+     "start": "2021-12-08",
      "status": "ok"
     },
     "10Y": {
-     "value": 43.63,
-     "start": "2016-12-02",
+     "value": 38.04,
+     "start": "2016-12-08",
      "status": "ok"
     }
    }
@@ -238,54 +238,54 @@
    "hedged": true,
    "fund_name": "Invesco Bloomberg Commodity UCITS ETF EUR Hedged",
    "first_close": "2018-08-17",
-   "last_close": "2026-12-04",
+   "last_close": "2026-12-08",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T07:51:52Z",
+   "last_success": "2026-12-08T17:11:53Z",
    "returns": {
     "1D": {
-     "value": -1.35,
-     "start": "2026-12-03",
+     "value": 0.02,
+     "start": "2026-12-07",
      "status": "ok"
     },
     "1W": {
-     "value": -0.02,
-     "start": "2026-11-27",
+     "value": -1.99,
+     "start": "2026-12-01",
      "status": "ok"
     },
     "1M": {
-     "value": -4.81,
-     "start": "2026-11-04",
+     "value": -5.05,
+     "start": "2026-11-06",
      "status": "ok"
     },
     "3M": {
-     "value": -9.7,
-     "start": "2026-09-04",
+     "value": -10.78,
+     "start": "2026-09-08",
      "status": "ok"
     },
     "6M": {
-     "value": -4.29,
-     "start": "2026-06-04",
+     "value": -3.13,
+     "start": "2026-06-08",
      "status": "ok"
     },
     "YTD": {
-     "value": 16.72,
+     "value": 16.01,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 17.85,
-     "start": "2025-12-04",
+     "value": 17.6,
+     "start": "2025-12-08",
      "status": "ok"
     },
     "2Y": {
-     "value": 36.57,
-     "start": "2024-12-04",
+     "value": 35.35,
+     "start": "2024-12-06",
      "status": "ok"
     },
     "5Y": {
-     "value": 43.08,
-     "start": "2021-12-03",
+     "value": 40.72,
+     "start": "2021-12-08",
      "status": "ok"
     },
     "10Y": {
@@ -293,7 +293,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 58.88,
+      "value": 57.91,
       "start": "2018-08-17"
      }
     }
@@ -311,59 +311,59 @@
    "fund_name": "Xtrackers Physical Gold EUR Hedged ETC",
    "etc": true,
    "first_close": "2010-06-15",
-   "last_close": "2026-12-04",
+   "last_close": "2026-12-08",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T07:51:52Z",
+   "last_success": "2026-12-08T17:11:53Z",
    "returns": {
     "1D": {
-     "value": 0.13,
-     "start": "2026-12-03",
+     "value": 0.52,
+     "start": "2026-12-07",
      "status": "ok"
     },
     "1W": {
-     "value": 3.36,
-     "start": "2026-11-27",
+     "value": 4.75,
+     "start": "2026-12-01",
      "status": "ok"
     },
     "1M": {
-     "value": -7.45,
-     "start": "2026-11-04",
+     "value": -7.17,
+     "start": "2026-11-06",
      "status": "ok"
     },
     "3M": {
-     "value": -16.04,
-     "start": "2026-09-04",
+     "value": -14.79,
+     "start": "2026-09-08",
      "status": "ok"
     },
     "6M": {
-     "value": -17.23,
-     "start": "2026-06-04",
+     "value": -13.97,
+     "start": "2026-06-08",
      "status": "ok"
     },
     "YTD": {
-     "value": -17.17,
+     "value": -16.64,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -13.64,
-     "start": "2025-12-04",
+     "value": -12.68,
+     "start": "2025-12-08",
      "status": "ok"
     },
     "2Y": {
-     "value": 32.88,
-     "start": "2024-12-04",
+     "value": 34.33,
+     "start": "2024-12-06",
      "status": "ok"
     },
     "5Y": {
-     "value": 83.01,
-     "start": "2021-12-03",
+     "value": 83.49,
+     "start": "2021-12-08",
      "status": "ok"
     },
     "10Y": {
-     "value": 139.66,
-     "start": "2016-12-02",
+     "value": 141.56,
+     "start": "2016-12-08",
      "status": "ok"
     }
    }
@@ -379,59 +379,59 @@
    "hedged": false,
    "fund_name": "Invesco Euro Cash 3 Months UCITS ETF Acc",
    "first_close": "2008-10-14",
-   "last_close": "2026-12-04",
+   "last_close": "2026-12-08",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T07:51:52Z",
+   "last_success": "2026-12-08T17:11:53Z",
    "returns": {
     "1D": {
-     "value": 0.02,
-     "start": "2026-12-03",
+     "value": 0.0,
+     "start": "2026-12-07",
      "status": "ok"
     },
     "1W": {
-     "value": 0.08,
-     "start": "2026-11-27",
+     "value": 0.05,
+     "start": "2026-12-01",
      "status": "ok"
     },
     "1M": {
-     "value": 0.21,
-     "start": "2026-11-04",
+     "value": 0.22,
+     "start": "2026-11-06",
      "status": "ok"
     },
     "3M": {
      "value": 0.63,
-     "start": "2026-09-04",
+     "start": "2026-09-08",
      "status": "ok"
     },
     "6M": {
-     "value": 1.18,
-     "start": "2026-06-04",
+     "value": 1.19,
+     "start": "2026-06-08",
      "status": "ok"
     },
     "YTD": {
-     "value": 2.1,
+     "value": 2.12,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
      "value": 2.19,
-     "start": "2025-12-04",
+     "start": "2025-12-08",
      "status": "ok"
     },
     "2Y": {
-     "value": 4.48,
-     "start": "2024-12-04",
+     "value": 4.5,
+     "start": "2024-12-06",
      "status": "ok"
     },
     "5Y": {
-     "value": 10.54,
-     "start": "2021-12-03",
+     "value": 10.58,
+     "start": "2021-12-08",
      "status": "ok"
     },
     "10Y": {
-     "value": 7.02,
-     "start": "2016-12-02",
+     "value": 7.04,
+     "start": "2016-12-07",
      "status": "ok"
     }
    }
