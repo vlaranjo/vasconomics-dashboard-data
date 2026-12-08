@@ -44,6 +44,11 @@ def main(argv=None) -> int:
     print(f"published: {res['ok']} index file(s) fresh")
     for f in res["failed"]:
         print(f"  kept previous / failed: {f}")
+    for h in res.get("held_back", []):
+        print(f"  held back: {h['slug']} {h['month']} {h['value']} against {h['reference']} in {h['reference_month']} "
+              f"({h['change_pct']:+.1f}%, {h['kind']})")
+    for o in res.get("takeaways", []):
+        print(f"  takeaways: {o}")
     return 0
 
 

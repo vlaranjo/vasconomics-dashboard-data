@@ -37,6 +37,9 @@ OWN = {"markets": ({"sections", "history", "indicators", "momentum"}, "yahoo_mar
        # a run that finds the same figures commits nothing.
        "characteristics": ({"characteristics"}, "fund_issuers", {"last_success"})}
 SHARED = ("data/manifest.json", "data/status.json")
+# takeaway topic -> the job that writes it (kept equal to dashjobs.takeaways.TOPIC_JOB; tests/test_takeaways.py checks it). Copied,
+# not imported: this script must run without the job packages' dependencies.
+TAKEAWAY_JOB = {"momentum": "markets", "performance": "markets", "technicals": "markets", "valuation": "pe", "yield-curve": "yields"}
 
 
 def git(*args: str, check: bool = True, cwd=None, text: bool = True) -> subprocess.CompletedProcess:
@@ -95,6 +98,12 @@ def merge_shared(path: str, job: str, theirs: bytes, mine: bytes) -> bytes:
         for b in blocks:
             if b in m:
                 t[b] = m[b]
+        # Takeaways (8 Dec 2026): one block shared by three jobs (markets, pe, yields), so it is merged entry by entry: this job's
+        # entries (by topic) are mine, every other entry stays the remote's. Replacing the whole block would drop the other jobs'.
+        if job in set(TAKEAWAY_JOB.values()) and ("takeaways" in m or "takeaways" in t):
+            theirs = {k: v for k, v in (t.get("takeaways") or {}).items() if TAKEAWAY_JOB.get(v.get("topic")) != job}
+            mine = {k: v for k, v in (m.get("takeaways") or {}).items() if TAKEAWAY_JOB.get(v.get("topic")) == job}
+            t["takeaways"] = theirs | mine
         t["generated_at"] = max(t.get("generated_at", ""), m.get("generated_at", ""))
     else:
         t.setdefault("sources", {})

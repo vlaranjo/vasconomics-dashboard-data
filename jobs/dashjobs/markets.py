@@ -6,7 +6,7 @@ import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import history, lookback, momentum, publish, status, validate
+from . import history, lookback, momentum, publish, status, takeaways, validate
 
 
 class OlderData(ValueError):
@@ -350,7 +350,17 @@ def run(cfg: dict, fetch, *, today: date, now: datetime | None = None, data_dir,
             sleep=sleep, delay=delay, waited=waited_once)
         files.update(files_m)
 
-    any_stale = any(r["stale"] for k, s in files.items() if k.startswith("sections/") for r in s["rows"])
+    manifest = publish.merge_manifest(
+        prev_manifest, generated_at=now_iso,
+        updates={"sections": sections_meta, "history": history_meta, "indicators": indicators_meta, "momentum": momentum_meta},
+        keep={"sections": {x["id"] for x in cfg["sections"]}, "history": {x["id"] for x in cfg["sections"]},
+              "indicators": {x["id"] for x in cfg["sections"] if x.get("indicators")},
+              "momentum": {c["id"] for c in (cfg.get("momentum") or {}).get("charts", [])}})
+    # ---- Takeaways (8 Dec 2026): momentum, performance and technicals of every page, from the files exactly as published below.
+    # A file that fails its check is not published (the previous one stays, marked stale); it never blocks the run.
+    takeaway_notes = takeaways.run_for_job("markets", lambda read: takeaways.markets_docs(cfg, read, now_iso), files=files, data_dir=data_dir,
+                                           prev_manifest=prev_manifest, universe=cfg, manifest=manifest)
+
     if n_fresh:
         last_success = now_iso
     finished = datetime.now(timezone.utc) if now is None else now
@@ -360,15 +370,9 @@ def run(cfg: dict, fetch, *, today: date, now: datetime | None = None, data_dir,
         status.source_block(now=now, last_success=last_success, items_ok=n_fresh, items_total=n_total,
                             failed=failed + [f"{t}: missing" for t in missing]
                             + [f"{sid}: kept as published, newer data not available ({'; '.join(k['tickers'])})" for sid, k in kept_sections.items()]
-                            + older_rows + too_old + momentum_notes,
+                            + older_rows + too_old + momentum_notes + takeaway_notes,
                             cadence_hours=24, stale=bool(failed or missing)),
         status.run_info(workflow, started, finished, env), now)
-    manifest = publish.merge_manifest(
-        prev_manifest, generated_at=now_iso,
-        updates={"sections": sections_meta, "history": history_meta, "indicators": indicators_meta, "momentum": momentum_meta},
-        keep={"sections": {x["id"] for x in cfg["sections"]}, "history": {x["id"] for x in cfg["sections"]},
-              "indicators": {x["id"] for x in cfg["sections"] if x.get("indicators")},
-              "momentum": {c["id"] for c in (cfg.get("momentum") or {}).get("charts", [])}})
     files["status.json"] = st
     validate.validate_status(st)
     validate.validate_manifest(manifest, universe=cfg)
@@ -378,5 +382,5 @@ def run(cfg: dict, fetch, *, today: date, now: datetime | None = None, data_dir,
     validate.validate_manifest_files(out_dir, manifest)
     publish.atomic_swap(data_dir, out_dir)
     return {"n_fresh": n_fresh, "n_total": n_total, "failed": failed, "missing": missing, "order": order,
-            "kept_sections": kept_sections, "older_rows": older_rows, "too_old": too_old, "momentum": momentum_notes,
+            "kept_sections": kept_sections, "older_rows": older_rows, "too_old": too_old, "momentum": momentum_notes, "takeaways": takeaway_notes,
             "as_of": section_for_validation["as_of"] if section_for_validation else None}

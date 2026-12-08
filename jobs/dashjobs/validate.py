@@ -106,6 +106,10 @@ MANIFEST_SCHEMA = {
             "type": "object", "required": ["path", "as_of"]}},
         "characteristics": {"type": "object", "additionalProperties": {
             "type": "object", "required": ["path", "as_of"]}},
+        # Takeaways (8 Dec 2026): "<page>/<topic>" -> one file per page and topic, owned by the job of the topic (takeaways.TOPIC_JOB)
+        "takeaways": {"type": "object", "additionalProperties": {
+            "type": "object", "required": ["path", "as_of", "page", "topic"],
+            "properties": {"topic": {"enum": ["momentum", "performance", "technicals", "valuation", "yield-curve"]}}}},
     },
 }
 
@@ -254,7 +258,7 @@ def validate_manifest_files(root, manifest: dict) -> None:
     import json
     from pathlib import Path
     root = Path(root)
-    paths = [manifest["status"]] + [v["path"] for b in ("sections", "history", "indicators", "pe", "yields", "volatility", "momentum", "characteristics")
+    paths = [manifest["status"]] + [v["path"] for b in ("sections", "history", "indicators", "pe", "yields", "volatility", "momentum", "characteristics", "takeaways")
                                     for v in (manifest.get(b) or {}).values()]
     for rel in paths:
         p = root / rel

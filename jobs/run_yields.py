@@ -48,6 +48,8 @@ def main(argv=None) -> int:
         print(f"  kept previous / failed: {f}")
     for s in res["skipped"]:
         print(f"  skipped: {s}")
+    for o in res.get("takeaways", []):
+        print(f"  takeaways: {o}")
     return 0
 
 

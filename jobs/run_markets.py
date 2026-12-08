@@ -60,6 +60,8 @@ def main(argv=None) -> int:
         print(f"  ROW LAGGING, KEPT AND MARKED STALE: {o}")
     for o in res.get("momentum", []):
         print(f"  momentum: {o}")
+    for o in res.get("takeaways", []):
+        print(f"  takeaways: {o}")
     return 0
 
 

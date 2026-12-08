@@ -5,7 +5,7 @@ import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import publish, status, validate, worldperatio
+from . import publish, status, takeaways, validate, worldperatio
 
 
 class NothingFetched(Exception):
@@ -23,7 +23,9 @@ def run(cfg: dict, fetch_text, *, today: date, now: datetime | None = None, data
     prev_status = publish.read_json(data_dir / "status.json")
     files: dict[str, object] = {}
     pe_meta: dict[str, dict] = {}
-    ok, failed = 0, []
+    ok, failed, held_back = 0, [], []
+    max_change = float(cfg.get("max_month_change_pct", worldperatio.DEFAULT_MAX_MONTH_CHANGE_PCT))
+    current_month = today.strftime("%Y-%m")
     last_success = (prev_status or {}).get("sources", {}).get("worldperatio", {}).get("last_success")
     for i, idx in enumerate(cfg["indices"]):
         if i:
@@ -34,6 +36,9 @@ def run(cfg: dict, fetch_text, *, today: date, now: datetime | None = None, data
             html = fetch_text(idx["url"])
             series = worldperatio.parse_series(html)
             worldperatio.validate_series(series, today, idx.get("first_point"))
+            # Plausibility (8 Dec 2026): an implausible jump is held back from the chart, the averages and the takeaways
+            series, held = worldperatio.hold_back(series, (prev or {}).get("series"), current_month, max_change)
+            held_back += [{"slug": idx["slug"], "name": idx["name"], **h} for h in held]
             a10, afull = worldperatio.averages(series)
             doc = {
                 "schema_version": 1, "slug": idx["slug"], "name": idx["name"], "source": "worldperatio.com",
@@ -56,13 +61,16 @@ def run(cfg: dict, fetch_text, *, today: date, now: datetime | None = None, data
     if ok == 0:
         raise NothingFetched("; ".join(failed) or "no index fetched")
     last_success = now_iso
-    st = status.merge_status(
-        prev_status, "worldperatio",
-        status.source_block(now=now, last_success=last_success, items_ok=ok, items_total=len(cfg["indices"]),
-                            failed=failed, cadence_hours=168, stale=bool(failed)),
-        status.run_info(workflow, started, now, env), now)
     manifest = publish.merge_manifest(prev_manifest, generated_at=now_iso, updates={"pe": pe_meta},
                                       keep={"pe": {i["slug"] for i in cfg["indices"]}})
+    # Takeaways (8 Dec 2026): the Valuation cards, from the P/E files as published below
+    notes = takeaways.run_for_job("pe", lambda read: takeaways.valuation_docs(universe, read, manifest["pe"], now_iso), files=files,
+                                  data_dir=data_dir, prev_manifest=prev_manifest, universe=universe, manifest=manifest)
+    block = status.source_block(now=now, last_success=last_success, items_ok=ok, items_total=len(cfg["indices"]),
+                                failed=failed + notes, cadence_hours=168, stale=bool(failed))
+    block["max_month_change_pct"] = max_change
+    block["held_back"] = held_back                     # every point held back this run, with the value and its reference
+    st = status.merge_status(prev_status, "worldperatio", block, status.run_info(workflow, started, now, env), now)
     files["status.json"] = st
     validate.validate_status(st)
     validate.validate_manifest(manifest, universe=universe)
@@ -70,4 +78,4 @@ def run(cfg: dict, fetch_text, *, today: date, now: datetime | None = None, data
     order = publish.write_outputs(out_dir, files, manifest)
     validate.validate_manifest_files(out_dir, manifest)
     publish.atomic_swap(data_dir, out_dir)
-    return {"ok": ok, "failed": failed, "order": order}
+    return {"ok": ok, "failed": failed, "order": order, "takeaways": notes, "held_back": held_back}

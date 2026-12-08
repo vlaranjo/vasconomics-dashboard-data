@@ -53,6 +53,48 @@ def validate_series(series: list[tuple[str, float]], run_date: date, first_point
         raise ParseError(f"first point {series[0][0]} != expected {first_point}")
 
 
+DEFAULT_MAX_MONTH_CHANGE_PCT = 25.0
+
+
+def hold_back(series: list[tuple[str, float]], published: list | None, current_month: str,
+              max_change_pct: float = DEFAULT_MAX_MONTH_CHANGE_PCT) -> tuple[list[tuple[str, float]], list[dict]]:
+    """Plausibility check (8 Dec 2026). A change of more than `max_change_pct` either way is held back:
+    - a completed month (before `current_month`) published before, against the value published for it last time: the published
+      value stays ("revised_completed_month");
+    - the provisional current month (even when a previous run published it), and a month not published before (a completed month
+      held back while provisional),
+      against the month before it as it will be published: the series ends before it ("provisional_current_month" or
+      "new_month"), and any later month is held back with it ("after_held_month"), so the series stays strictly monthly.
+    Returns (the series to publish, the points held back: month, value, reference, reference_month, change_pct, kind, kept)."""
+    pub = {ym: float(v) for ym, v in (published or [])}
+    pub_end = max(pub) if pub else None
+    lim = float(max_change_pct)
+    out, held = [], []
+
+    def over(v, ref):
+        return abs((v / ref - 1) * 100) > lim
+
+    for i, (ym, v) in enumerate(series):
+        ref = pub.get(ym)
+        if ym < current_month and ref is not None:
+            if ref > 0 and over(v, ref):
+                held.append({"month": ym, "value": v, "reference": ref, "reference_month": ym,
+                             "change_pct": round((v / ref - 1) * 100, 1), "kind": "revised_completed_month", "kept": ref})
+                v = ref
+            out.append((ym, v))
+            continue
+        is_new = ym == current_month or bool(pub_end and ym > pub_end)   # the current month always: it may be published already
+        if is_new and out and over(v, out[-1][1]):
+            pm, pv = out[-1]
+            held.append({"month": ym, "value": v, "reference": pv, "reference_month": pm, "change_pct": round((v / pv - 1) * 100, 1),
+                         "kind": "provisional_current_month" if ym == current_month else "new_month", "kept": None})
+            held += [{"month": m2, "value": v2, "reference": None, "reference_month": ym, "change_pct": None,
+                      "kind": "after_held_month", "kept": None} for m2, v2 in series[i + 1:]]
+            break
+        out.append((ym, v))
+    return out, held
+
+
 def averages(series: list[tuple[str, float]]) -> tuple[float, float]:
     vals = [v for _, v in series]
     last120 = vals[-120:]

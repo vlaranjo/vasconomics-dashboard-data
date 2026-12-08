@@ -231,6 +231,22 @@ momentum:
       benchmark: {label: "MSCI Europe", ticker: "EUNK.DE", isin: "IE00B4K48X80", provider: "iShares", fund: "iShares Core MSCI Europe UCITS ETF EUR (Acc)", hedged: false}
 
 # -------------------------------------------------------------------------------------------
+# Takeaways (8 Dec 2026; rules and wording in jobs/dashjobs/takeaways.py): short rule-based facts at the top of these pages, one
+# group per section (block) of the page. Every job reads this block: markets writes momentum (sections with a chart above),
+# performance (every section) and technicals (sections with indicators); pe writes valuation for the blocks named under
+# `valuation`, with the P/E indices the block's selector lists (the P/E map's pages, and groups where given: the page's peGroups);
+# yields writes the yield-curve cards for `yield_curve_page`. Home (asset-classes) and Volatility have none.
+# -------------------------------------------------------------------------------------------
+takeaways:
+  pages: [countries-regions, us-majors-factors, us-sectors, eu-sectors, fixed-income, commodities, fx]
+  valuation:
+    equity-regions: {page: countries-regions, groups: [Regions]}
+    equity-countries: {page: countries-regions, groups: [Countries]}
+    us-majors: {page: us-majors-factors}
+    us-sectors: {page: us-sectors}
+  yield_curve_page: fixed-income
+
+# -------------------------------------------------------------------------------------------
 # Record of the final fund decisions of 6 Nov 2026. They are APPLIED in `sections` above (the job reads only `sections`);
 # this block stays as the audit trail and is checked by the unit tests.
 # -------------------------------------------------------------------------------------------
