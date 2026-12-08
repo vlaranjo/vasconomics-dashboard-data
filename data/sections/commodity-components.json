@@ -4,7 +4,7 @@
  "title": "Commodity components",
  "page": "commodities",
  "kind": "funds",
- "generated_at": "2026-12-08T05:48:13Z",
+ "generated_at": "2026-12-08T06:34:44Z",
  "as_of": "2026-12-04",
  "lookbacks": [
   "1D",
@@ -34,7 +34,7 @@
    "last_close": "2026-12-04",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": -3.14,
@@ -103,7 +103,7 @@
    "last_close": "2026-12-04",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": -0.06,
@@ -172,7 +172,7 @@
    "last_close": "2026-12-04",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": 0.0,
@@ -241,7 +241,7 @@
    "last_close": "2026-12-04",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": -0.32,
@@ -310,7 +310,7 @@
    "last_close": "2026-12-04",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": -1.15,
@@ -379,7 +379,7 @@
    "last_close": "2026-12-04",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": 0.13,
@@ -448,7 +448,7 @@
    "last_close": "2026-12-04",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": -1.2,
@@ -517,7 +517,7 @@
    "last_close": "2026-12-04",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": -0.47,
@@ -586,7 +586,7 @@
    "last_close": "2026-12-04",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": -0.65,
@@ -655,7 +655,7 @@
    "last_close": "2026-12-04",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": 1.66,
@@ -724,7 +724,7 @@
    "last_close": "2026-12-03",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": -1.25,
@@ -793,7 +793,7 @@
    "last_close": "2026-12-03",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": 0.0,
@@ -862,7 +862,7 @@
    "last_close": "2026-12-04",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": 0.0,
@@ -931,7 +931,7 @@
    "last_close": "2026-12-04",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": -1.05,
@@ -1000,7 +1000,7 @@
    "last_close": "2026-12-04",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T05:48:13Z",
+   "last_success": "2026-12-08T06:34:44Z",
    "returns": {
     "1D": {
      "value": 0.0,
