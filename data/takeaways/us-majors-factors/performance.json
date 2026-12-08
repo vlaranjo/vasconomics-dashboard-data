@@ -1,0 +1,382 @@
+{
+ "schema_version": 1,
+ "page": "us-majors-factors",
+ "topic": "performance",
+ "job": "markets",
+ "generated_at": "2026-12-08T18:30:18Z",
+ "as_of": "2026-12-08",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "us-majors",
+   "cards": [
+    {
+     "id": "performance",
+     "label": "Performance",
+     "as_of": "2026-12-08",
+     "as_of_from": null,
+     "as_of_kind": "date",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "best",
+       "parts": [
+        {
+         "t": "Best 1W: "
+        },
+        {
+         "name": "Dow Jones Ind. Avg.",
+         "ref": {
+          "k": "row",
+          "section": "us-majors",
+          "id": "sxru"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−1.20%",
+         "value": -1.2,
+         "src": {
+          "k": "ret",
+          "section": "us-majors",
+          "id": "sxru",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Russell 2000",
+         "ref": {
+          "k": "row",
+          "section": "us-majors",
+          "id": "zprr"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−2.49%",
+         "value": -2.49,
+         "src": {
+          "k": "ret",
+          "section": "us-majors",
+          "id": "zprr",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Best 1W: Dow Jones Ind. Avg. −1.20%, Russell 2000 −2.49%."
+      },
+      {
+       "key": "worst",
+       "parts": [
+        {
+         "t": "Worst 1W: "
+        },
+        {
+         "name": "Nasdaq 100",
+         "ref": {
+          "k": "row",
+          "section": "us-majors",
+          "id": "sxrv"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−3.45%",
+         "value": -3.45,
+         "src": {
+          "k": "ret",
+          "section": "us-majors",
+          "id": "sxrv",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "S&P 500",
+         "ref": {
+          "k": "row",
+          "section": "us-majors",
+          "id": "sxr8"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−2.57%",
+         "value": -2.57,
+         "src": {
+          "k": "ret",
+          "section": "us-majors",
+          "id": "sxr8",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Worst 1W: Nasdaq 100 −3.45%, S&P 500 −2.57%."
+      }
+     ],
+     "notes": [],
+     "facts": {
+      "lookback": "1W",
+      "best": [
+       {
+        "id": "sxru",
+        "label": "Dow Jones Ind. Avg.",
+        "value": -1.2,
+        "ref": {
+         "k": "row",
+         "section": "us-majors",
+         "id": "sxru"
+        }
+       },
+       {
+        "id": "zprr",
+        "label": "Russell 2000",
+        "value": -2.49,
+        "ref": {
+         "k": "row",
+         "section": "us-majors",
+         "id": "zprr"
+        }
+       }
+      ],
+      "worst": [
+       {
+        "id": "sxrv",
+        "label": "Nasdaq 100",
+        "value": -3.45,
+        "ref": {
+         "k": "row",
+         "section": "us-majors",
+         "id": "sxrv"
+        }
+       },
+       {
+        "id": "sxr8",
+        "label": "S&P 500",
+        "value": -2.57,
+        "ref": {
+         "k": "row",
+         "section": "us-majors",
+         "id": "sxr8"
+        }
+       }
+      ],
+      "n": 4,
+      "excluded": []
+     }
+    }
+   ]
+  },
+  {
+   "section": "us-factors",
+   "cards": [
+    {
+     "id": "performance",
+     "label": "Performance",
+     "as_of": "2026-12-08",
+     "as_of_from": null,
+     "as_of_kind": "date",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "best",
+       "parts": [
+        {
+         "t": "Best 1W: "
+        },
+        {
+         "name": "Min Vol Advanced Select",
+         "ref": {
+          "k": "row",
+          "section": "us-factors",
+          "id": "mvea"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+0.42%",
+         "value": 0.42,
+         "src": {
+          "k": "ret",
+          "section": "us-factors",
+          "id": "mvea",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "High Dividend Aristocrats",
+         "ref": {
+          "k": "row",
+          "section": "us-factors",
+          "id": "spyd"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+0.15%",
+         "value": 0.15,
+         "src": {
+          "k": "ret",
+          "section": "us-factors",
+          "id": "spyd",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Best 1W: Min Vol Advanced Select +0.42%, High Dividend Aristocrats +0.15%."
+      },
+      {
+       "key": "worst",
+       "parts": [
+        {
+         "t": "Worst 1W: "
+        },
+        {
+         "name": "Market",
+         "ref": {
+          "k": "row",
+          "section": "us-factors",
+          "id": "sxr4"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−2.51%",
+         "value": -2.51,
+         "src": {
+          "k": "ret",
+          "section": "us-factors",
+          "id": "sxr4",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Value",
+         "ref": {
+          "k": "row",
+          "section": "us-factors",
+          "id": "qdvi"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−2.40%",
+         "value": -2.4,
+         "src": {
+          "k": "ret",
+          "section": "us-factors",
+          "id": "qdvi",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Worst 1W: Market −2.51%, Value −2.40%."
+      }
+     ],
+     "notes": [],
+     "facts": {
+      "lookback": "1W",
+      "best": [
+       {
+        "id": "mvea",
+        "label": "Min Vol Advanced Select",
+        "value": 0.42,
+        "ref": {
+         "k": "row",
+         "section": "us-factors",
+         "id": "mvea"
+        }
+       },
+       {
+        "id": "spyd",
+        "label": "High Dividend Aristocrats",
+        "value": 0.15,
+        "ref": {
+         "k": "row",
+         "section": "us-factors",
+         "id": "spyd"
+        }
+       }
+      ],
+      "worst": [
+       {
+        "id": "sxr4",
+        "label": "Market",
+        "value": -2.51,
+        "ref": {
+         "k": "row",
+         "section": "us-factors",
+         "id": "sxr4"
+        }
+       },
+       {
+        "id": "qdvi",
+        "label": "Value",
+        "value": -2.4,
+        "ref": {
+         "k": "row",
+         "section": "us-factors",
+         "id": "qdvi"
+        }
+       }
+      ],
+      "n": 7,
+      "excluded": []
+     }
+    }
+   ]
+  }
+ ]
+}

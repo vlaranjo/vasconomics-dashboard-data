@@ -1,0 +1,136 @@
+{
+ "schema_version": 1,
+ "page": "eu-sectors",
+ "topic": "momentum",
+ "job": "markets",
+ "generated_at": "2026-12-08T18:30:18Z",
+ "as_of": "2026-12-04",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "eu-sectors",
+   "cards": [
+    {
+     "id": "momentum",
+     "label": "Momentum",
+     "as_of": "2026-12-04",
+     "as_of_from": null,
+     "as_of_kind": "week",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "leading",
+       "parts": [
+        {
+         "t": "Leading, furthest from the centre: "
+        },
+        {
+         "name": "Health Care",
+         "ref": {
+          "k": "mom",
+          "chart": "eu-sectors",
+          "id": "stwx"
+         }
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Cons. Staples",
+         "ref": {
+          "k": "mom",
+          "chart": "eu-sectors",
+          "id": "stsx"
+         }
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Energy",
+         "ref": {
+          "k": "mom",
+          "chart": "eu-sectors",
+          "id": "stnx"
+         }
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Leading, furthest from the centre: Health Care, Cons. Staples, Energy."
+      }
+     ],
+     "notes": [
+      {
+       "key": "benchmark",
+       "parts": [
+        {
+         "t": "Against MSCI Europe; distance from the centre (100, 100) of the chart."
+        }
+       ],
+       "text": "Against MSCI Europe; distance from the centre (100, 100) of the chart."
+      }
+     ],
+     "facts": {
+      "week": "2026-12-04",
+      "benchmark": "MSCI Europe",
+      "leading": [
+       {
+        "id": "stwx",
+        "label": "Health Care",
+        "quadrant": "Leading",
+        "x": 104.3463,
+        "y": 113.5187,
+        "distance": 14.2002,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
+        "ref": {
+         "k": "mom",
+         "chart": "eu-sectors",
+         "id": "stwx"
+        }
+       },
+       {
+        "id": "stsx",
+        "label": "Cons. Staples",
+        "quadrant": "Leading",
+        "x": 104.5887,
+        "y": 111.8054,
+        "distance": 12.6658,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
+        "ref": {
+         "k": "mom",
+         "chart": "eu-sectors",
+         "id": "stsx"
+        }
+       },
+       {
+        "id": "stnx",
+        "label": "Energy",
+        "quadrant": "Leading",
+        "x": 108.4803,
+        "y": 101.1018,
+        "distance": 8.5516,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
+        "ref": {
+         "k": "mom",
+         "chart": "eu-sectors",
+         "id": "stnx"
+        }
+       }
+      ],
+      "improving": [],
+      "n": 10,
+      "excluded": []
+     }
+    }
+   ]
+  }
+ ]
+}

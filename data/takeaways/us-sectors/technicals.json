@@ -1,0 +1,58 @@
+{
+ "schema_version": 1,
+ "page": "us-sectors",
+ "topic": "technicals",
+ "job": "markets",
+ "generated_at": "2026-12-08T18:30:18Z",
+ "as_of": "2026-12-08",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "us-sectors",
+   "cards": [
+    {
+     "id": "technicals",
+     "label": "Technicals",
+     "as_of": "2026-12-08",
+     "as_of_from": null,
+     "as_of_kind": "date",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "none",
+       "parts": [
+        {
+         "t": "No fund has an RSI above 70 or below 30."
+        }
+       ],
+       "text": "No fund has an RSI above 70 or below 30."
+      }
+     ],
+     "notes": [
+      {
+       "key": "rsi",
+       "parts": [
+        {
+         "t": "Latest 14-day RSI."
+        }
+       ],
+       "text": "Latest 14-day RSI."
+      }
+     ],
+     "facts": {
+      "rsi_period": 14,
+      "overbought": [],
+      "more_overbought": 0,
+      "oversold": [],
+      "more_oversold": 0,
+      "n": 10,
+      "excluded": []
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "page": "commodities",
+ "topic": "performance",
+ "job": "markets",
+ "generated_at": "2026-12-08T18:30:18Z",
+ "as_of": "2026-12-08",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "commodity-sectors",
+   "cards": [
+    {
+     "id": "performance",
+     "label": "Performance",
+     "as_of": "2026-12-08",
+     "as_of_from": null,
+     "as_of_kind": "date",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "best",
+       "parts": [
+        {
+         "t": "Best 1W: "
+        },
+        {
+         "name": "Precious Metals",
+         "ref": {
+          "k": "row",
+          "section": "commodity-sectors",
+          "id": "aigp"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+4.77%",
+         "value": 4.77,
+         "src": {
+          "k": "ret",
+          "section": "commodity-sectors",
+          "id": "aigp",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Softs",
+         "ref": {
+          "k": "row",
+          "section": "commodity-sectors",
+          "id": "aigs"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−0.69%",
+         "value": -0.69,
+         "src": {
+          "k": "ret",
+          "section": "commodity-sectors",
+          "id": "aigs",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Best 1W: Precious Metals +4.77%, Softs −0.69%."
+      },
+      {
+       "key": "worst",
+       "parts": [
+        {
+         "t": "Worst 1W: "
+        },
+        {
+         "name": "Agriculture",
+         "ref": {
+          "k": "row",
+          "section": "commodity-sectors",
+          "id": "aiga"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−1.72%",
+         "value": -1.72,
+         "src": {
+          "k": "ret",
+          "section": "commodity-sectors",
+          "id": "aiga",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Energy",
+         "ref": {
+          "k": "row",
+          "section": "commodity-sectors",
+          "id": "aige"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−1.46%",
+         "value": -1.46,
+         "src": {
+          "k": "ret",
+          "section": "commodity-sectors",
+          "id": "aige",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Worst 1W: Agriculture −1.72%, Energy −1.46%."
+      }
+     ],
+     "notes": [],
+     "facts": {
+      "lookback": "1W",
+      "best": [
+       {
+        "id": "aigp",
+        "label": "Precious Metals",
+        "value": 4.77,
+        "ref": {
+         "k": "row",
+         "section": "commodity-sectors",
+         "id": "aigp"
+        }
+       },
+       {
+        "id": "aigs",
+        "label": "Softs",
+        "value": -0.69,
+        "ref": {
+         "k": "row",
+         "section": "commodity-sectors",
+         "id": "aigs"
+        }
+       }
+      ],
+      "worst": [
+       {
+        "id": "aiga",
+        "label": "Agriculture",
+        "value": -1.72,
+        "ref": {
+         "k": "row",
+         "section": "commodity-sectors",
+         "id": "aiga"
+        }
+       },
+       {
+        "id": "aige",
+        "label": "Energy",
+        "value": -1.46,
+        "ref": {
+         "k": "row",
+         "section": "commodity-sectors",
+         "id": "aige"
+        }
+       }
+      ],
+      "n": 5,
+      "excluded": []
+     }
+    }
+   ]
+  },
+  {
+   "section": "commodity-components",
+   "cards": [
+    {
+     "id": "performance",
+     "label": "Performance",
+     "as_of": "2026-12-08",
+     "as_of_from": null,
+     "as_of_kind": "date",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "best",
+       "parts": [
+        {
+         "t": "Best 1W: "
+        },
+        {
+         "name": "Cotton",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "ectn"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+5.93%",
+         "value": 5.93,
+         "src": {
+          "k": "ret",
+          "section": "commodity-components",
+          "id": "ectn",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Gold",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "xad1"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+4.75%",
+         "value": 4.75,
+         "src": {
+          "k": "ret",
+          "section": "commodity-components",
+          "id": "xad1",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Best 1W: Cotton +5.93%, Gold +4.75%."
+      },
+      {
+       "key": "worst",
+       "parts": [
+        {
+         "t": "Worst 1W: "
+        },
+        {
+         "name": "Sugar",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "esug"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−5.05%",
+         "value": -5.05,
+         "src": {
+          "k": "ret",
+          "section": "commodity-components",
+          "id": "esug",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Brent Crude Oil",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "ebrt"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−4.41%",
+         "value": -4.41,
+         "src": {
+          "k": "ret",
+          "section": "commodity-components",
+          "id": "ebrt",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Worst 1W: Sugar −5.05%, Brent Crude Oil −4.41%."
+      }
+     ],
+     "notes": [
+      {
+       "key": "excluded",
+       "parts": [
+        {
+         "t": "Left out: "
+        },
+        {
+         "name": "Soybeans",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "esoy"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Zinc",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "eznc"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Nickel",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "enik"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Left out: Soybeans (stale), Zinc (stale), Nickel (stale)."
+      }
+     ],
+     "facts": {
+      "lookback": "1W",
+      "best": [
+       {
+        "id": "ectn",
+        "label": "Cotton",
+        "value": 5.93,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "ectn"
+        }
+       },
+       {
+        "id": "xad1",
+        "label": "Gold",
+        "value": 4.75,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "xad1"
+        }
+       }
+      ],
+      "worst": [
+       {
+        "id": "esug",
+        "label": "Sugar",
+        "value": -5.05,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "esug"
+        }
+       },
+       {
+        "id": "ebrt",
+        "label": "Brent Crude Oil",
+        "value": -4.41,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "ebrt"
+        }
+       }
+      ],
+      "n": 12,
+      "excluded": [
+       {
+        "id": "esoy",
+        "label": "Soybeans",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "esoy"
+        }
+       },
+       {
+        "id": "eznc",
+        "label": "Zinc",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "eznc"
+        }
+       },
+       {
+        "id": "enik",
+        "label": "Nickel",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "enik"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

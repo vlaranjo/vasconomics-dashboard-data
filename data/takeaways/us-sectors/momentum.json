@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "page": "us-sectors",
+ "topic": "momentum",
+ "job": "markets",
+ "generated_at": "2026-12-08T18:30:18Z",
+ "as_of": "2026-12-04",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "us-sectors",
+   "cards": [
+    {
+     "id": "momentum",
+     "label": "Momentum",
+     "as_of": "2026-12-04",
+     "as_of_from": null,
+     "as_of_kind": "week",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "leading",
+       "parts": [
+        {
+         "t": "Leading, furthest from the centre: "
+        },
+        {
+         "name": "Materials",
+         "ref": {
+          "k": "mom",
+          "chart": "us-sectors",
+          "id": "2b7b"
+         }
+        },
+        {
+         "t": " (moved up from Improving)"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Health Care",
+         "ref": {
+          "k": "mom",
+          "chart": "us-sectors",
+          "id": "qdvg"
+         }
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Cons. Discretionary",
+         "ref": {
+          "k": "mom",
+          "chart": "us-sectors",
+          "id": "qdvk"
+         }
+        },
+        {
+         "t": " (moved up from Improving)"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Leading, furthest from the centre: Materials (moved up from Improving), Health Care, Cons. Discretionary (moved up from Improving)."
+      }
+     ],
+     "notes": [
+      {
+       "key": "benchmark",
+       "parts": [
+        {
+         "t": "Against S&P 500; distance from the centre (100, 100) of the chart."
+        }
+       ],
+       "text": "Against S&P 500; distance from the centre (100, 100) of the chart."
+      }
+     ],
+     "facts": {
+      "week": "2026-12-04",
+      "benchmark": "S&P 500",
+      "leading": [
+       {
+        "id": "2b7b",
+        "label": "Materials",
+        "quadrant": "Leading",
+        "x": 100.7397,
+        "y": 119.1848,
+        "distance": 19.1991,
+        "prev_quadrant": "Improving",
+        "moved_up": true,
+        "ref": {
+         "k": "mom",
+         "chart": "us-sectors",
+         "id": "2b7b"
+        }
+       },
+       {
+        "id": "qdvg",
+        "label": "Health Care",
+        "quadrant": "Leading",
+        "x": 108.2031,
+        "y": 116.2046,
+        "distance": 18.1626,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
+        "ref": {
+         "k": "mom",
+         "chart": "us-sectors",
+         "id": "qdvg"
+        }
+       },
+       {
+        "id": "qdvk",
+        "label": "Cons. Discretionary",
+        "quadrant": "Leading",
+        "x": 100.6244,
+        "y": 115.486,
+        "distance": 15.4986,
+        "prev_quadrant": "Improving",
+        "moved_up": true,
+        "ref": {
+         "k": "mom",
+         "chart": "us-sectors",
+         "id": "qdvk"
+        }
+       }
+      ],
+      "improving": [],
+      "n": 10,
+      "excluded": []
+     }
+    }
+   ]
+  }
+ ]
+}

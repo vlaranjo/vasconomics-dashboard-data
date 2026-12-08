@@ -640,6 +640,102 @@
       "as_of": "2026-12",
       "page": "us-sectors",
       "topic": "valuation"
+    },
+    "countries-regions/momentum": {
+      "path": "takeaways/countries-regions/momentum.json",
+      "as_of": "2026-12-04",
+      "page": "countries-regions",
+      "topic": "momentum"
+    },
+    "countries-regions/performance": {
+      "path": "takeaways/countries-regions/performance.json",
+      "as_of": "2026-12-08",
+      "page": "countries-regions",
+      "topic": "performance"
+    },
+    "countries-regions/technicals": {
+      "path": "takeaways/countries-regions/technicals.json",
+      "as_of": "2026-12-08",
+      "page": "countries-regions",
+      "topic": "technicals"
+    },
+    "us-majors-factors/performance": {
+      "path": "takeaways/us-majors-factors/performance.json",
+      "as_of": "2026-12-08",
+      "page": "us-majors-factors",
+      "topic": "performance"
+    },
+    "us-majors-factors/technicals": {
+      "path": "takeaways/us-majors-factors/technicals.json",
+      "as_of": "2026-12-08",
+      "page": "us-majors-factors",
+      "topic": "technicals"
+    },
+    "us-sectors/momentum": {
+      "path": "takeaways/us-sectors/momentum.json",
+      "as_of": "2026-12-04",
+      "page": "us-sectors",
+      "topic": "momentum"
+    },
+    "us-sectors/performance": {
+      "path": "takeaways/us-sectors/performance.json",
+      "as_of": "2026-12-08",
+      "page": "us-sectors",
+      "topic": "performance"
+    },
+    "us-sectors/technicals": {
+      "path": "takeaways/us-sectors/technicals.json",
+      "as_of": "2026-12-08",
+      "page": "us-sectors",
+      "topic": "technicals"
+    },
+    "eu-sectors/momentum": {
+      "path": "takeaways/eu-sectors/momentum.json",
+      "as_of": "2026-12-04",
+      "page": "eu-sectors",
+      "topic": "momentum"
+    },
+    "eu-sectors/performance": {
+      "path": "takeaways/eu-sectors/performance.json",
+      "as_of": "2026-12-08",
+      "page": "eu-sectors",
+      "topic": "performance"
+    },
+    "eu-sectors/technicals": {
+      "path": "takeaways/eu-sectors/technicals.json",
+      "as_of": "2026-12-08",
+      "page": "eu-sectors",
+      "topic": "technicals"
+    },
+    "fixed-income/performance": {
+      "path": "takeaways/fixed-income/performance.json",
+      "as_of": "2026-12-08",
+      "page": "fixed-income",
+      "topic": "performance"
+    },
+    "commodities/performance": {
+      "path": "takeaways/commodities/performance.json",
+      "as_of": "2026-12-08",
+      "page": "commodities",
+      "topic": "performance"
+    },
+    "commodities/technicals": {
+      "path": "takeaways/commodities/technicals.json",
+      "as_of": "2026-12-08",
+      "page": "commodities",
+      "topic": "technicals"
+    },
+    "fx/performance": {
+      "path": "takeaways/fx/performance.json",
+      "as_of": "2026-12-07",
+      "page": "fx",
+      "topic": "performance"
+    },
+    "fx/technicals": {
+      "path": "takeaways/fx/technicals.json",
+      "as_of": "2026-12-07",
+      "page": "fx",
+      "topic": "technicals"
     }
   }
 }

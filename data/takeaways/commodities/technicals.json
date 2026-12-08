@@ -1,0 +1,230 @@
+{
+ "schema_version": 1,
+ "page": "commodities",
+ "topic": "technicals",
+ "job": "markets",
+ "generated_at": "2026-12-08T18:30:18Z",
+ "as_of": "2026-12-08",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "commodity-sectors",
+   "cards": [
+    {
+     "id": "technicals",
+     "label": "Technicals",
+     "as_of": "2026-12-08",
+     "as_of_from": null,
+     "as_of_kind": "date",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "none",
+       "parts": [
+        {
+         "t": "No fund has an RSI above 70 or below 30."
+        }
+       ],
+       "text": "No fund has an RSI above 70 or below 30."
+      }
+     ],
+     "notes": [
+      {
+       "key": "rsi",
+       "parts": [
+        {
+         "t": "Latest 14-day RSI."
+        }
+       ],
+       "text": "Latest 14-day RSI."
+      }
+     ],
+     "facts": {
+      "rsi_period": 14,
+      "overbought": [],
+      "more_overbought": 0,
+      "oversold": [],
+      "more_oversold": 0,
+      "n": 5,
+      "excluded": []
+     }
+    }
+   ]
+  },
+  {
+   "section": "commodity-components",
+   "cards": [
+    {
+     "id": "technicals",
+     "label": "Technicals",
+     "as_of": "2026-12-08",
+     "as_of_from": null,
+     "as_of_kind": "date",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "overbought",
+       "parts": [
+        {
+         "t": "Overbought (RSI above 70): "
+        },
+        {
+         "name": "Cotton",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "ectn"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "79.0",
+         "value": 79.0,
+         "src": {
+          "k": "rsi",
+          "section": "commodity-components",
+          "id": "ectn"
+         },
+         "tone": null
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Overbought (RSI above 70): Cotton 79.0."
+      },
+      {
+       "key": "oversold",
+       "parts": [
+        {
+         "t": "Oversold (RSI below 30): none."
+        }
+       ],
+       "text": "Oversold (RSI below 30): none."
+      }
+     ],
+     "notes": [
+      {
+       "key": "rsi",
+       "parts": [
+        {
+         "t": "Latest 14-day RSI."
+        }
+       ],
+       "text": "Latest 14-day RSI."
+      },
+      {
+       "key": "excluded",
+       "parts": [
+        {
+         "t": "Left out: "
+        },
+        {
+         "name": "Soybeans",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "esoy"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Zinc",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "eznc"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Nickel",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "enik"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Left out: Soybeans (stale), Zinc (stale), Nickel (stale)."
+      }
+     ],
+     "facts": {
+      "rsi_period": 14,
+      "overbought": [
+       {
+        "id": "ectn",
+        "label": "Cotton",
+        "rsi": 79.0,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "ectn"
+        }
+       }
+      ],
+      "more_overbought": 0,
+      "oversold": [],
+      "more_oversold": 0,
+      "n": 12,
+      "excluded": [
+       {
+        "id": "esoy",
+        "label": "Soybeans",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "esoy"
+        }
+       },
+       {
+        "id": "eznc",
+        "label": "Zinc",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "eznc"
+        }
+       },
+       {
+        "id": "enik",
+        "label": "Nickel",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "enik"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

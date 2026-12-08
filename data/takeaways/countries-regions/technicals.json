@@ -1,0 +1,148 @@
+{
+ "schema_version": 1,
+ "page": "countries-regions",
+ "topic": "technicals",
+ "job": "markets",
+ "generated_at": "2026-12-08T18:30:18Z",
+ "as_of": "2026-12-08",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "equity-regions",
+   "cards": [
+    {
+     "id": "technicals",
+     "label": "Technicals",
+     "as_of": "2026-12-08",
+     "as_of_from": null,
+     "as_of_kind": "date",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "none",
+       "parts": [
+        {
+         "t": "No fund has an RSI above 70 or below 30."
+        }
+       ],
+       "text": "No fund has an RSI above 70 or below 30."
+      }
+     ],
+     "notes": [
+      {
+       "key": "rsi",
+       "parts": [
+        {
+         "t": "Latest 14-day RSI."
+        }
+       ],
+       "text": "Latest 14-day RSI."
+      }
+     ],
+     "facts": {
+      "rsi_period": 14,
+      "overbought": [],
+      "more_overbought": 0,
+      "oversold": [],
+      "more_oversold": 0,
+      "n": 8,
+      "excluded": []
+     }
+    }
+   ]
+  },
+  {
+   "section": "equity-countries",
+   "cards": [
+    {
+     "id": "technicals",
+     "label": "Technicals",
+     "as_of": "2026-12-08",
+     "as_of_from": null,
+     "as_of_kind": "date",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "overbought",
+       "parts": [
+        {
+         "t": "Overbought (RSI above 70): "
+        },
+        {
+         "name": "MSCI India",
+         "ref": {
+          "k": "row",
+          "section": "equity-countries",
+          "id": "qdv5"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "73.2",
+         "value": 73.2,
+         "src": {
+          "k": "rsi",
+          "section": "equity-countries",
+          "id": "qdv5"
+         },
+         "tone": null
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Overbought (RSI above 70): MSCI India 73.2."
+      },
+      {
+       "key": "oversold",
+       "parts": [
+        {
+         "t": "Oversold (RSI below 30): none."
+        }
+       ],
+       "text": "Oversold (RSI below 30): none."
+      }
+     ],
+     "notes": [
+      {
+       "key": "rsi",
+       "parts": [
+        {
+         "t": "Latest 14-day RSI."
+        }
+       ],
+       "text": "Latest 14-day RSI."
+      }
+     ],
+     "facts": {
+      "rsi_period": 14,
+      "overbought": [
+       {
+        "id": "qdv5",
+        "label": "MSCI India",
+        "rsi": 73.2,
+        "ref": {
+         "k": "row",
+         "section": "equity-countries",
+         "id": "qdv5"
+        }
+       }
+      ],
+      "more_overbought": 0,
+      "oversold": [],
+      "more_oversold": 0,
+      "n": 17,
+      "excluded": []
+     }
+    }
+   ]
+  }
+ ]
+}

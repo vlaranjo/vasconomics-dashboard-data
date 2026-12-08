@@ -1,0 +1,382 @@
+{
+ "schema_version": 1,
+ "page": "countries-regions",
+ "topic": "performance",
+ "job": "markets",
+ "generated_at": "2026-12-08T18:30:18Z",
+ "as_of": "2026-12-08",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "equity-regions",
+   "cards": [
+    {
+     "id": "performance",
+     "label": "Performance",
+     "as_of": "2026-12-08",
+     "as_of_from": null,
+     "as_of_kind": "date",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "best",
+       "parts": [
+        {
+         "t": "Best 1W: "
+        },
+        {
+         "name": "MSCI Europe",
+         "ref": {
+          "k": "row",
+          "section": "equity-regions",
+          "id": "eunk"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+0.77%",
+         "value": 0.77,
+         "src": {
+          "k": "ret",
+          "section": "equity-regions",
+          "id": "eunk",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "MSCI Pacific ex Japan",
+         "ref": {
+          "k": "row",
+          "section": "equity-regions",
+          "id": "sxr1"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−0.34%",
+         "value": -0.34,
+         "src": {
+          "k": "ret",
+          "section": "equity-regions",
+          "id": "sxr1",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Best 1W: MSCI Europe +0.77%, MSCI Pacific ex Japan −0.34%."
+      },
+      {
+       "key": "worst",
+       "parts": [
+        {
+         "t": "Worst 1W: "
+        },
+        {
+         "name": "MSCI EM Latin America",
+         "ref": {
+          "k": "row",
+          "section": "equity-regions",
+          "id": "alat"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−6.14%",
+         "value": -6.14,
+         "src": {
+          "k": "ret",
+          "section": "equity-regions",
+          "id": "alat",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "MSCI EM Asia",
+         "ref": {
+          "k": "row",
+          "section": "equity-regions",
+          "id": "aasi"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−4.43%",
+         "value": -4.43,
+         "src": {
+          "k": "ret",
+          "section": "equity-regions",
+          "id": "aasi",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Worst 1W: MSCI EM Latin America −6.14%, MSCI EM Asia −4.43%."
+      }
+     ],
+     "notes": [],
+     "facts": {
+      "lookback": "1W",
+      "best": [
+       {
+        "id": "eunk",
+        "label": "MSCI Europe",
+        "value": 0.77,
+        "ref": {
+         "k": "row",
+         "section": "equity-regions",
+         "id": "eunk"
+        }
+       },
+       {
+        "id": "sxr1",
+        "label": "MSCI Pacific ex Japan",
+        "value": -0.34,
+        "ref": {
+         "k": "row",
+         "section": "equity-regions",
+         "id": "sxr1"
+        }
+       }
+      ],
+      "worst": [
+       {
+        "id": "alat",
+        "label": "MSCI EM Latin America",
+        "value": -6.14,
+        "ref": {
+         "k": "row",
+         "section": "equity-regions",
+         "id": "alat"
+        }
+       },
+       {
+        "id": "aasi",
+        "label": "MSCI EM Asia",
+        "value": -4.43,
+        "ref": {
+         "k": "row",
+         "section": "equity-regions",
+         "id": "aasi"
+        }
+       }
+      ],
+      "n": 8,
+      "excluded": []
+     }
+    }
+   ]
+  },
+  {
+   "section": "equity-countries",
+   "cards": [
+    {
+     "id": "performance",
+     "label": "Performance",
+     "as_of": "2026-12-08",
+     "as_of_from": null,
+     "as_of_kind": "date",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "best",
+       "parts": [
+        {
+         "t": "Best 1W: "
+        },
+        {
+         "name": "FTSE 100",
+         "ref": {
+          "k": "row",
+          "section": "equity-countries",
+          "id": "sxrw"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+1.42%",
+         "value": 1.42,
+         "src": {
+          "k": "ret",
+          "section": "equity-countries",
+          "id": "sxrw",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "MSCI South Africa",
+         "ref": {
+          "k": "row",
+          "section": "equity-countries",
+          "id": "ibc4"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+1.39%",
+         "value": 1.39,
+         "src": {
+          "k": "ret",
+          "section": "equity-countries",
+          "id": "ibc4",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Best 1W: FTSE 100 +1.42%, MSCI South Africa +1.39%."
+      },
+      {
+       "key": "worst",
+       "parts": [
+        {
+         "t": "Worst 1W: "
+        },
+        {
+         "name": "MSCI Taiwan",
+         "ref": {
+          "k": "row",
+          "section": "equity-countries",
+          "id": "dbx5"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−9.60%",
+         "value": -9.6,
+         "src": {
+          "k": "ret",
+          "section": "equity-countries",
+          "id": "dbx5",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "MSCI Brazil",
+         "ref": {
+          "k": "row",
+          "section": "equity-countries",
+          "id": "lbra"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−8.41%",
+         "value": -8.41,
+         "src": {
+          "k": "ret",
+          "section": "equity-countries",
+          "id": "lbra",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Worst 1W: MSCI Taiwan −9.60%, MSCI Brazil −8.41%."
+      }
+     ],
+     "notes": [],
+     "facts": {
+      "lookback": "1W",
+      "best": [
+       {
+        "id": "sxrw",
+        "label": "FTSE 100",
+        "value": 1.42,
+        "ref": {
+         "k": "row",
+         "section": "equity-countries",
+         "id": "sxrw"
+        }
+       },
+       {
+        "id": "ibc4",
+        "label": "MSCI South Africa",
+        "value": 1.39,
+        "ref": {
+         "k": "row",
+         "section": "equity-countries",
+         "id": "ibc4"
+        }
+       }
+      ],
+      "worst": [
+       {
+        "id": "dbx5",
+        "label": "MSCI Taiwan",
+        "value": -9.6,
+        "ref": {
+         "k": "row",
+         "section": "equity-countries",
+         "id": "dbx5"
+        }
+       },
+       {
+        "id": "lbra",
+        "label": "MSCI Brazil",
+        "value": -8.41,
+        "ref": {
+         "k": "row",
+         "section": "equity-countries",
+         "id": "lbra"
+        }
+       }
+      ],
+      "n": 17,
+      "excluded": []
+     }
+    }
+   ]
+  }
+ ]
+}

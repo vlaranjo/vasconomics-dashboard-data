@@ -1,0 +1,263 @@
+{
+ "schema_version": 1,
+ "page": "countries-regions",
+ "topic": "momentum",
+ "job": "markets",
+ "generated_at": "2026-12-08T18:30:18Z",
+ "as_of": "2026-12-04",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "equity-regions",
+   "cards": [
+    {
+     "id": "momentum",
+     "label": "Momentum",
+     "as_of": "2026-12-04",
+     "as_of_from": null,
+     "as_of_kind": "week",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "leading",
+       "parts": [
+        {
+         "t": "Leading, furthest from the centre: "
+        },
+        {
+         "name": "MSCI Pacific ex Japan",
+         "ref": {
+          "k": "mom",
+          "chart": "equity-regions",
+          "id": "sxr1"
+         }
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "MSCI USA",
+         "ref": {
+          "k": "mom",
+          "chart": "equity-regions",
+          "id": "ubuj"
+         }
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "MSCI EM Latin America",
+         "ref": {
+          "k": "mom",
+          "chart": "equity-regions",
+          "id": "alat"
+         }
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Leading, furthest from the centre: MSCI Pacific ex Japan, MSCI USA, MSCI EM Latin America."
+      }
+     ],
+     "notes": [
+      {
+       "key": "benchmark",
+       "parts": [
+        {
+         "t": "Against MSCI ACWI; distance from the centre (100, 100) of the chart."
+        }
+       ],
+       "text": "Against MSCI ACWI; distance from the centre (100, 100) of the chart."
+      }
+     ],
+     "facts": {
+      "week": "2026-12-04",
+      "benchmark": "MSCI ACWI",
+      "leading": [
+       {
+        "id": "sxr1",
+        "label": "MSCI Pacific ex Japan",
+        "quadrant": "Leading",
+        "x": 100.3918,
+        "y": 108.067,
+        "distance": 8.0765,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
+        "ref": {
+         "k": "mom",
+         "chart": "equity-regions",
+         "id": "sxr1"
+        }
+       },
+       {
+        "id": "ubuj",
+        "label": "MSCI USA",
+        "quadrant": "Leading",
+        "x": 100.9004,
+        "y": 107.2943,
+        "distance": 7.3497,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
+        "ref": {
+         "k": "mom",
+         "chart": "equity-regions",
+         "id": "ubuj"
+        }
+       },
+       {
+        "id": "alat",
+        "label": "MSCI EM Latin America",
+        "quadrant": "Leading",
+        "x": 100.0362,
+        "y": 100.4047,
+        "distance": 0.4063,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
+        "ref": {
+         "k": "mom",
+         "chart": "equity-regions",
+         "id": "alat"
+        }
+       }
+      ],
+      "improving": [],
+      "n": 7,
+      "excluded": []
+     }
+    }
+   ]
+  },
+  {
+   "section": "equity-countries",
+   "cards": [
+    {
+     "id": "momentum",
+     "label": "Momentum",
+     "as_of": "2026-12-04",
+     "as_of_from": null,
+     "as_of_kind": "week",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "leading",
+       "parts": [
+        {
+         "t": "Leading, furthest from the centre: "
+        },
+        {
+         "name": "MSCI Australia",
+         "ref": {
+          "k": "mom",
+          "chart": "equity-countries",
+          "id": "saus"
+         }
+        },
+        {
+         "t": " (moved up from Improving)"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "MSCI India",
+         "ref": {
+          "k": "mom",
+          "chart": "equity-countries",
+          "id": "qdv5"
+         }
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "FTSE 100",
+         "ref": {
+          "k": "mom",
+          "chart": "equity-countries",
+          "id": "sxrw"
+         }
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Leading, furthest from the centre: MSCI Australia (moved up from Improving), MSCI India, FTSE 100."
+      }
+     ],
+     "notes": [
+      {
+       "key": "benchmark",
+       "parts": [
+        {
+         "t": "Against MSCI ACWI; distance from the centre (100, 100) of the chart."
+        }
+       ],
+       "text": "Against MSCI ACWI; distance from the centre (100, 100) of the chart."
+      }
+     ],
+     "facts": {
+      "week": "2026-12-04",
+      "benchmark": "MSCI ACWI",
+      "leading": [
+       {
+        "id": "saus",
+        "label": "MSCI Australia",
+        "quadrant": "Leading",
+        "x": 100.6205,
+        "y": 118.0358,
+        "distance": 18.0465,
+        "prev_quadrant": "Improving",
+        "moved_up": true,
+        "ref": {
+         "k": "mom",
+         "chart": "equity-countries",
+         "id": "saus"
+        }
+       },
+       {
+        "id": "qdv5",
+        "label": "MSCI India",
+        "quadrant": "Leading",
+        "x": 101.9515,
+        "y": 115.0011,
+        "distance": 15.1275,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
+        "ref": {
+         "k": "mom",
+         "chart": "equity-countries",
+         "id": "qdv5"
+        }
+       },
+       {
+        "id": "sxrw",
+        "label": "FTSE 100",
+        "quadrant": "Leading",
+        "x": 101.4376,
+        "y": 113.9253,
+        "distance": 13.9993,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
+        "ref": {
+         "k": "mom",
+         "chart": "equity-countries",
+         "id": "sxrw"
+        }
+       }
+      ],
+      "improving": [],
+      "n": 17,
+      "excluded": []
+     }
+    }
+   ]
+  }
+ ]
+}

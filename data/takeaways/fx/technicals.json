@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "page": "fx",
+ "topic": "technicals",
+ "job": "markets",
+ "generated_at": "2026-12-08T18:30:18Z",
+ "as_of": "2026-12-07",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "fx",
+   "cards": [
+    {
+     "id": "technicals",
+     "label": "Technicals",
+     "as_of": "2026-12-07",
+     "as_of_from": null,
+     "as_of_kind": "date",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "overbought",
+       "parts": [
+        {
+         "t": "Overbought (RSI above 70): none."
+        }
+       ],
+       "text": "Overbought (RSI above 70): none."
+      },
+      {
+       "key": "oversold",
+       "parts": [
+        {
+         "t": "Oversold (RSI below 30): "
+        },
+        {
+         "name": "EURCAD",
+         "ref": {
+          "k": "row",
+          "section": "fx",
+          "id": "eurcad"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "21.4",
+         "value": 21.4,
+         "src": {
+          "k": "rsi",
+          "section": "fx",
+          "id": "eurcad"
+         },
+         "tone": null
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "EURUSD",
+         "ref": {
+          "k": "row",
+          "section": "fx",
+          "id": "eurusd"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "24.9",
+         "value": 24.9,
+         "src": {
+          "k": "rsi",
+          "section": "fx",
+          "id": "eurusd"
+         },
+         "tone": null
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "EURCNY",
+         "ref": {
+          "k": "row",
+          "section": "fx",
+          "id": "eurcny"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "28.0",
+         "value": 28.0,
+         "src": {
+          "k": "rsi",
+          "section": "fx",
+          "id": "eurcny"
+         },
+         "tone": null
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Oversold (RSI below 30): EURCAD 21.4, EURUSD 24.9, EURCNY 28.0."
+      }
+     ],
+     "notes": [
+      {
+       "key": "rsi",
+       "parts": [
+        {
+         "t": "Latest 14-day RSI."
+        }
+       ],
+       "text": "Latest 14-day RSI."
+      }
+     ],
+     "facts": {
+      "rsi_period": 14,
+      "overbought": [],
+      "more_overbought": 0,
+      "oversold": [
+       {
+        "id": "eurcad",
+        "label": "EURCAD",
+        "rsi": 21.4,
+        "ref": {
+         "k": "row",
+         "section": "fx",
+         "id": "eurcad"
+        }
+       },
+       {
+        "id": "eurusd",
+        "label": "EURUSD",
+        "rsi": 24.9,
+        "ref": {
+         "k": "row",
+         "section": "fx",
+         "id": "eurusd"
+        }
+       },
+       {
+        "id": "eurcny",
+        "label": "EURCNY",
+        "rsi": 28.0,
+        "ref": {
+         "k": "row",
+         "section": "fx",
+         "id": "eurcny"
+        }
+       }
+      ],
+      "more_oversold": 0,
+      "n": 18,
+      "excluded": []
+     }
+    }
+   ]
+  }
+ ]
+}

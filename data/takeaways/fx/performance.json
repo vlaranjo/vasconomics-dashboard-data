@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "page": "fx",
+ "topic": "performance",
+ "job": "markets",
+ "generated_at": "2026-12-08T18:30:18Z",
+ "as_of": "2026-12-07",
+ "stale": false,
+ "stale_reason": null,
+ "blocks": [
+  {
+   "section": "fx",
+   "cards": [
+    {
+     "id": "performance",
+     "label": "Performance",
+     "as_of": "2026-12-07",
+     "as_of_from": null,
+     "as_of_kind": "date",
+     "last_success": "2026-12-08T18:30:18Z",
+     "stale": false,
+     "stale_reason": null,
+     "lines": [
+      {
+       "key": "best",
+       "parts": [
+        {
+         "t": "Highest 1W: "
+        },
+        {
+         "name": "EURINR",
+         "ref": {
+          "k": "row",
+          "section": "fx",
+          "id": "eurinr"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+1.85%",
+         "value": 1.85,
+         "src": {
+          "k": "ret",
+          "section": "fx",
+          "id": "eurinr",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "EURBRL",
+         "ref": {
+          "k": "row",
+          "section": "fx",
+          "id": "eurbrl"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+1.48%",
+         "value": 1.48,
+         "src": {
+          "k": "ret",
+          "section": "fx",
+          "id": "eurbrl",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Highest 1W: EURINR +1.85%, EURBRL +1.48%."
+      },
+      {
+       "key": "worst",
+       "parts": [
+        {
+         "t": "Lowest 1W: "
+        },
+        {
+         "name": "EURCOP",
+         "ref": {
+          "k": "row",
+          "section": "fx",
+          "id": "eurcop"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−1.42%",
+         "value": -1.42,
+         "src": {
+          "k": "ret",
+          "section": "fx",
+          "id": "eurcop",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "EURCAD",
+         "ref": {
+          "k": "row",
+          "section": "fx",
+          "id": "eurcad"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−1.18%",
+         "value": -1.18,
+         "src": {
+          "k": "ret",
+          "section": "fx",
+          "id": "eurcad",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Lowest 1W: EURCOP −1.42%, EURCAD −1.18%."
+      }
+     ],
+     "notes": [
+      {
+       "key": "fx",
+       "parts": [
+        {
+         "t": "A positive change means the euro strengthened."
+        }
+       ],
+       "text": "A positive change means the euro strengthened."
+      }
+     ],
+     "facts": {
+      "lookback": "1W",
+      "best": [
+       {
+        "id": "eurinr",
+        "label": "EURINR",
+        "value": 1.85,
+        "ref": {
+         "k": "row",
+         "section": "fx",
+         "id": "eurinr"
+        }
+       },
+       {
+        "id": "eurbrl",
+        "label": "EURBRL",
+        "value": 1.48,
+        "ref": {
+         "k": "row",
+         "section": "fx",
+         "id": "eurbrl"
+        }
+       }
+      ],
+      "worst": [
+       {
+        "id": "eurcop",
+        "label": "EURCOP",
+        "value": -1.42,
+        "ref": {
+         "k": "row",
+         "section": "fx",
+         "id": "eurcop"
+        }
+       },
+       {
+        "id": "eurcad",
+        "label": "EURCAD",
+        "value": -1.18,
+        "ref": {
+         "k": "row",
+         "section": "fx",
+         "id": "eurcad"
+        }
+       }
+      ],
+      "n": 18,
+      "excluded": []
+     }
+    }
+   ]
+  }
+ ]
+}
