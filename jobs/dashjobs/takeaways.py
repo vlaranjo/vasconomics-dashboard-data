@@ -428,8 +428,10 @@ def momentum_card(doc: dict) -> dict:
 
 def valuation_card(docs: list[dict], now_iso: str | None = None) -> dict:
     f = rule_valuation(docs)
+    # an index whose latest month is older than the card's (e.g. its current month held back as implausible) says which month
     item = lambda c: [N(c["label"], c["ref"]), T(" "), V(fmt_pe(c["pe"]), c["pe"], {"k": "pe", "slug": c["id"]}), T(" ("),  # noqa: E731
-                      V(fmt_signed(c["pct"], 1, "%"), c["pct"], {"k": "pct", "slug": c["id"]}), T(")")]
+                      V(fmt_signed(c["pct"], 1, "%"), c["pct"], {"k": "pct", "slug": c["id"]}),
+                      T(")" if c["month"] == f["month"] else f", {_month_short(c['month'])})")]
     lines = [line("above", [T("Furthest above the 10-year average: ")] + joined([item(c) for c in f["above"]]) + [T(".")]) if f["above"]
              else line("none_above", [T("No index is above its 10-year average.")]),
              line("below", [T("Furthest below the 10-year average: ")] + joined([item(c) for c in f["below"]]) + [T(".")]) if f["below"]
@@ -448,6 +450,10 @@ def valuation_card(docs: list[dict], now_iso: str | None = None) -> dict:
 
 _MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 _MONTH_FULL = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def _month_short(ym: str) -> str:
+    return f"{_MON[int(ym[5:7]) - 1]} {ym[:4]}"
 
 
 def _month_name(ym: str) -> str:
@@ -757,6 +763,8 @@ def validate_doc(d: dict, read, pe_slugs: dict | None = None) -> None:
                         pub = published_value(_src_for(item["ref"], kind, item, facts), read)
                         if not _same(item.get(field), pub):
                             raise ValidationError(f"{cw}: fact {item['label']} {field} {item.get(field)} differs from the published {pub}")
+                    if key in ("above", "below") and item.get("month") != (read(f"pe/{item['ref']['slug']}.json") or {}).get("last_point"):
+                        raise ValidationError(f"{cw}: fact {item['label']} month {item.get('month')} is not the published last month")
             for e in (facts.get("excluded") or []) + (facts.get("left_out") or []):
                 if not _in_block(e["ref"], b.get("section"), read, pe_slugs):
                     raise ValidationError(f"{cw}: {e['label']!r} is not in the data of the block {b.get('section')!r}")
