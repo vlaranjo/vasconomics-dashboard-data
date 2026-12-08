@@ -26,7 +26,7 @@ def read_json(path: Path):
     return json.loads(p.read_text(encoding="utf-8"))
 
 
-MANIFEST_BLOCKS = ("sections", "history", "indicators", "pe", "yields", "volatility", "momentum", "characteristics")
+MANIFEST_BLOCKS = ("sections", "history", "indicators", "pe", "yields", "volatility", "momentum", "characteristics", "takeaways")
 
 
 def merge_manifest(prev: dict | None, *, generated_at: str, updates: dict[str, dict], keep: dict[str, set] | None = None) -> dict:

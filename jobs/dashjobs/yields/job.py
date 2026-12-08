@@ -12,7 +12,7 @@ import importlib
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from .. import publish, status, validate
+from .. import publish, status, takeaways, validate
 from . import core, wgb
 from .core import Skipped
 
@@ -118,12 +118,16 @@ def run(cfg: dict, getter, *, today: date, now: datetime | None = None, data_dir
     if attempted and not ok:
         raise NothingFetched("; ".join(failed))
     last_success = now_iso if ok else (prev_status or {}).get("sources", {}).get("yield_curves", {}).get("last_success")
+    manifest = publish.merge_manifest(prev_manifest, generated_at=now_iso, updates={"yields": meta_out})
+    # Takeaways (8 Dec 2026): the Yield curve and Yield moves cards, from every country's file as published below (a partial run
+    # with --countries still reads the others' published files)
+    notes = takeaways.run_for_job("yields", lambda read: takeaways.yield_docs(universe, cfg, read, manifest.get("yields") or {}, now_iso),
+                                  files=files, data_dir=data_dir, prev_manifest=prev_manifest, universe=universe, manifest=manifest)
     st = status.merge_status(
         prev_status, "yield_curves",
-        status.source_block(now=now, last_success=last_success, items_ok=len(ok), items_total=attempted, failed=failed,
+        status.source_block(now=now, last_success=last_success, items_ok=len(ok), items_total=attempted, failed=failed + notes,
                             cadence_hours=168, stale=bool(failed)) | {"skipped": skipped, "warnings": warnings},
         status.run_info(workflow, now, now, env), now)
-    manifest = publish.merge_manifest(prev_manifest, generated_at=now_iso, updates={"yields": meta_out})
     files["status.json"] = st
     validate.validate_status(st)
     validate.validate_manifest(manifest, universe=universe)
@@ -131,4 +135,4 @@ def run(cfg: dict, getter, *, today: date, now: datetime | None = None, data_dir
     order = publish.write_outputs(out_dir, files, manifest)
     validate.validate_manifest_files(out_dir, manifest)
     publish.atomic_swap(data_dir, out_dir)
-    return {"ok": ok, "failed": failed, "skipped": skipped, "order": order}
+    return {"ok": ok, "failed": failed, "skipped": skipped, "order": order, "takeaways": notes}

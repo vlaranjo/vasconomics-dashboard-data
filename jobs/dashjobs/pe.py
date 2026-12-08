@@ -5,7 +5,7 @@ import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import publish, status, validate, worldperatio
+from . import publish, status, takeaways, validate, worldperatio
 
 
 class NothingFetched(Exception):
@@ -56,13 +56,16 @@ def run(cfg: dict, fetch_text, *, today: date, now: datetime | None = None, data
     if ok == 0:
         raise NothingFetched("; ".join(failed) or "no index fetched")
     last_success = now_iso
+    manifest = publish.merge_manifest(prev_manifest, generated_at=now_iso, updates={"pe": pe_meta},
+                                      keep={"pe": {i["slug"] for i in cfg["indices"]}})
+    # Takeaways (8 Dec 2026): the Valuation cards, from the P/E files as published below
+    notes = takeaways.run_for_job("pe", lambda read: takeaways.valuation_docs(universe, read, manifest["pe"], now_iso), files=files,
+                                  data_dir=data_dir, prev_manifest=prev_manifest, universe=universe, manifest=manifest)
     st = status.merge_status(
         prev_status, "worldperatio",
         status.source_block(now=now, last_success=last_success, items_ok=ok, items_total=len(cfg["indices"]),
-                            failed=failed, cadence_hours=168, stale=bool(failed)),
+                            failed=failed + notes, cadence_hours=168, stale=bool(failed)),
         status.run_info(workflow, started, now, env), now)
-    manifest = publish.merge_manifest(prev_manifest, generated_at=now_iso, updates={"pe": pe_meta},
-                                      keep={"pe": {i["slug"] for i in cfg["indices"]}})
     files["status.json"] = st
     validate.validate_status(st)
     validate.validate_manifest(manifest, universe=universe)
@@ -70,4 +73,4 @@ def run(cfg: dict, fetch_text, *, today: date, now: datetime | None = None, data
     order = publish.write_outputs(out_dir, files, manifest)
     validate.validate_manifest_files(out_dir, manifest)
     publish.atomic_swap(data_dir, out_dir)
-    return {"ok": ok, "failed": failed, "order": order}
+    return {"ok": ok, "failed": failed, "order": order, "takeaways": notes}

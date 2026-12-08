@@ -29,6 +29,9 @@ source:
 delay_seconds: 2.0      # official adapters: pause between plain requests (wgb pages are at least 5 s apart, wgb.MIN_GAP_S)
 max_age_days: 21        # a country whose latest observation is older than this fails validation (frozen source)
 max_move_pp: 2.0        # a tenor that moved more than this many percentage points since the last published file fails
+# Takeaways (8 Dec 2026): countries left out of the Fixed Income page's "Yield moves" card (codes or names). Their yields, in the
+# teens and thirties, move by far more than any other country's, so they would fill the card every week. The card says so.
+takeaways_exclude_from_moves: [tr, ru]
 max_move_pp_country:    # round 18: the same check with a wider limit where yields are in the teens and thirties
   ru: 5.0
   tr: 5.0

@@ -44,6 +44,8 @@ def main(argv=None) -> int:
     print(f"published: {res['ok']} index file(s) fresh")
     for f in res["failed"]:
         print(f"  kept previous / failed: {f}")
+    for o in res.get("takeaways", []):
+        print(f"  takeaways: {o}")
     return 0
 
 
