@@ -3,8 +3,8 @@
  "page": "us-sectors",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-09T02:55:16Z",
- "as_of": "2026-12-08",
+ "generated_at": "2026-12-09T19:27:06Z",
+ "as_of": "2026-12-09",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-08",
+     "as_of": "2026-12-09",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-08T22:38:05Z",
+     "last_success": "2026-12-09T19:27:06Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -28,88 +28,63 @@
          "t": "Best 1W: "
         },
         {
-         "name": "Cons. Staples",
+         "name": "Materials",
          "ref": {
           "k": "row",
           "section": "us-sectors",
-          "id": "2b7d"
+          "id": "2b7b"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+1.51%",
-         "value": 1.51,
+         "num": "−0.32%",
+         "value": -0.32,
          "src": {
           "k": "ret",
           "section": "us-sectors",
-          "id": "2b7d",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
-         "t": ", "
-        },
-        {
-         "name": "Health Care",
-         "ref": {
-          "k": "row",
-          "section": "us-sectors",
-          "id": "qdvg"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+1.32%",
-         "value": 1.32,
-         "src": {
-          "k": "ret",
-          "section": "us-sectors",
-          "id": "qdvg",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
-         "t": "."
-        }
-       ],
-       "text": "Best 1W: Cons. Staples +1.51%, Health Care +1.32%."
-      },
-      {
-       "key": "worst",
-       "parts": [
-        {
-         "t": "Worst 1W: "
-        },
-        {
-         "name": "Technology",
-         "ref": {
-          "k": "row",
-          "section": "us-sectors",
-          "id": "qdve"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "−4.94%",
-         "value": -4.94,
-         "src": {
-          "k": "ret",
-          "section": "us-sectors",
-          "id": "qdve",
+          "id": "2b7b",
           "lookback": "1W"
          },
          "tone": "bad"
         },
         {
          "t": ", "
+        },
+        {
+         "name": "Communications",
+         "ref": {
+          "k": "row",
+          "section": "us-sectors",
+          "id": "iu5c"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−0.71%",
+         "value": -0.71,
+         "src": {
+          "k": "ret",
+          "section": "us-sectors",
+          "id": "iu5c",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Best 1W: Materials −0.32%, Communications −0.71%."
+      },
+      {
+       "key": "worst",
+       "parts": [
+        {
+         "t": "Worst 1W: "
         },
         {
          "name": "Cons. Discretionary",
@@ -123,8 +98,8 @@
          "t": " "
         },
         {
-         "num": "−3.50%",
-         "value": -3.5,
+         "num": "−4.18%",
+         "value": -4.18,
          "src": {
           "k": "ret",
           "section": "us-sectors",
@@ -134,10 +109,35 @@
          "tone": "bad"
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "Technology",
+         "ref": {
+          "k": "row",
+          "section": "us-sectors",
+          "id": "qdve"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−2.82%",
+         "value": -2.82,
+         "src": {
+          "k": "ret",
+          "section": "us-sectors",
+          "id": "qdve",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Worst 1W: Technology −4.94%, Cons. Discretionary −3.50%."
+       "text": "Worst 1W: Cons. Discretionary −4.18%, Technology −2.82%."
       }
      ],
      "notes": [],
@@ -145,45 +145,45 @@
       "lookback": "1W",
       "best": [
        {
-        "id": "2b7d",
-        "label": "Cons. Staples",
-        "value": 1.51,
+        "id": "2b7b",
+        "label": "Materials",
+        "value": -0.32,
         "ref": {
          "k": "row",
          "section": "us-sectors",
-         "id": "2b7d"
+         "id": "2b7b"
         }
        },
        {
-        "id": "qdvg",
-        "label": "Health Care",
-        "value": 1.32,
+        "id": "iu5c",
+        "label": "Communications",
+        "value": -0.71,
         "ref": {
          "k": "row",
          "section": "us-sectors",
-         "id": "qdvg"
+         "id": "iu5c"
         }
        }
       ],
       "worst": [
        {
-        "id": "qdve",
-        "label": "Technology",
-        "value": -4.94,
-        "ref": {
-         "k": "row",
-         "section": "us-sectors",
-         "id": "qdve"
-        }
-       },
-       {
         "id": "qdvk",
         "label": "Cons. Discretionary",
-        "value": -3.5,
+        "value": -4.18,
         "ref": {
          "k": "row",
          "section": "us-sectors",
          "id": "qdvk"
+        }
+       },
+       {
+        "id": "qdve",
+        "label": "Technology",
+        "value": -2.82,
+        "ref": {
+         "k": "row",
+         "section": "us-sectors",
+         "id": "qdve"
         }
        }
       ],

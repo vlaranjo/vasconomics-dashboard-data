@@ -3,8 +3,8 @@
  "page": "countries-regions",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-09T02:55:16Z",
- "as_of": "2026-12-08",
+ "generated_at": "2026-12-09T19:27:06Z",
+ "as_of": "2026-12-09",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-08",
+     "as_of": "2026-12-09",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-08T22:38:05Z",
+     "last_success": "2026-12-09T19:27:06Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -60,10 +60,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-08",
+     "as_of": "2026-12-09",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-08T22:38:05Z",
+     "last_success": "2026-12-09T19:27:06Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -85,8 +85,8 @@
          "t": " "
         },
         {
-         "num": "73.2",
-         "value": 73.2,
+         "num": "73.4",
+         "value": 73.4,
          "src": {
           "k": "rsi",
           "section": "equity-countries",
@@ -98,7 +98,7 @@
          "t": "."
         }
        ],
-       "text": "Overbought (RSI above 70): MSCI India 73.2."
+       "text": "Overbought (RSI above 70): MSCI India 73.4."
       },
       {
        "key": "oversold",
@@ -127,7 +127,7 @@
        {
         "id": "qdv5",
         "label": "MSCI India",
-        "rsi": 73.2,
+        "rsi": 73.4,
         "ref": {
          "k": "row",
          "section": "equity-countries",

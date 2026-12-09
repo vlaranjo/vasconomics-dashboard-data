@@ -3,8 +3,8 @@
  "page": "fixed-income",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-09T02:55:16Z",
- "as_of": "2026-12-08",
+ "generated_at": "2026-12-09T19:27:06Z",
+ "as_of": "2026-12-09",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-08",
+     "as_of": "2026-12-09",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-09T02:55:16Z",
+     "last_success": "2026-12-09T19:27:06Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -39,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+1.27%",
-         "value": 1.27,
+         "num": "+0.79%",
+         "value": 0.79,
          "src": {
           "k": "ret",
           "section": "fixed-income",
@@ -53,23 +53,23 @@
          "t": ", "
         },
         {
-         "name": "EUR Infl. Protected Bonds",
+         "name": "UK Gilts",
          "ref": {
           "k": "row",
           "section": "fixed-income",
-          "id": "ibci"
+          "id": "iglt"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+1.00%",
-         "value": 1.0,
+         "num": "+0.79%",
+         "value": 0.79,
          "src": {
           "k": "ret",
           "section": "fixed-income",
-          "id": "ibci",
+          "id": "iglt",
           "lookback": "1W"
          },
          "tone": "good"
@@ -78,7 +78,7 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: EUR Govies +1.27%, EUR Infl. Protected Bonds +1.00%."
+       "text": "Best 1W: EUR Govies +0.79%, UK Gilts +0.79%."
       },
       {
        "key": "worst",
@@ -87,23 +87,23 @@
          "t": "Worst 1W: "
         },
         {
-         "name": "US Muni Bonds",
+         "name": "US HY Bonds",
          "ref": {
           "k": "row",
           "section": "fixed-income",
-          "id": "muni"
+          "id": "ihyu"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "−0.40%",
-         "value": -0.4,
+         "num": "−0.13%",
+         "value": -0.13,
          "src": {
           "k": "ret",
           "section": "fixed-income",
-          "id": "muni",
+          "id": "ihyu",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -123,8 +123,8 @@
          "t": " "
         },
         {
-         "num": "−0.33%",
-         "value": -0.33,
+         "num": "−0.10%",
+         "value": -0.1,
          "src": {
           "k": "ret",
           "section": "fixed-income",
@@ -137,17 +137,41 @@
          "t": "."
         }
        ],
-       "text": "Worst 1W: US Muni Bonds −0.40%, EM Govies Local CCY −0.33%."
+       "text": "Worst 1W: US HY Bonds −0.13%, EM Govies Local CCY −0.10%."
       }
      ],
-     "notes": [],
+     "notes": [
+      {
+       "key": "excluded",
+       "parts": [
+        {
+         "t": "Left out: "
+        },
+        {
+         "name": "US Muni Bonds",
+         "ref": {
+          "k": "row",
+          "section": "fixed-income",
+          "id": "muni"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Left out: US Muni Bonds (stale)."
+      }
+     ],
      "facts": {
       "lookback": "1W",
       "best": [
        {
         "id": "vgea",
         "label": "EUR Govies",
-        "value": 1.27,
+        "value": 0.79,
         "ref": {
          "k": "row",
          "section": "fixed-income",
@@ -155,31 +179,31 @@
         }
        },
        {
-        "id": "ibci",
-        "label": "EUR Infl. Protected Bonds",
-        "value": 1.0,
+        "id": "iglt",
+        "label": "UK Gilts",
+        "value": 0.79,
         "ref": {
          "k": "row",
          "section": "fixed-income",
-         "id": "ibci"
+         "id": "iglt"
         }
        }
       ],
       "worst": [
        {
-        "id": "muni",
-        "label": "US Muni Bonds",
-        "value": -0.4,
+        "id": "ihyu",
+        "label": "US HY Bonds",
+        "value": -0.13,
         "ref": {
          "k": "row",
          "section": "fixed-income",
-         "id": "muni"
+         "id": "ihyu"
         }
        },
        {
         "id": "spfa",
         "label": "EM Govies Local CCY",
-        "value": -0.33,
+        "value": -0.1,
         "ref": {
          "k": "row",
          "section": "fixed-income",
@@ -187,8 +211,19 @@
         }
        }
       ],
-      "n": 12,
-      "excluded": []
+      "n": 11,
+      "excluded": [
+       {
+        "id": "muni",
+        "label": "US Muni Bonds",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "fixed-income",
+         "id": "muni"
+        }
+       }
+      ]
      }
     }
    ]

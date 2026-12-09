@@ -1,47 +1,47 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T07:03:27Z",
+ "generated_at": "2026-12-09T19:27:06Z",
  "status": "status.json",
  "sections": {
   "asset-classes": {
    "path": "sections/asset-classes.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "equity-regions": {
    "path": "sections/equity-regions.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "equity-countries": {
    "path": "sections/equity-countries.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "us-majors": {
    "path": "sections/us-majors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "us-factors": {
    "path": "sections/us-factors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "us-sectors": {
    "path": "sections/us-sectors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "eu-sectors": {
    "path": "sections/eu-sectors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "fixed-income": {
    "path": "sections/fixed-income.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "commodity-sectors": {
    "path": "sections/commodity-sectors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "commodity-components": {
    "path": "sections/commodity-components.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "fx": {
    "path": "sections/fx.json",
@@ -51,43 +51,43 @@
  "history": {
   "asset-classes": {
    "path": "history/asset-classes.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "equity-regions": {
    "path": "history/equity-regions.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "equity-countries": {
    "path": "history/equity-countries.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "us-majors": {
    "path": "history/us-majors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "us-factors": {
    "path": "history/us-factors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "us-sectors": {
    "path": "history/us-sectors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "eu-sectors": {
    "path": "history/eu-sectors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "fixed-income": {
    "path": "history/fixed-income.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "commodity-sectors": {
    "path": "history/commodity-sectors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "commodity-components": {
    "path": "history/commodity-components.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "fx": {
    "path": "history/fx.json",
@@ -97,35 +97,35 @@
  "indicators": {
   "equity-regions": {
    "path": "indicators/equity-regions.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "equity-countries": {
    "path": "indicators/equity-countries.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "us-majors": {
    "path": "indicators/us-majors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "us-factors": {
    "path": "indicators/us-factors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "us-sectors": {
    "path": "indicators/us-sectors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "eu-sectors": {
    "path": "indicators/eu-sectors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "commodity-sectors": {
    "path": "indicators/commodity-sectors.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "commodity-components": {
    "path": "indicators/commodity-components.json",
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "fx": {
    "path": "indicators/fx.json",
@@ -649,25 +649,25 @@
   },
   "countries-regions/performance": {
    "path": "takeaways/countries-regions/performance.json",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "page": "countries-regions",
    "topic": "performance"
   },
   "countries-regions/technicals": {
    "path": "takeaways/countries-regions/technicals.json",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "page": "countries-regions",
    "topic": "technicals"
   },
   "us-majors-factors/performance": {
    "path": "takeaways/us-majors-factors/performance.json",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "page": "us-majors-factors",
    "topic": "performance"
   },
   "us-majors-factors/technicals": {
    "path": "takeaways/us-majors-factors/technicals.json",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "page": "us-majors-factors",
    "topic": "technicals"
   },
@@ -679,13 +679,13 @@
   },
   "us-sectors/performance": {
    "path": "takeaways/us-sectors/performance.json",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "page": "us-sectors",
    "topic": "performance"
   },
   "us-sectors/technicals": {
    "path": "takeaways/us-sectors/technicals.json",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "page": "us-sectors",
    "topic": "technicals"
   },
@@ -697,31 +697,31 @@
   },
   "eu-sectors/performance": {
    "path": "takeaways/eu-sectors/performance.json",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "page": "eu-sectors",
    "topic": "performance"
   },
   "eu-sectors/technicals": {
    "path": "takeaways/eu-sectors/technicals.json",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "page": "eu-sectors",
    "topic": "technicals"
   },
   "fixed-income/performance": {
    "path": "takeaways/fixed-income/performance.json",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "page": "fixed-income",
    "topic": "performance"
   },
   "commodities/performance": {
    "path": "takeaways/commodities/performance.json",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "page": "commodities",
    "topic": "performance"
   },
   "commodities/technicals": {
    "path": "takeaways/commodities/technicals.json",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "page": "commodities",
    "topic": "technicals"
   },

@@ -4,8 +4,8 @@
  "title": "Equity countries",
  "page": "countries-regions",
  "kind": "funds",
- "generated_at": "2026-12-08T22:38:05Z",
- "as_of": "2026-12-08",
+ "generated_at": "2026-12-09T19:27:06Z",
+ "as_of": "2026-12-09",
  "lookbacks": [
   "1D",
   "1W",
@@ -30,59 +30,59 @@
    "hedged": true,
    "fund_name": "iShares S&P 500 EUR Hedged UCITS ETF (Acc)",
    "first_close": "2011-03-24",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": -0.06,
-     "start": "2026-12-07",
+     "value": 0.64,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -2.54,
-     "start": "2026-12-01",
+     "value": -1.98,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -3.06,
-     "start": "2026-11-06",
+     "value": -3.64,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -6.55,
-     "start": "2026-09-08",
+     "value": -5.28,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -3.5,
-     "start": "2026-06-08",
+     "value": -1.48,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 3.08,
+     "value": 3.74,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 3.85,
-     "start": "2025-12-08",
+     "value": 4.27,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 15.55,
-     "start": "2024-12-06",
+     "value": 16.78,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 44.47,
-     "start": "2021-12-08",
+     "value": 45.15,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 188.54,
-     "start": "2016-12-08",
+     "value": 189.04,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -98,49 +98,49 @@
    "hedged": false,
    "fund_name": "Amundi Core Stoxx Europe 600 UCITS ETF Acc",
    "first_close": "2024-02-19",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": -0.15,
-     "start": "2026-12-07",
+     "value": 0.36,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 0.73,
-     "start": "2026-12-01",
+     "value": -0.09,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 1.05,
-     "start": "2026-11-06",
+     "value": 0.08,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 0.97,
-     "start": "2026-09-08",
+     "value": 2.79,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 6.0,
-     "start": "2026-06-08",
+     "value": 6.86,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 13.31,
+     "value": 13.71,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 16.12,
-     "start": "2025-12-08",
+     "value": 16.7,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 33.07,
-     "start": "2024-12-06",
+     "value": 33.38,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
@@ -148,7 +148,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 44.58,
+      "value": 45.09,
       "start": "2024-02-19"
      }
     },
@@ -157,7 +157,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 44.58,
+      "value": 45.09,
       "start": "2024-02-19"
      }
     }
@@ -174,59 +174,59 @@
    "hedged": false,
    "fund_name": "iShares Core FTSE 100 ETF GBP Acc",
    "first_close": "2010-03-16",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": -0.18,
-     "start": "2026-12-07",
+     "value": 0.44,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 1.42,
-     "start": "2026-12-01",
+     "value": 0.35,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 2.76,
-     "start": "2026-11-06",
+     "value": 2.15,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 4.52,
-     "start": "2026-09-08",
+     "value": 6.42,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 11.13,
-     "start": "2026-06-08",
+     "value": 12.8,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 18.43,
+     "value": 18.95,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 22.08,
-     "start": "2025-12-08",
+     "value": 22.84,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 39.65,
-     "start": "2024-12-06",
+     "value": 39.32,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 82.53,
-     "start": "2021-12-08",
+     "value": 83.46,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 129.85,
-     "start": "2016-12-08",
+     "value": 128.35,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -242,54 +242,54 @@
    "hedged": false,
    "fund_name": "Amundi MSCI Switzerland UCITS ETF-C EUR",
    "first_close": "2018-03-28",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": -0.37,
-     "start": "2026-12-07",
+     "value": -0.12,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 0.07,
-     "start": "2026-12-01",
+     "value": -1.04,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 0.33,
-     "start": "2026-11-06",
+     "value": -0.08,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 8.71,
-     "start": "2026-09-08",
+     "value": 10.58,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 12.19,
-     "start": "2026-06-08",
+     "value": 11.8,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 16.13,
+     "value": 15.99,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 19.85,
-     "start": "2025-12-08",
+     "value": 19.99,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 32.99,
-     "start": "2024-12-06",
+     "value": 33.2,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 42.59,
-     "start": "2021-12-08",
+     "value": 42.08,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
@@ -297,7 +297,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 147.58,
+      "value": 147.28,
       "start": "2018-03-28"
      }
     }
@@ -314,59 +314,59 @@
    "hedged": true,
    "fund_name": "iShares MSCI Japan EUR Hedged UCITS ETF (Acc)",
    "first_close": "2011-03-24",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": -0.41,
-     "start": "2026-12-07",
+     "value": 1.33,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -2.21,
-     "start": "2026-12-01",
+     "value": -1.39,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 1.79,
-     "start": "2026-11-06",
+     "value": 0.7,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -5.34,
-     "start": "2026-09-08",
+     "value": -2.59,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -1.91,
-     "start": "2026-06-08",
+     "value": 0.11,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 14.16,
+     "value": 15.68,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 15.97,
-     "start": "2025-12-08",
+     "value": 16.23,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 46.75,
-     "start": "2024-12-06",
+     "value": 48.25,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 121.92,
-     "start": "2021-12-08",
+     "value": 127.03,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 207.08,
-     "start": "2016-12-08",
+     "value": 207.61,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -382,59 +382,59 @@
    "hedged": false,
    "fund_name": "iShares MSCI Australia UCITS ETF USD (Acc)",
    "first_close": "2014-04-29",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": -0.75,
-     "start": "2026-12-07",
+     "value": 0.23,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 0.25,
-     "start": "2026-12-01",
+     "value": -1.22,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -1.08,
-     "start": "2026-11-06",
+     "value": -0.8,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 0.89,
-     "start": "2026-09-08",
+     "value": 2.6,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 8.41,
-     "start": "2026-06-08",
+     "value": 9.05,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 17.38,
+     "value": 17.65,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 19.07,
-     "start": "2025-12-08",
+     "value": 18.68,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 14.03,
-     "start": "2024-12-06",
+     "value": 12.6,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 43.83,
-     "start": "2021-12-08",
+     "value": 44.33,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 99.96,
-     "start": "2016-12-08",
+     "value": 98.46,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -450,59 +450,59 @@
    "hedged": false,
    "fund_name": "Xtrackers MSCI China UCITS ETF 1C",
    "first_close": "2011-10-04",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": 0.1,
-     "start": "2026-12-07",
+     "value": 0.46,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -2.16,
-     "start": "2026-12-01",
+     "value": -0.71,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -7.34,
-     "start": "2026-11-06",
+     "value": -5.52,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -7.08,
-     "start": "2026-09-08",
+     "value": -5.81,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -7.59,
-     "start": "2026-06-08",
+     "value": -7.04,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -16.24,
+     "value": -15.86,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -17.69,
-     "start": "2025-12-08",
+     "value": -16.31,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": -0.63,
-     "start": "2024-12-06",
+     "value": -7.43,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": -17.36,
-     "start": "2021-12-08",
+     "value": -17.37,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 17.83,
-     "start": "2016-12-08",
+     "value": 18.06,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -518,54 +518,54 @@
    "hedged": false,
    "fund_name": "iShares MSCI India UCITS ETF USD Acc",
    "first_close": "2018-05-31",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": 0.18,
-     "start": "2026-12-07",
+     "value": 0.07,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -0.11,
-     "start": "2026-12-01",
+     "value": 0.7,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 7.48,
-     "start": "2026-11-06",
+     "value": 6.95,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 16.06,
-     "start": "2026-09-08",
+     "value": 17.37,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 20.83,
-     "start": "2026-06-08",
+     "value": 20.53,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 5.97,
+     "value": 6.05,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 6.11,
-     "start": "2025-12-08",
+     "value": 5.91,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": -6.87,
-     "start": "2024-12-06",
+     "value": -6.47,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 27.83,
-     "start": "2021-12-08",
+     "value": 27.36,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
@@ -573,7 +573,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 97.21,
+      "value": 97.34,
       "start": "2018-05-31"
      }
     }
@@ -590,54 +590,54 @@
    "hedged": false,
    "fund_name": "Amundi MSCI Brazil UCITS ETF Acc",
    "first_close": "2019-03-15",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": -3.31,
-     "start": "2026-12-07",
+     "value": 3.55,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -8.41,
-     "start": "2026-12-01",
+     "value": -3.22,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -3.62,
-     "start": "2026-11-06",
+     "value": -0.42,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -17.35,
-     "start": "2026-09-08",
+     "value": -11.96,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -3.58,
-     "start": "2026-06-08",
+     "value": -0.38,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 4.52,
+     "value": 8.24,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 3.97,
-     "start": "2025-12-08",
+     "value": 7.91,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 29.78,
-     "start": "2024-12-06",
+     "value": 33.54,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 51.4,
-     "start": "2021-12-08",
+     "value": 58.61,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
@@ -645,7 +645,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 12.46,
+      "value": 16.46,
       "start": "2019-03-15"
      }
     }
@@ -662,54 +662,54 @@
    "hedged": false,
    "fund_name": "Amundi MSCI Korea UCITS ETF Acc",
    "first_close": "2019-02-26",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": 0.97,
-     "start": "2026-12-07",
+     "value": 2.43,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -2.77,
-     "start": "2026-12-01",
+     "value": 0.08,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 6.63,
-     "start": "2026-11-06",
+     "value": 7.65,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -19.78,
-     "start": "2026-09-08",
+     "value": -17.72,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -17.49,
-     "start": "2026-06-08",
+     "value": -13.71,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 59.07,
+     "value": 62.93,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 67.55,
-     "start": "2025-12-08",
+     "value": 71.28,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 173.31,
-     "start": "2024-12-06",
+     "value": 186.7,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 101.14,
-     "start": "2021-12-08",
+     "value": 105.66,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
@@ -717,7 +717,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 171.16,
+      "value": 177.74,
       "start": "2019-02-26"
      }
     }
@@ -734,59 +734,59 @@
    "hedged": false,
    "fund_name": "Xtrackers MSCI Mexico UCITS ETF 1C",
    "first_close": "2010-03-26",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": -0.59,
-     "start": "2026-12-07",
+     "value": 0.28,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -2.98,
-     "start": "2026-12-01",
+     "value": -2.28,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -4.18,
-     "start": "2026-11-06",
+     "value": -3.49,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 0.08,
-     "start": "2026-09-08",
+     "value": 0.09,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 2.98,
-     "start": "2026-06-08",
+     "value": 4.32,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 11.97,
+     "value": 12.28,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 15.59,
-     "start": "2025-12-08",
+     "value": 15.51,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 49.25,
-     "start": "2024-12-06",
+     "value": 47.97,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 81.69,
-     "start": "2021-12-08",
+     "value": 81.24,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 100.63,
-     "start": "2016-12-08",
+     "value": 95.18,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -802,59 +802,59 @@
    "hedged": false,
    "fund_name": "iShares MSCI South Africa UCITS ETF USD (Acc)",
    "first_close": "2010-01-22",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": 0.67,
-     "start": "2026-12-07",
+     "value": 1.2,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 1.39,
-     "start": "2026-12-01",
+     "value": 1.72,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -5.16,
-     "start": "2026-11-06",
+     "value": -6.06,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -8.04,
-     "start": "2026-09-08",
+     "value": -6.26,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 3.04,
-     "start": "2026-06-08",
+     "value": 4.28,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -1.95,
+     "value": -0.77,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 6.61,
-     "start": "2025-12-08",
+     "value": 7.57,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 43.7,
-     "start": "2024-12-06",
+     "value": 42.81,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 73.9,
-     "start": "2021-12-08",
+     "value": 79.35,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 86.04,
-     "start": "2016-12-08",
+     "value": 85.82,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -870,54 +870,54 @@
    "hedged": false,
    "fund_name": "Amundi MSCI Turkey UCITS ETF Acc",
    "first_close": "2019-03-15",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": -0.38,
-     "start": "2026-12-07",
+     "value": 2.32,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -4.71,
-     "start": "2026-12-01",
+     "value": -2.29,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -5.1,
-     "start": "2026-11-06",
+     "value": -4.83,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -17.35,
-     "start": "2026-09-08",
+     "value": -15.74,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -9.47,
-     "start": "2026-06-08",
+     "value": -6.15,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 7.7,
+     "value": 10.2,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 7.33,
-     "start": "2025-12-08",
+     "value": 9.0,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": -9.59,
-     "start": "2024-12-06",
+     "value": -8.9,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 110.05,
-     "start": "2021-12-08",
+     "value": 114.35,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
@@ -925,7 +925,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 45.14,
+      "value": 48.51,
       "start": "2019-03-15"
      }
     }
@@ -942,54 +942,54 @@
    "hedged": false,
    "fund_name": "iShares MSCI Saudi Arabia Capped UCITS ETF USD (Acc)",
    "first_close": "2019-04-18",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": -0.48,
-     "start": "2026-12-07",
+     "value": -0.27,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -0.79,
-     "start": "2026-12-01",
+     "value": -1.41,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 2.82,
-     "start": "2026-11-06",
+     "value": 2.34,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -0.39,
-     "start": "2026-09-08",
+     "value": -0.11,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 1.79,
-     "start": "2026-06-08",
+     "value": 0.81,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 10.52,
+     "value": 10.23,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 8.01,
-     "start": "2025-12-08",
+     "value": 7.15,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": -5.91,
-     "start": "2024-12-06",
+     "value": -7.87,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 7.37,
-     "start": "2021-12-08",
+     "value": 7.6,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
@@ -997,7 +997,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 23.04,
+      "value": 22.71,
       "start": "2019-04-18"
      }
     }
@@ -1014,59 +1014,59 @@
    "hedged": false,
    "fund_name": "iShares MSCI Poland UCITS ETF USD (Acc)",
    "first_close": "2011-01-21",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": -2.53,
-     "start": "2026-12-07",
+     "value": 0.64,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -2.17,
-     "start": "2026-12-01",
+     "value": -1.56,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -2.25,
-     "start": "2026-11-06",
+     "value": -2.03,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -4.65,
-     "start": "2026-09-08",
+     "value": -3.57,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 11.49,
-     "start": "2026-06-08",
+     "value": 12.2,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 27.48,
+     "value": 28.3,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 38.2,
-     "start": "2025-12-08",
+     "value": 36.1,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 86.28,
-     "start": "2024-12-06",
+     "value": 86.66,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 123.01,
-     "start": "2021-12-08",
+     "value": 126.27,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 148.03,
-     "start": "2016-12-08",
+     "value": 151.71,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -1082,54 +1082,54 @@
    "hedged": false,
    "fund_name": "Amundi MSCI Indonesia UCITS ETF Acc",
    "first_close": "2019-03-15",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": 0.47,
-     "start": "2026-12-07",
+     "value": -1.34,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -2.86,
-     "start": "2026-12-01",
+     "value": -3.04,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 10.22,
-     "start": "2026-11-06",
+     "value": 7.87,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -9.94,
-     "start": "2026-09-08",
+     "value": -10.26,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 9.06,
-     "start": "2026-06-08",
+     "value": 1.51,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -39.1,
+     "value": -39.91,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -40.28,
-     "start": "2025-12-08",
+     "value": -40.52,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": -49.58,
-     "start": "2024-12-06",
+     "value": -51.35,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": -46.02,
-     "start": "2021-12-08",
+     "value": -46.6,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
@@ -1137,7 +1137,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": -46.56,
+      "value": -47.27,
       "start": "2019-03-15"
      }
     }
@@ -1154,59 +1154,59 @@
    "hedged": false,
    "fund_name": "Xtrackers MSCI Taiwan UCITS ETF 1C",
    "first_close": "2008-01-02",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-08T22:38:05Z",
+   "last_success": "2026-12-09T19:27:06Z",
    "returns": {
     "1D": {
-     "value": 0.33,
-     "start": "2026-12-07",
+     "value": 2.18,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -9.6,
-     "start": "2026-12-01",
+     "value": -4.59,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -2.97,
-     "start": "2026-11-06",
+     "value": -5.1,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -18.89,
-     "start": "2026-09-08",
+     "value": -16.45,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -12.05,
-     "start": "2026-06-08",
+     "value": -9.5,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 44.31,
+     "value": 47.45,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 45.83,
-     "start": "2025-12-08",
+     "value": 48.4,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 69.86,
-     "start": "2024-12-06",
+     "value": 72.71,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 113.16,
-     "start": "2021-12-08",
+     "value": 116.64,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 412.07,
-     "start": "2016-12-08",
+     "value": 419.32,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }

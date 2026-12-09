@@ -3,8 +3,8 @@
  "page": "commodities",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-09T02:55:16Z",
- "as_of": "2026-12-08",
+ "generated_at": "2026-12-09T19:27:06Z",
+ "as_of": "2026-12-09",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-08",
+     "as_of": "2026-12-09",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-09T02:55:16Z",
+     "last_success": "2026-12-09T19:27:06Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -60,10 +60,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-08",
+     "as_of": "2026-12-09",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-09T02:55:16Z",
+     "last_success": "2026-12-09T19:27:06Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -85,8 +85,8 @@
          "t": " "
         },
         {
-         "num": "79.0",
-         "value": 79.0,
+         "num": "82.4",
+         "value": 82.4,
          "src": {
           "k": "rsi",
           "section": "commodity-components",
@@ -98,16 +98,40 @@
          "t": "."
         }
        ],
-       "text": "Overbought (RSI above 70): Cotton 79.0."
+       "text": "Overbought (RSI above 70): Cotton 82.4."
       },
       {
        "key": "oversold",
        "parts": [
         {
-         "t": "Oversold (RSI below 30): none."
+         "t": "Oversold (RSI below 30): "
+        },
+        {
+         "name": "Wheat",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "ewat"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "28.3",
+         "value": 28.3,
+         "src": {
+          "k": "rsi",
+          "section": "commodity-components",
+          "id": "ewat"
+         },
+         "tone": null
+        },
+        {
+         "t": "."
         }
        ],
-       "text": "Oversold (RSI below 30): none."
+       "text": "Oversold (RSI below 30): Wheat 28.3."
       }
      ],
      "notes": [
@@ -141,25 +165,11 @@
          "t": ", "
         },
         {
-         "name": "Zinc",
+         "name": "Aluminium",
          "ref": {
           "k": "row",
           "section": "commodity-components",
-          "id": "eznc"
-         }
-        },
-        {
-         "t": " (stale)"
-        },
-        {
-         "t": ", "
-        },
-        {
-         "name": "Nickel",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "enik"
+          "id": "ealu"
          }
         },
         {
@@ -169,7 +179,7 @@
          "t": "."
         }
        ],
-       "text": "Left out: Soybeans (stale), Zinc (stale), Nickel (stale)."
+       "text": "Left out: Soybeans (stale), Aluminium (stale)."
       }
      ],
      "facts": {
@@ -178,7 +188,7 @@
        {
         "id": "ectn",
         "label": "Cotton",
-        "rsi": 79.0,
+        "rsi": 82.4,
         "ref": {
          "k": "row",
          "section": "commodity-components",
@@ -187,9 +197,20 @@
        }
       ],
       "more_overbought": 0,
-      "oversold": [],
+      "oversold": [
+       {
+        "id": "ewat",
+        "label": "Wheat",
+        "rsi": 28.3,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "ewat"
+        }
+       }
+      ],
       "more_oversold": 0,
-      "n": 12,
+      "n": 13,
       "excluded": [
        {
         "id": "esoy",
@@ -202,23 +223,13 @@
         }
        },
        {
-        "id": "eznc",
-        "label": "Zinc",
+        "id": "ealu",
+        "label": "Aluminium",
         "reason": "stale",
         "ref": {
          "k": "row",
          "section": "commodity-components",
-         "id": "eznc"
-        }
-       },
-       {
-        "id": "enik",
-        "label": "Nickel",
-        "reason": "stale",
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "enik"
+         "id": "ealu"
         }
        }
       ]

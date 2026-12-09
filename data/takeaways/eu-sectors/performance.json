@@ -3,8 +3,8 @@
  "page": "eu-sectors",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-09T02:55:16Z",
- "as_of": "2026-12-08",
+ "generated_at": "2026-12-09T19:27:06Z",
+ "as_of": "2026-12-09",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-08",
+     "as_of": "2026-12-09",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-09T02:55:16Z",
+     "last_success": "2026-12-09T19:27:06Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -26,31 +26,6 @@
        "parts": [
         {
          "t": "Best 1W: "
-        },
-        {
-         "name": "Health Care",
-         "ref": {
-          "k": "row",
-          "section": "eu-sectors",
-          "id": "stwx"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+2.22%",
-         "value": 2.22,
-         "src": {
-          "k": "ret",
-          "section": "eu-sectors",
-          "id": "stwx",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "Communications",
@@ -64,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+1.61%",
-         "value": 1.61,
+         "num": "+1.76%",
+         "value": 1.76,
          "src": {
           "k": "ret",
           "section": "eu-sectors",
@@ -75,16 +50,66 @@
          "tone": "good"
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "Industrials",
+         "ref": {
+          "k": "row",
+          "section": "eu-sectors",
+          "id": "stqx"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+1.19%",
+         "value": 1.19,
+         "src": {
+          "k": "ret",
+          "section": "eu-sectors",
+          "id": "stqx",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Best 1W: Health Care +2.22%, Communications +1.61%."
+       "text": "Best 1W: Communications +1.76%, Industrials +1.19%."
       },
       {
        "key": "worst",
        "parts": [
         {
          "t": "Worst 1W: "
+        },
+        {
+         "name": "Energy",
+         "ref": {
+          "k": "row",
+          "section": "eu-sectors",
+          "id": "stnx"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−0.91%",
+         "value": -0.91,
+         "src": {
+          "k": "ret",
+          "section": "eu-sectors",
+          "id": "stnx",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
         },
         {
          "name": "Financials",
@@ -98,8 +123,8 @@
          "t": " "
         },
         {
-         "num": "−0.90%",
-         "value": -0.9,
+         "num": "−0.66%",
+         "value": -0.66,
          "src": {
           "k": "ret",
           "section": "eu-sectors",
@@ -109,35 +134,10 @@
          "tone": "bad"
         },
         {
-         "t": ", "
-        },
-        {
-         "name": "Cons. Discretionary",
-         "ref": {
-          "k": "row",
-          "section": "eu-sectors",
-          "id": "strx"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "−0.21%",
-         "value": -0.21,
-         "src": {
-          "k": "ret",
-          "section": "eu-sectors",
-          "id": "strx",
-          "lookback": "1W"
-         },
-         "tone": "bad"
-        },
-        {
          "t": "."
         }
        ],
-       "text": "Worst 1W: Financials −0.90%, Cons. Discretionary −0.21%."
+       "text": "Worst 1W: Energy −0.91%, Financials −0.66%."
       }
      ],
      "notes": [
@@ -169,45 +169,45 @@
       "lookback": "1W",
       "best": [
        {
-        "id": "stwx",
-        "label": "Health Care",
-        "value": 2.22,
-        "ref": {
-         "k": "row",
-         "section": "eu-sectors",
-         "id": "stwx"
-        }
-       },
-       {
         "id": "sttx",
         "label": "Communications",
-        "value": 1.61,
+        "value": 1.76,
         "ref": {
          "k": "row",
          "section": "eu-sectors",
          "id": "sttx"
         }
+       },
+       {
+        "id": "stqx",
+        "label": "Industrials",
+        "value": 1.19,
+        "ref": {
+         "k": "row",
+         "section": "eu-sectors",
+         "id": "stqx"
+        }
        }
       ],
       "worst": [
        {
+        "id": "stnx",
+        "label": "Energy",
+        "value": -0.91,
+        "ref": {
+         "k": "row",
+         "section": "eu-sectors",
+         "id": "stnx"
+        }
+       },
+       {
         "id": "stzx",
         "label": "Financials",
-        "value": -0.9,
+        "value": -0.66,
         "ref": {
          "k": "row",
          "section": "eu-sectors",
          "id": "stzx"
-        }
-       },
-       {
-        "id": "strx",
-        "label": "Cons. Discretionary",
-        "value": -0.21,
-        "ref": {
-         "k": "row",
-         "section": "eu-sectors",
-         "id": "strx"
         }
        }
       ],
