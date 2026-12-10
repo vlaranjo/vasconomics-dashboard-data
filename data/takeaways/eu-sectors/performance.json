@@ -3,7 +3,7 @@
  "page": "eu-sectors",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-10T08:36:11Z",
+ "generated_at": "2026-12-10T10:45:03Z",
  "as_of": "2026-12-09",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-09",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-10T08:36:11Z",
+     "last_success": "2026-12-10T10:45:03Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -26,6 +26,31 @@
        "parts": [
         {
          "t": "Best 1W: "
+        },
+        {
+         "name": "Materials",
+         "ref": {
+          "k": "row",
+          "section": "eu-sectors",
+          "id": "stpx"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+2.60%",
+         "value": 2.6,
+         "src": {
+          "k": "ret",
+          "section": "eu-sectors",
+          "id": "stpx",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": ", "
         },
         {
          "name": "Communications",
@@ -50,35 +75,10 @@
          "tone": "good"
         },
         {
-         "t": ", "
-        },
-        {
-         "name": "Industrials",
-         "ref": {
-          "k": "row",
-          "section": "eu-sectors",
-          "id": "stqx"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+1.19%",
-         "value": 1.19,
-         "src": {
-          "k": "ret",
-          "section": "eu-sectors",
-          "id": "stqx",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
          "t": "."
         }
        ],
-       "text": "Best 1W: Communications +1.76%, Industrials +1.19%."
+       "text": "Best 1W: Materials +2.60%, Communications +1.76%."
       },
       {
        "key": "worst",
@@ -140,34 +140,20 @@
        "text": "Worst 1W: Energy −0.91%, Financials −0.66%."
       }
      ],
-     "notes": [
-      {
-       "key": "excluded",
-       "parts": [
-        {
-         "t": "Left out: "
-        },
-        {
-         "name": "Materials",
-         "ref": {
-          "k": "row",
-          "section": "eu-sectors",
-          "id": "stpx"
-         }
-        },
-        {
-         "t": " (stale)"
-        },
-        {
-         "t": "."
-        }
-       ],
-       "text": "Left out: Materials (stale)."
-      }
-     ],
+     "notes": [],
      "facts": {
       "lookback": "1W",
       "best": [
+       {
+        "id": "stpx",
+        "label": "Materials",
+        "value": 2.6,
+        "ref": {
+         "k": "row",
+         "section": "eu-sectors",
+         "id": "stpx"
+        }
+       },
        {
         "id": "sttx",
         "label": "Communications",
@@ -176,16 +162,6 @@
          "k": "row",
          "section": "eu-sectors",
          "id": "sttx"
-        }
-       },
-       {
-        "id": "stqx",
-        "label": "Industrials",
-        "value": 1.19,
-        "ref": {
-         "k": "row",
-         "section": "eu-sectors",
-         "id": "stqx"
         }
        }
       ],
@@ -211,19 +187,8 @@
         }
        }
       ],
-      "n": 9,
-      "excluded": [
-       {
-        "id": "stpx",
-        "label": "Materials",
-        "reason": "stale",
-        "ref": {
-         "k": "row",
-         "section": "eu-sectors",
-         "id": "stpx"
-        }
-       }
-      ]
+      "n": 10,
+      "excluded": []
      }
     }
    ]
