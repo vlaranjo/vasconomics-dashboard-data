@@ -4,8 +4,8 @@
  "title": "Currency pairs (foreign units per 1 EUR)",
  "page": "fx",
  "kind": "fx",
- "generated_at": "2026-12-09T19:27:06Z",
- "as_of": "2026-12-08",
+ "generated_at": "2026-12-10T01:44:37Z",
+ "as_of": "2026-12-09",
  "lookbacks": [
   "1D",
   "1W",
@@ -25,59 +25,59 @@
    "ticker": "EURUSD=X",
    "currency": "USD",
    "first_close": "2003-12-01",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 0.46,
-     "start": "2026-12-07",
+     "value": -0.05,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -0.11,
-     "start": "2026-12-01",
+     "value": 0.07,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -3.18,
-     "start": "2026-11-06",
+     "value": -2.52,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -6.5,
-     "start": "2026-09-08",
+     "value": -6.55,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -5.65,
-     "start": "2026-06-08",
+     "value": -5.75,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -7.46,
+     "value": -7.5,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": -6.6,
-     "start": "2025-12-08",
+     "value": -6.66,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 2.7,
-     "start": "2024-12-06",
+     "value": 2.84,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": -3.59,
-     "start": "2021-12-08",
+     "value": -4.23,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 1.02,
-     "start": "2016-12-08",
+     "value": 2.3,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -88,59 +88,59 @@
    "ticker": "EURGBP=X",
    "currency": "GBP",
    "first_close": "1999-01-04",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 0.36,
-     "start": "2026-12-07",
+     "value": -0.19,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 0.22,
-     "start": "2026-12-01",
+     "value": 0.06,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 0.23,
-     "start": "2026-11-06",
+     "value": 0.05,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -2.56,
-     "start": "2026-09-08",
+     "value": -2.77,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -3.2,
-     "start": "2026-06-08",
+     "value": -3.45,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -4.12,
+     "value": -4.3,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": -4.26,
-     "start": "2025-12-08",
+     "value": -4.43,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 0.81,
-     "start": "2024-12-06",
+     "value": 0.73,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": -1.73,
-     "start": "2021-12-08",
+     "value": -2.79,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": -1.84,
-     "start": "2016-12-08",
+     "value": -1.1,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -151,59 +151,59 @@
    "ticker": "EURCHF=X",
    "currency": "CHF",
    "first_close": "2003-01-23",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 0.31,
-     "start": "2026-12-07",
+     "value": 0.35,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 1.18,
-     "start": "2026-12-01",
+     "value": 1.1,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 1.2,
-     "start": "2026-11-06",
+     "value": 1.78,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -1.49,
-     "start": "2026-09-08",
+     "value": -1.16,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 0.97,
-     "start": "2026-06-08",
+     "value": 1.06,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -0.38,
+     "value": -0.03,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": -1.1,
-     "start": "2025-12-08",
+     "value": -0.98,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": -0.35,
-     "start": "2024-12-06",
+     "value": 0.16,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": -11.1,
-     "start": "2021-12-08",
+     "value": -10.92,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": -14.47,
-     "start": "2016-12-08",
+     "value": -13.82,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -214,59 +214,59 @@
    "ticker": "EURHUF=X",
    "currency": "HUF",
    "first_close": "2003-12-01",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": -0.01,
-     "start": "2026-12-07",
+     "value": -0.09,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -0.14,
-     "start": "2026-12-01",
+     "value": -0.15,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 1.22,
-     "start": "2026-11-06",
+     "value": 1.57,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 1.46,
-     "start": "2026-09-08",
+     "value": 1.27,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 4.0,
-     "start": "2026-06-08",
+     "value": 3.84,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -4.44,
+     "value": -4.53,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": -3.38,
-     "start": "2025-12-08",
+     "value": -4.25,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": -10.71,
-     "start": "2024-12-06",
+     "value": -11.05,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 0.36,
-     "start": "2021-12-08",
+     "value": 0.84,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 17.65,
-     "start": "2016-12-08",
+     "value": 17.02,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -277,59 +277,59 @@
    "ticker": "EURPLN=X",
    "currency": "PLN",
    "first_close": "2002-04-01",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": -0.49,
-     "start": "2026-12-07",
+     "value": 0.6,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -0.82,
-     "start": "2026-12-01",
+     "value": 0.34,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 0.56,
-     "start": "2026-11-06",
+     "value": 1.37,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 2.73,
-     "start": "2026-09-08",
+     "value": 3.26,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 4.3,
-     "start": "2026-06-08",
+     "value": 5.03,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 4.89,
+     "value": 5.51,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": 4.65,
-     "start": "2025-12-08",
+     "value": 5.16,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 3.83,
-     "start": "2024-12-06",
+     "value": 4.37,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": -3.35,
-     "start": "2021-12-08",
+     "value": -3.38,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 0.02,
-     "start": "2016-12-08",
+     "value": 0.35,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -340,59 +340,59 @@
    "ticker": "EURNOK=X",
    "currency": "NOK",
    "first_close": "2000-03-15",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 0.18,
-     "start": "2026-12-07",
+     "value": -0.38,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
      "value": 0.5,
-     "start": "2026-12-01",
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 3.02,
-     "start": "2026-11-06",
+     "value": 1.63,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -0.16,
-     "start": "2026-09-08",
+     "value": -0.01,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -1.26,
-     "start": "2026-06-08",
+     "value": -1.86,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -8.9,
+     "value": -9.24,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": -8.59,
-     "start": "2025-12-08",
+     "value": -9.05,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": -7.92,
-     "start": "2024-12-06",
+     "value": -9.05,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 5.89,
-     "start": "2021-12-08",
+     "value": 6.5,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 19.69,
-     "start": "2016-12-08",
+     "value": 19.76,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -403,59 +403,59 @@
    "ticker": "EURSEK=X",
    "currency": "SEK",
    "first_close": "1998-11-18",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": -0.06,
-     "start": "2026-12-07",
+     "value": 0.2,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 0.14,
-     "start": "2026-12-01",
+     "value": 0.43,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 1.88,
-     "start": "2026-11-06",
+     "value": 1.97,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 0.61,
-     "start": "2026-09-08",
+     "value": 0.9,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 2.92,
-     "start": "2026-06-08",
+     "value": 3.31,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 3.86,
+     "value": 4.06,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": 2.57,
-     "start": "2025-12-08",
+     "value": 2.83,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": -2.29,
-     "start": "2024-12-06",
+     "value": -2.57,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 9.36,
-     "start": "2021-12-08",
+     "value": 9.7,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 15.02,
-     "start": "2016-12-08",
+     "value": 16.05,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -466,59 +466,59 @@
    "ticker": "EURJPY=X",
    "currency": "JPY",
    "first_close": "2003-01-23",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 0.21,
-     "start": "2026-12-07",
+     "value": 0.2,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 0.35,
-     "start": "2026-12-01",
+     "value": 0.08,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -1.43,
-     "start": "2026-11-06",
+     "value": -1.02,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -2.57,
-     "start": "2026-09-08",
+     "value": -2.13,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -5.65,
-     "start": "2026-06-08",
+     "value": -5.42,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -5.13,
+     "value": -4.94,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": -3.6,
-     "start": "2025-12-08",
+     "value": -3.72,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 9.63,
-     "start": "2024-12-06",
+     "value": 10.15,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 36.22,
-     "start": "2021-12-08",
+     "value": 35.43,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 42.47,
-     "start": "2016-12-08",
+     "value": 44.16,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -529,59 +529,59 @@
    "ticker": "EURCNY=X",
    "currency": "CNY",
    "first_close": "2003-12-01",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 0.4,
-     "start": "2026-12-07",
+     "value": 0.06,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -0.08,
-     "start": "2026-12-01",
+     "value": 0.22,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -3.5,
-     "start": "2026-11-06",
+     "value": -2.56,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -7.12,
-     "start": "2026-09-08",
+     "value": -7.06,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
      "value": -7.03,
-     "start": "2026-06-08",
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -11.83,
+     "value": -11.78,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": -11.94,
-     "start": "2025-12-08",
+     "value": -11.9,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": -5.69,
-     "start": "2024-12-06",
+     "value": -5.59,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 1.14,
-     "start": "2021-12-08",
+     "value": 0.9,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": -1.91,
-     "start": "2016-12-08",
+     "value": -0.6,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -592,59 +592,59 @@
    "ticker": "EURAUD=X",
    "currency": "AUD",
    "first_close": "2003-12-01",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 0.58,
-     "start": "2026-12-07",
+     "value": -0.04,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 0.43,
-     "start": "2026-12-01",
+     "value": 0.76,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 2.01,
-     "start": "2026-11-06",
+     "value": 1.79,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 2.63,
-     "start": "2026-09-08",
+     "value": 2.59,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 1.02,
-     "start": "2026-06-08",
+     "value": 0.87,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -5.79,
+     "value": -5.82,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": -5.79,
-     "start": "2025-12-08",
+     "value": -5.94,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 0.72,
-     "start": "2024-12-06",
+     "value": 0.07,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 4.46,
-     "start": "2021-12-08",
+     "value": 4.4,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 14.98,
-     "start": "2016-12-08",
+     "value": 16.04,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -655,59 +655,59 @@
    "ticker": "EURNZD=X",
    "currency": "NZD",
    "first_close": "2003-12-01",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 0.07,
-     "start": "2026-12-07",
+     "value": -0.32,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 0.43,
-     "start": "2026-12-01",
+     "value": 0.1,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 0.34,
-     "start": "2026-11-06",
+     "value": 0.09,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 1.87,
-     "start": "2026-09-08",
+     "value": 1.14,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 1.31,
-     "start": "2026-06-08",
+     "value": 1.05,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -0.73,
+     "value": -1.04,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": -0.07,
-     "start": "2025-12-08",
+     "value": -0.36,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 11.89,
-     "start": "2024-12-06",
+     "value": 10.92,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 21.28,
-     "start": "2021-12-08",
+     "value": 20.45,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 34.41,
-     "start": "2016-12-08",
+     "value": 35.73,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -718,59 +718,59 @@
    "ticker": "EURINR=X",
    "currency": "INR",
    "first_close": "2003-12-01",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 0.12,
-     "start": "2026-12-07",
+     "value": -0.26,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 0.34,
-     "start": "2026-12-01",
+     "value": 0.1,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -4.97,
-     "start": "2026-11-06",
+     "value": -3.9,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -8.26,
-     "start": "2026-09-08",
+     "value": -8.81,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -8.49,
-     "start": "2026-06-08",
+     "value": -8.9,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -4.4,
+     "value": -4.65,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": -2.88,
-     "start": "2025-12-08",
+     "value": -4.17,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 12.47,
-     "start": "2024-12-06",
+     "value": 13.32,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 18.6,
-     "start": "2021-12-08",
+     "value": 17.59,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 38.97,
-     "start": "2016-12-08",
+     "value": 40.49,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -781,59 +781,59 @@
    "ticker": "EURCAD=X",
    "currency": "CAD",
    "first_close": "2003-12-01",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 0.61,
-     "start": "2026-12-07",
+     "value": -0.08,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -0.32,
-     "start": "2026-12-01",
+     "value": -0.11,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": -1.56,
-     "start": "2026-11-06",
+     "value": -1.63,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": -3.48,
-     "start": "2026-09-08",
+     "value": -3.36,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -3.58,
-     "start": "2026-06-08",
+     "value": -3.79,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -3.68,
+     "value": -3.76,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": -3.8,
-     "start": "2025-12-08",
+     "value": -3.97,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 4.38,
-     "start": "2024-12-06",
+     "value": 3.56,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 8.68,
-     "start": "2021-12-08",
+     "value": 7.85,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 8.87,
-     "start": "2016-12-08",
+     "value": 10.48,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -844,59 +844,59 @@
    "ticker": "EURBRL=X",
    "currency": "BRL",
    "first_close": "2003-12-01",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 0.19,
-     "start": "2026-12-07",
+     "value": 0.31,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 2.1,
-     "start": "2026-12-01",
+     "value": 2.23,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 0.12,
-     "start": "2026-11-06",
+     "value": 1.12,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 3.77,
-     "start": "2026-09-08",
+     "value": 4.96,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 3.65,
-     "start": "2026-06-08",
+     "value": 3.47,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -3.83,
+     "value": -3.53,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": 0.31,
-     "start": "2025-12-08",
+     "value": -1.8,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": -2.78,
-     "start": "2024-12-06",
+     "value": -2.16,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": -2.26,
-     "start": "2021-12-08",
+     "value": -1.18,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 70.02,
-     "start": "2016-12-08",
+     "value": 73.18,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -907,59 +907,59 @@
    "ticker": "EURMXN=X",
    "currency": "MXN",
    "first_close": "2003-12-01",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 0.87,
-     "start": "2026-12-07",
+     "value": 0.15,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 0.64,
-     "start": "2026-12-01",
+     "value": 1.09,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 2.23,
-     "start": "2026-11-06",
+     "value": 3.91,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 9.39,
-     "start": "2026-09-08",
+     "value": 9.8,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 7.12,
-     "start": "2026-06-08",
+     "value": 7.24,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 2.0,
+     "value": 2.16,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": 1.91,
-     "start": "2025-12-08",
+     "value": 1.56,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 0.81,
-     "start": "2024-12-06",
+     "value": 1.31,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": -9.06,
-     "start": "2021-12-08",
+     "value": -9.11,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": -1.46,
-     "start": "2016-12-08",
+     "value": 0.11,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -970,59 +970,59 @@
    "ticker": "EURCLP=X",
    "currency": "CLP",
    "first_close": "2006-05-16",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": -0.15,
-     "start": "2026-12-07",
+     "value": -0.24,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -0.87,
-     "start": "2026-12-01",
+     "value": -1.34,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 3.35,
-     "start": "2026-11-06",
+     "value": 1.94,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 3.06,
-     "start": "2026-09-08",
+     "value": 2.84,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": 5.82,
-     "start": "2026-06-08",
+     "value": 4.49,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": 2.63,
+     "value": 2.38,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": 3.16,
-     "start": "2025-12-08",
+     "value": 2.0,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": 7.75,
-     "start": "2024-12-06",
+     "value": 7.16,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 16.27,
-     "start": "2021-12-08",
+     "value": 16.32,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 57.76,
-     "start": "2016-12-08",
+     "value": 56.81,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -1033,59 +1033,59 @@
    "ticker": "EURCOP=X",
    "currency": "COP",
    "first_close": "2002-04-01",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 1.04,
-     "start": "2026-12-07",
+     "value": -0.39,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": -0.19,
-     "start": "2026-12-01",
+     "value": -0.73,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 5.66,
-     "start": "2026-11-06",
+     "value": 5.32,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 4.4,
-     "start": "2026-09-08",
+     "value": 4.97,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -10.19,
-     "start": "2026-06-08",
+     "value": -10.38,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -15.66,
+     "value": -15.99,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": -15.92,
-     "start": "2025-12-08",
+     "value": -17.06,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": -20.62,
-     "start": "2024-12-06",
+     "value": -20.83,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": -15.96,
-     "start": "2021-12-08",
+     "value": -15.97,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 16.06,
-     "start": "2016-12-08",
+     "value": 14.89,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
@@ -1096,59 +1096,59 @@
    "ticker": "EURZAR=X",
    "currency": "ZAR",
    "first_close": "2000-03-09",
-   "last_close": "2026-12-08",
+   "last_close": "2026-12-09",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-09T19:27:06Z",
+   "last_success": "2026-12-10T01:44:37Z",
    "returns": {
     "1D": {
-     "value": 0.42,
-     "start": "2026-12-07",
+     "value": 0.21,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1W": {
-     "value": 0.03,
-     "start": "2026-12-01",
+     "value": 0.12,
+     "start": "2026-12-02",
      "status": "ok"
     },
     "1M": {
-     "value": 2.23,
-     "start": "2026-11-06",
+     "value": 2.79,
+     "start": "2026-11-09",
      "status": "ok"
     },
     "3M": {
-     "value": 1.71,
-     "start": "2026-09-08",
+     "value": 1.77,
+     "start": "2026-09-09",
      "status": "ok"
     },
     "6M": {
-     "value": -0.71,
-     "start": "2026-06-08",
+     "value": -0.58,
+     "start": "2026-06-09",
      "status": "ok"
     },
     "YTD": {
-     "value": -3.01,
+     "value": -2.81,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": -4.09,
-     "start": "2025-12-08",
+     "value": -4.46,
+     "start": "2025-12-09",
      "status": "ok"
     },
     "2Y": {
-     "value": -0.85,
-     "start": "2024-12-06",
+     "value": -0.42,
+     "start": "2024-12-09",
      "status": "ok"
     },
     "5Y": {
-     "value": 5.97,
-     "start": "2021-12-08",
+     "value": 6.57,
+     "start": "2021-12-09",
      "status": "ok"
     },
     "10Y": {
-     "value": 30.55,
-     "start": "2016-12-08",
+     "value": 30.62,
+     "start": "2016-12-09",
      "status": "ok"
     }
    }
