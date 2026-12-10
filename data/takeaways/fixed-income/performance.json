@@ -3,8 +3,8 @@
  "page": "fixed-income",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-10T10:45:03Z",
- "as_of": "2026-12-09",
+ "generated_at": "2026-12-10T21:22:08Z",
+ "as_of": "2026-12-10",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-09",
+     "as_of": "2026-12-10",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-10T10:45:03Z",
+     "last_success": "2026-12-10T21:22:08Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -28,23 +28,23 @@
          "t": "Best 1W: "
         },
         {
-         "name": "EUR Govies",
+         "name": "US MBS",
          "ref": {
           "k": "row",
           "section": "fixed-income",
-          "id": "vgea"
+          "id": "qdvp"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+0.79%",
-         "value": 0.79,
+         "num": "+1.27%",
+         "value": 1.27,
          "src": {
           "k": "ret",
           "section": "fixed-income",
-          "id": "vgea",
+          "id": "qdvp",
           "lookback": "1W"
          },
          "tone": "good"
@@ -53,23 +53,23 @@
          "t": ", "
         },
         {
-         "name": "UK Gilts",
+         "name": "US TIPS",
          "ref": {
           "k": "row",
           "section": "fixed-income",
-          "id": "iglt"
+          "id": "iust"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+0.79%",
-         "value": 0.79,
+         "num": "+1.23%",
+         "value": 1.23,
          "src": {
           "k": "ret",
           "section": "fixed-income",
-          "id": "iglt",
+          "id": "iust",
           "lookback": "1W"
          },
          "tone": "good"
@@ -78,13 +78,38 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: EUR Govies +0.79%, UK Gilts +0.79%."
+       "text": "Best 1W: US MBS +1.27%, US TIPS +1.23%."
       },
       {
        "key": "worst",
        "parts": [
         {
          "t": "Worst 1W: "
+        },
+        {
+         "name": "EUR HY Bonds",
+         "ref": {
+          "k": "row",
+          "section": "fixed-income",
+          "id": "ihyg"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−0.08%",
+         "value": -0.08,
+         "src": {
+          "k": "ret",
+          "section": "fixed-income",
+          "id": "ihyg",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
         },
         {
          "name": "US HY Bonds",
@@ -98,46 +123,21 @@
          "t": " "
         },
         {
-         "num": "−0.13%",
-         "value": -0.13,
+         "num": "+0.04%",
+         "value": 0.04,
          "src": {
           "k": "ret",
           "section": "fixed-income",
           "id": "ihyu",
           "lookback": "1W"
          },
-         "tone": "bad"
-        },
-        {
-         "t": ", "
-        },
-        {
-         "name": "EM Govies Local CCY",
-         "ref": {
-          "k": "row",
-          "section": "fixed-income",
-          "id": "spfa"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "−0.10%",
-         "value": -0.1,
-         "src": {
-          "k": "ret",
-          "section": "fixed-income",
-          "id": "spfa",
-          "lookback": "1W"
-         },
-         "tone": "bad"
+         "tone": "good"
         },
         {
          "t": "."
         }
        ],
-       "text": "Worst 1W: US HY Bonds −0.13%, EM Govies Local CCY −0.10%."
+       "text": "Worst 1W: EUR HY Bonds −0.08%, US HY Bonds +0.04%."
       }
      ],
      "notes": [
@@ -169,45 +169,45 @@
       "lookback": "1W",
       "best": [
        {
-        "id": "vgea",
-        "label": "EUR Govies",
-        "value": 0.79,
+        "id": "qdvp",
+        "label": "US MBS",
+        "value": 1.27,
         "ref": {
          "k": "row",
          "section": "fixed-income",
-         "id": "vgea"
+         "id": "qdvp"
         }
        },
        {
-        "id": "iglt",
-        "label": "UK Gilts",
-        "value": 0.79,
+        "id": "iust",
+        "label": "US TIPS",
+        "value": 1.23,
         "ref": {
          "k": "row",
          "section": "fixed-income",
-         "id": "iglt"
+         "id": "iust"
         }
        }
       ],
       "worst": [
        {
+        "id": "ihyg",
+        "label": "EUR HY Bonds",
+        "value": -0.08,
+        "ref": {
+         "k": "row",
+         "section": "fixed-income",
+         "id": "ihyg"
+        }
+       },
+       {
         "id": "ihyu",
         "label": "US HY Bonds",
-        "value": -0.13,
+        "value": 0.04,
         "ref": {
          "k": "row",
          "section": "fixed-income",
          "id": "ihyu"
-        }
-       },
-       {
-        "id": "spfa",
-        "label": "EM Govies Local CCY",
-        "value": -0.1,
-        "ref": {
-         "k": "row",
-         "section": "fixed-income",
-         "id": "spfa"
         }
        }
       ],
