@@ -3,7 +3,7 @@
  "page": "commodities",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-10T01:44:37Z",
+ "generated_at": "2026-12-10T08:36:11Z",
  "as_of": "2026-12-09",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-09",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-10T01:44:37Z",
+     "last_success": "2026-12-10T08:36:11Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -202,7 +202,7 @@
      "as_of": "2026-12-09",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-10T01:44:37Z",
+     "last_success": "2026-12-10T08:36:11Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -333,20 +333,6 @@
          "t": "Left out: "
         },
         {
-         "name": "Soybeans",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "esoy"
-         }
-        },
-        {
-         "t": " (stale)"
-        },
-        {
-         "t": ", "
-        },
-        {
          "name": "Aluminium",
          "ref": {
           "k": "row",
@@ -361,7 +347,7 @@
          "t": "."
         }
        ],
-       "text": "Left out: Soybeans (stale), Aluminium (stale)."
+       "text": "Left out: Aluminium (stale)."
       }
      ],
      "facts": {
@@ -410,18 +396,8 @@
         }
        }
       ],
-      "n": 13,
+      "n": 14,
       "excluded": [
-       {
-        "id": "esoy",
-        "label": "Soybeans",
-        "reason": "stale",
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "esoy"
-        }
-       },
        {
         "id": "ealu",
         "label": "Aluminium",
