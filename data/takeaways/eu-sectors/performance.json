@@ -3,7 +3,7 @@
  "page": "eu-sectors",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-11T08:41:13Z",
+ "generated_at": "2026-12-11T09:53:01Z",
  "as_of": "2026-12-10",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-10",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-11T08:41:13Z",
+     "last_success": "2026-12-11T09:53:01Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -26,31 +26,6 @@
        "parts": [
         {
          "t": "Best 1W: "
-        },
-        {
-         "name": "Materials",
-         "ref": {
-          "k": "row",
-          "section": "eu-sectors",
-          "id": "stpx"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+1.02%",
-         "value": 1.02,
-         "src": {
-          "k": "ret",
-          "section": "eu-sectors",
-          "id": "stpx",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "Communications",
@@ -75,10 +50,35 @@
          "tone": "good"
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "Materials",
+         "ref": {
+          "k": "row",
+          "section": "eu-sectors",
+          "id": "stpx"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+0.25%",
+         "value": 0.25,
+         "src": {
+          "k": "ret",
+          "section": "eu-sectors",
+          "id": "stpx",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Best 1W: Materials +1.02%, Communications +0.84%."
+       "text": "Best 1W: Communications +0.84%, Materials +0.25%."
       },
       {
        "key": "worst",
@@ -145,16 +145,6 @@
       "lookback": "1W",
       "best": [
        {
-        "id": "stpx",
-        "label": "Materials",
-        "value": 1.02,
-        "ref": {
-         "k": "row",
-         "section": "eu-sectors",
-         "id": "stpx"
-        }
-       },
-       {
         "id": "sttx",
         "label": "Communications",
         "value": 0.84,
@@ -162,6 +152,16 @@
          "k": "row",
          "section": "eu-sectors",
          "id": "sttx"
+        }
+       },
+       {
+        "id": "stpx",
+        "label": "Materials",
+        "value": 0.25,
+        "ref": {
+         "k": "row",
+         "section": "eu-sectors",
+         "id": "stpx"
         }
        }
       ],

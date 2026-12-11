@@ -3,7 +3,7 @@
  "page": "commodities",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-11T08:41:13Z",
+ "generated_at": "2026-12-11T09:53:01Z",
  "as_of": "2026-12-10",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-10",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-10T21:22:08Z",
+     "last_success": "2026-12-11T09:53:01Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -202,7 +202,7 @@
      "as_of": "2026-12-10",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-11T08:41:13Z",
+     "last_success": "2026-12-11T09:53:01Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -325,31 +325,7 @@
        "text": "Worst 1W: Nickel −4.27%, Silver −4.14%."
       }
      ],
-     "notes": [
-      {
-       "key": "excluded",
-       "parts": [
-        {
-         "t": "Left out: "
-        },
-        {
-         "name": "Aluminium",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "ealu"
-         }
-        },
-        {
-         "t": " (stale)"
-        },
-        {
-         "t": "."
-        }
-       ],
-       "text": "Left out: Aluminium (stale)."
-      }
-     ],
+     "notes": [],
      "facts": {
       "lookback": "1W",
       "best": [
@@ -396,19 +372,8 @@
         }
        }
       ],
-      "n": 14,
-      "excluded": [
-       {
-        "id": "ealu",
-        "label": "Aluminium",
-        "reason": "stale",
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "ealu"
-        }
-       }
-      ]
+      "n": 15,
+      "excluded": []
      }
     }
    ]
