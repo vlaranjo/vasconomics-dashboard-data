@@ -3,7 +3,7 @@
  "page": "commodities",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-11T09:53:01Z",
+ "generated_at": "2026-12-11T11:46:01Z",
  "as_of": "2026-12-10",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-10",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-11T09:53:01Z",
+     "last_success": "2026-12-11T11:46:01Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -202,7 +202,7 @@
      "as_of": "2026-12-10",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-11T09:53:01Z",
+     "last_success": "2026-12-11T11:46:01Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -238,23 +238,23 @@
          "t": ", "
         },
         {
-         "name": "Coffee",
+         "name": "Cotton",
          "ref": {
           "k": "row",
           "section": "commodity-components",
-          "id": "ecof"
+          "id": "ectn"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+4.44%",
-         "value": 4.44,
+         "num": "+3.39%",
+         "value": 3.39,
          "src": {
           "k": "ret",
           "section": "commodity-components",
-          "id": "ecof",
+          "id": "ectn",
           "lookback": "1W"
          },
          "tone": "good"
@@ -263,7 +263,7 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: Natural Gas +5.69%, Coffee +4.44%."
+       "text": "Best 1W: Natural Gas +5.69%, Cotton +3.39%."
       },
       {
        "key": "worst",
@@ -340,13 +340,13 @@
         }
        },
        {
-        "id": "ecof",
-        "label": "Coffee",
-        "value": 4.44,
+        "id": "ectn",
+        "label": "Cotton",
+        "value": 3.39,
         "ref": {
          "k": "row",
          "section": "commodity-components",
-         "id": "ecof"
+         "id": "ectn"
         }
        }
       ],
