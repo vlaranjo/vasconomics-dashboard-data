@@ -4,7 +4,7 @@
  "title": "European sectors",
  "page": "eu-sectors",
  "kind": "funds",
- "generated_at": "2026-12-10T21:22:08Z",
+ "generated_at": "2026-12-11T04:45:30Z",
  "as_of": "2026-12-10",
  "lookbacks": [
   "1D",
@@ -509,7 +509,7 @@
    "last_close": "2026-12-08",
    "stale": true,
    "stale_reason": "old_close",
-   "last_success": "2026-12-10T21:22:08Z",
+   "last_success": "2026-12-11T04:45:30Z",
    "returns": {
     "1D": {
      "value": 0.0,
