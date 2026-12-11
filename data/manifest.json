@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T11:46:01Z",
+ "generated_at": "2026-12-11T22:27:11Z",
  "status": "status.json",
  "sections": {
   "asset-classes": {
@@ -574,15 +574,15 @@
  "volatility": {
   "vix": {
    "path": "volatility/vix.json",
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-11"
   },
   "skew": {
    "path": "volatility/skew.json",
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-11"
   },
   "move": {
    "path": "volatility/move.json",
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-11"
   },
   "vx-history": {
    "path": "volatility/vx-history.json",
