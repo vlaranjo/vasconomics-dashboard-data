@@ -4,8 +4,8 @@
  "title": "Fixed income",
  "page": "fixed-income",
  "kind": "funds",
- "generated_at": "2026-12-11T11:46:01Z",
- "as_of": "2026-12-10",
+ "generated_at": "2026-12-11T22:26:06Z",
+ "as_of": "2026-12-11",
  "lookbacks": [
   "1D",
   "1W",
@@ -30,58 +30,58 @@
    "hedged": false,
    "fund_name": "State Street SPDR Bloomberg U.S. Treasury Bond UCITS ETF",
    "first_close": "2011-06-03",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": 0.99,
-     "start": "2026-12-09",
+     "value": 0.4,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": 1.15,
-     "start": "2026-12-03",
+     "value": 1.22,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 4.06,
-     "start": "2026-11-10",
+     "value": 4.02,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 8.72,
-     "start": "2026-09-10",
+     "value": 9.15,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 7.09,
-     "start": "2026-06-10",
+     "value": 7.26,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 8.86,
+     "value": 9.3,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 8.15,
-     "start": "2025-12-10",
+     "value": 9.2,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 1.82,
-     "start": "2024-12-10",
+     "value": 2.16,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 1.51,
+     "value": 1.92,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": 9.8,
+     "value": 10.24,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -98,53 +98,53 @@
    "hedged": false,
    "fund_name": "Vanguard EUR Eurozone Government Bond UCITS ETF EUR Accumulation",
    "first_close": "2019-02-19",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": 0.19,
-     "start": "2026-12-09",
+     "value": 0.15,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": 0.93,
-     "start": "2026-12-03",
+     "value": 0.59,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 1.51,
-     "start": "2026-11-10",
+     "value": 1.68,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 2.22,
-     "start": "2026-09-10",
+     "value": 2.32,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": -0.02,
-     "start": "2026-06-10",
+     "value": -0.12,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": -0.25,
+     "value": -0.1,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 0.13,
-     "start": "2025-12-10",
+     "value": 0.1,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": -1.33,
-     "start": "2024-12-10",
+     "value": -1.1,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": -12.28,
+     "value": -12.15,
      "start": "2021-12-10",
      "status": "ok"
     },
@@ -153,7 +153,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": -4.38,
+      "value": -4.24,
       "start": "2019-02-19"
      }
     }
@@ -170,58 +170,58 @@
    "hedged": false,
    "fund_name": "iShares $ TIPS UCITS ETF USD (Acc)",
    "first_close": "2008-10-16",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": 0.97,
-     "start": "2026-12-09",
+     "value": 0.1,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": 1.23,
-     "start": "2026-12-03",
+     "value": 1.18,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 3.8,
-     "start": "2026-11-10",
+     "value": 3.3,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 7.09,
-     "start": "2026-09-10",
+     "value": 7.41,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 5.37,
-     "start": "2026-06-10",
+     "value": 5.26,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 8.35,
+     "value": 8.46,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 7.6,
-     "start": "2025-12-10",
+     "value": 8.29,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 1.94,
-     "start": "2024-12-10",
+     "value": 1.89,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 3.75,
+     "value": 3.86,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": 24.65,
+     "value": 24.78,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -238,58 +238,58 @@
    "hedged": false,
    "fund_name": "iShares € Inflation Linked Govt Bond UCITS ETF EUR (Acc)",
    "first_close": "2008-01-02",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": 0.28,
-     "start": "2026-12-09",
+     "value": -0.06,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": 1.07,
-     "start": "2026-12-03",
+     "value": 0.46,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 1.69,
-     "start": "2026-11-10",
+     "value": 1.49,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 0.3,
-     "start": "2026-09-10",
+     "value": 0.37,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": -1.06,
-     "start": "2026-06-10",
+     "value": -1.4,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 1.76,
+     "value": 1.7,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": 1.62,
-     "start": "2025-12-10",
+     "value": 1.42,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 0.69,
-     "start": "2024-12-10",
+     "value": 0.66,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": -2.36,
+     "value": -2.41,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": 15.06,
+     "value": 15.0,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -306,58 +306,58 @@
    "hedged": false,
    "fund_name": "iShares Core UK Gilts UCITS ETF GBP (Dist)",
    "first_close": "2008-01-02",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": 0.05,
-     "start": "2026-12-09",
+     "value": 0.38,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": 1.09,
-     "start": "2026-12-03",
+     "value": 0.89,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 1.38,
-     "start": "2026-11-10",
+     "value": 1.68,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 6.48,
-     "start": "2026-09-10",
+     "value": 6.56,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 5.41,
-     "start": "2026-06-10",
+     "value": 5.75,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 5.59,
+     "value": 5.99,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 6.0,
-     "start": "2025-12-10",
+     "value": 6.42,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 2.94,
-     "start": "2024-12-10",
+     "value": 3.2,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": -18.14,
+     "value": -17.83,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": -5.16,
+     "value": -4.8,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -374,53 +374,53 @@
    "hedged": false,
    "fund_name": "State Street SPDR Bloomberg Emerging Markets Local Bond UCITS ETF (Acc)",
    "first_close": "2018-07-23",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": 0.33,
-     "start": "2026-12-09",
+     "value": 0.25,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": 0.15,
-     "start": "2026-12-03",
+     "value": 0.83,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 1.6,
-     "start": "2026-11-10",
+     "value": 1.58,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 4.46,
-     "start": "2026-09-10",
+     "value": 4.52,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 6.96,
-     "start": "2026-06-10",
+     "value": 6.9,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 7.23,
+     "value": 7.49,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 7.75,
-     "start": "2025-12-10",
+     "value": 8.31,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 8.38,
-     "start": "2024-12-10",
+     "value": 8.49,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 14.1,
+     "value": 14.38,
      "start": "2021-12-10",
      "status": "ok"
     },
@@ -429,7 +429,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 22.84,
+      "value": 23.14,
       "start": "2018-07-23"
      }
     }
@@ -446,58 +446,58 @@
    "hedged": false,
    "fund_name": "iShares $ Corp Bond UCITS ETF USD (Dist)",
    "first_close": "2008-01-02",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": 0.95,
-     "start": "2026-12-09",
+     "value": 0.2,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": 1.18,
-     "start": "2026-12-03",
+     "value": 0.87,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 4.0,
-     "start": "2026-11-10",
+     "value": 3.56,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 8.13,
-     "start": "2026-09-10",
+     "value": 8.09,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 5.04,
-     "start": "2026-06-10",
+     "value": 4.74,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 6.73,
+     "value": 6.95,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 6.04,
-     "start": "2025-12-10",
+     "value": 6.83,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 0.26,
-     "start": "2024-12-10",
+     "value": 0.29,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 0.14,
+     "value": 0.34,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": 24.3,
+     "value": 24.56,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -514,58 +514,58 @@
    "hedged": false,
    "fund_name": "iShares $ High Yield Corp Bond UCITS ETF USD (Dist)",
    "first_close": "2013-05-20",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": 0.53,
-     "start": "2026-12-09",
+     "value": -0.02,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": 0.04,
-     "start": "2026-12-03",
+     "value": 0.02,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 2.29,
-     "start": "2026-11-10",
+     "value": 1.56,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 5.37,
-     "start": "2026-09-10",
+     "value": 5.11,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 5.32,
-     "start": "2026-06-10",
+     "value": 5.0,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 8.24,
+     "value": 8.21,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 8.08,
-     "start": "2025-12-10",
+     "value": 8.58,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 4.71,
-     "start": "2024-12-10",
+     "value": 4.46,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 23.48,
+     "value": 23.45,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": 46.76,
+     "value": 46.73,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -582,53 +582,53 @@
    "hedged": false,
    "fund_name": "Vanguard EUR Corporate Bond UCITS ETF EUR Accumulation",
    "first_close": "2019-02-19",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": 0.19,
-     "start": "2026-12-09",
+     "value": -0.07,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": 0.43,
-     "start": "2026-12-03",
+     "value": 0.09,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 0.8,
-     "start": "2026-11-10",
+     "value": 0.73,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 1.53,
-     "start": "2026-09-10",
+     "value": 1.5,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 0.3,
-     "start": "2026-06-10",
+     "value": 0.03,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 0.57,
+     "value": 0.5,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 0.92,
-     "start": "2025-12-10",
+     "value": 0.74,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 2.81,
-     "start": "2024-12-10",
+     "value": 2.67,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 0.24,
+     "value": 0.17,
      "start": "2021-12-10",
      "status": "ok"
     },
@@ -637,7 +637,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 6.98,
+      "value": 6.9,
       "start": "2019-02-19"
      }
     }
@@ -654,58 +654,58 @@
    "hedged": false,
    "fund_name": "iShares € High Yield Corp Bond UCITS ETF EUR (Dist)",
    "first_close": "2010-12-15",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": -0.11,
-     "start": "2026-12-09",
+     "value": -0.14,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": -0.08,
-     "start": "2026-12-03",
+     "value": -0.16,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": -0.39,
-     "start": "2026-11-10",
+     "value": -0.7,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": -0.43,
-     "start": "2026-09-10",
+     "value": -0.67,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": -0.62,
-     "start": "2026-06-10",
+     "value": -0.79,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 0.08,
+     "value": -0.06,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 0.83,
-     "start": "2025-12-10",
+     "value": 0.58,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 5.1,
-     "start": "2024-12-10",
+     "value": 4.88,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 12.75,
+     "value": 12.6,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": 30.16,
+     "value": 29.99,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -722,58 +722,58 @@
    "hedged": false,
    "fund_name": "iShares US Mortgage Backed Securities UCITS ETF USD (Dist)",
    "first_close": "2016-05-27",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": 1.05,
-     "start": "2026-12-09",
+     "value": 0.15,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": 1.27,
-     "start": "2026-12-03",
+     "value": 0.97,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 3.82,
-     "start": "2026-11-10",
+     "value": 3.67,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 8.32,
-     "start": "2026-09-10",
+     "value": 8.45,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 6.12,
-     "start": "2026-06-10",
+     "value": 5.97,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 8.18,
+     "value": 8.35,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 8.09,
-     "start": "2025-12-10",
+     "value": 8.71,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 3.01,
-     "start": "2024-12-10",
+     "value": 3.05,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 4.9,
+     "value": 5.06,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": 9.02,
+     "value": 9.19,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -793,7 +793,7 @@
    "last_close": "2026-12-07",
    "stale": true,
    "stale_reason": "old_close",
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
      "value": -0.53,

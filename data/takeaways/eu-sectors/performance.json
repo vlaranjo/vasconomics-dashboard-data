@@ -3,8 +3,8 @@
  "page": "eu-sectors",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-11T11:46:01Z",
- "as_of": "2026-12-10",
+ "generated_at": "2026-12-11T22:26:06Z",
+ "as_of": "2026-12-11",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-10",
+     "as_of": "2026-12-11",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-11T11:46:01Z",
+     "last_success": "2026-12-11T22:26:06Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -39,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+0.84%",
-         "value": 0.84,
+         "num": "+1.04%",
+         "value": 1.04,
          "src": {
           "k": "ret",
           "section": "eu-sectors",
@@ -53,38 +53,63 @@
          "t": ", "
         },
         {
-         "name": "Materials",
+         "name": "Industrials",
          "ref": {
           "k": "row",
           "section": "eu-sectors",
-          "id": "stpx"
+          "id": "stqx"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+0.25%",
-         "value": 0.25,
+         "num": "−1.06%",
+         "value": -1.06,
          "src": {
           "k": "ret",
           "section": "eu-sectors",
-          "id": "stpx",
+          "id": "stqx",
           "lookback": "1W"
          },
-         "tone": "good"
+         "tone": "bad"
         },
         {
          "t": "."
         }
        ],
-       "text": "Best 1W: Communications +0.84%, Materials +0.25%."
+       "text": "Best 1W: Communications +1.04%, Industrials −1.06%."
       },
       {
        "key": "worst",
        "parts": [
         {
          "t": "Worst 1W: "
+        },
+        {
+         "name": "Energy",
+         "ref": {
+          "k": "row",
+          "section": "eu-sectors",
+          "id": "stnx"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−5.17%",
+         "value": -5.17,
+         "src": {
+          "k": "ret",
+          "section": "eu-sectors",
+          "id": "stnx",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
         },
         {
          "name": "Technology",
@@ -98,8 +123,8 @@
          "t": " "
         },
         {
-         "num": "−4.73%",
-         "value": -4.73,
+         "num": "−3.22%",
+         "value": -3.22,
          "src": {
           "k": "ret",
           "section": "eu-sectors",
@@ -109,35 +134,10 @@
          "tone": "bad"
         },
         {
-         "t": ", "
-        },
-        {
-         "name": "Cons. Discretionary",
-         "ref": {
-          "k": "row",
-          "section": "eu-sectors",
-          "id": "strx"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "−2.39%",
-         "value": -2.39,
-         "src": {
-          "k": "ret",
-          "section": "eu-sectors",
-          "id": "strx",
-          "lookback": "1W"
-         },
-         "tone": "bad"
-        },
-        {
          "t": "."
         }
        ],
-       "text": "Worst 1W: Technology −4.73%, Cons. Discretionary −2.39%."
+       "text": "Worst 1W: Energy −5.17%, Technology −3.22%."
       }
      ],
      "notes": [],
@@ -147,7 +147,7 @@
        {
         "id": "sttx",
         "label": "Communications",
-        "value": 0.84,
+        "value": 1.04,
         "ref": {
          "k": "row",
          "section": "eu-sectors",
@@ -155,35 +155,35 @@
         }
        },
        {
-        "id": "stpx",
-        "label": "Materials",
-        "value": 0.25,
+        "id": "stqx",
+        "label": "Industrials",
+        "value": -1.06,
         "ref": {
          "k": "row",
          "section": "eu-sectors",
-         "id": "stpx"
+         "id": "stqx"
         }
        }
       ],
       "worst": [
        {
+        "id": "stnx",
+        "label": "Energy",
+        "value": -5.17,
+        "ref": {
+         "k": "row",
+         "section": "eu-sectors",
+         "id": "stnx"
+        }
+       },
+       {
         "id": "stkx",
         "label": "Technology",
-        "value": -4.73,
+        "value": -3.22,
         "ref": {
          "k": "row",
          "section": "eu-sectors",
          "id": "stkx"
-        }
-       },
-       {
-        "id": "strx",
-        "label": "Cons. Discretionary",
-        "value": -2.39,
-        "ref": {
-         "k": "row",
-         "section": "eu-sectors",
-         "id": "strx"
         }
        }
       ],

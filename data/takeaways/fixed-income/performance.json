@@ -3,8 +3,8 @@
  "page": "fixed-income",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-11T11:46:01Z",
- "as_of": "2026-12-10",
+ "generated_at": "2026-12-11T22:26:06Z",
+ "as_of": "2026-12-11",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-10",
+     "as_of": "2026-12-11",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-11T11:46:01Z",
+     "last_success": "2026-12-11T22:26:06Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -28,23 +28,23 @@
          "t": "Best 1W: "
         },
         {
-         "name": "US MBS",
+         "name": "US Treasuries",
          "ref": {
           "k": "row",
           "section": "fixed-income",
-          "id": "qdvp"
+          "id": "sybt"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+1.27%",
-         "value": 1.27,
+         "num": "+1.22%",
+         "value": 1.22,
          "src": {
           "k": "ret",
           "section": "fixed-income",
-          "id": "qdvp",
+          "id": "sybt",
           "lookback": "1W"
          },
          "tone": "good"
@@ -64,8 +64,8 @@
          "t": " "
         },
         {
-         "num": "+1.23%",
-         "value": 1.23,
+         "num": "+1.18%",
+         "value": 1.18,
          "src": {
           "k": "ret",
           "section": "fixed-income",
@@ -78,7 +78,7 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: US MBS +1.27%, US TIPS +1.23%."
+       "text": "Best 1W: US Treasuries +1.22%, US TIPS +1.18%."
       },
       {
        "key": "worst",
@@ -98,8 +98,8 @@
          "t": " "
         },
         {
-         "num": "−0.08%",
-         "value": -0.08,
+         "num": "−0.16%",
+         "value": -0.16,
          "src": {
           "k": "ret",
           "section": "fixed-income",
@@ -123,8 +123,8 @@
          "t": " "
         },
         {
-         "num": "+0.04%",
-         "value": 0.04,
+         "num": "+0.02%",
+         "value": 0.02,
          "src": {
           "k": "ret",
           "section": "fixed-income",
@@ -137,7 +137,7 @@
          "t": "."
         }
        ],
-       "text": "Worst 1W: EUR HY Bonds −0.08%, US HY Bonds +0.04%."
+       "text": "Worst 1W: EUR HY Bonds −0.16%, US HY Bonds +0.02%."
       }
      ],
      "notes": [
@@ -169,19 +169,19 @@
       "lookback": "1W",
       "best": [
        {
-        "id": "qdvp",
-        "label": "US MBS",
-        "value": 1.27,
+        "id": "sybt",
+        "label": "US Treasuries",
+        "value": 1.22,
         "ref": {
          "k": "row",
          "section": "fixed-income",
-         "id": "qdvp"
+         "id": "sybt"
         }
        },
        {
         "id": "iust",
         "label": "US TIPS",
-        "value": 1.23,
+        "value": 1.18,
         "ref": {
          "k": "row",
          "section": "fixed-income",
@@ -193,7 +193,7 @@
        {
         "id": "ihyg",
         "label": "EUR HY Bonds",
-        "value": -0.08,
+        "value": -0.16,
         "ref": {
          "k": "row",
          "section": "fixed-income",
@@ -203,7 +203,7 @@
        {
         "id": "ihyu",
         "label": "US HY Bonds",
-        "value": 0.04,
+        "value": 0.02,
         "ref": {
          "k": "row",
          "section": "fixed-income",

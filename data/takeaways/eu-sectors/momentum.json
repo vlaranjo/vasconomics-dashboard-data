@@ -3,8 +3,8 @@
  "page": "eu-sectors",
  "topic": "momentum",
  "job": "markets",
- "generated_at": "2026-12-11T11:46:01Z",
- "as_of": "2026-12-04",
+ "generated_at": "2026-12-11T22:26:06Z",
+ "as_of": "2026-12-11",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "momentum",
      "label": "Momentum",
-     "as_of": "2026-12-04",
+     "as_of": "2026-12-11",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2026-12-11T11:46:01Z",
+     "last_success": "2026-12-11T22:26:06Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -50,18 +50,18 @@
          "t": ", "
         },
         {
-         "name": "Energy",
+         "name": "Communications",
          "ref": {
           "k": "mom",
           "chart": "eu-sectors",
-          "id": "stnx"
+          "id": "sttx"
          }
         },
         {
          "t": "."
         }
        ],
-       "text": "Leading, furthest from the centre: Health Care, Cons. Staples, Energy."
+       "text": "Leading, furthest from the centre: Health Care, Cons. Staples, Communications."
       }
      ],
      "notes": [
@@ -76,16 +76,16 @@
       }
      ],
      "facts": {
-      "week": "2026-12-04",
+      "week": "2026-12-11",
       "benchmark": "MSCI Europe",
       "leading": [
        {
         "id": "stwx",
         "label": "Health Care",
         "quadrant": "Leading",
-        "x": 104.3463,
-        "y": 113.5187,
-        "distance": 14.2002,
+        "x": 105.5803,
+        "y": 113.1048,
+        "distance": 14.2434,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -98,9 +98,9 @@
         "id": "stsx",
         "label": "Cons. Staples",
         "quadrant": "Leading",
-        "x": 104.5887,
-        "y": 111.8054,
-        "distance": 12.6658,
+        "x": 105.7177,
+        "y": 111.568,
+        "distance": 12.9039,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -110,18 +110,18 @@
         }
        },
        {
-        "id": "stnx",
-        "label": "Energy",
+        "id": "sttx",
+        "label": "Communications",
         "quadrant": "Leading",
-        "x": 108.4803,
-        "y": 101.1018,
-        "distance": 8.5516,
+        "x": 101.1324,
+        "y": 108.1508,
+        "distance": 8.2291,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
          "k": "mom",
          "chart": "eu-sectors",
-         "id": "stnx"
+         "id": "sttx"
         }
        }
       ],

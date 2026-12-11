@@ -4,8 +4,8 @@
  "title": "US style factors",
  "page": "us-majors-factors",
  "kind": "funds",
- "generated_at": "2026-12-11T11:46:01Z",
- "as_of": "2026-12-10",
+ "generated_at": "2026-12-11T22:26:06Z",
+ "as_of": "2026-12-11",
  "lookbacks": [
   "1D",
   "1W",
@@ -30,58 +30,58 @@
    "hedged": false,
    "fund_name": "iShares MSCI USA ETF USD Acc",
    "first_close": "2010-03-16",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": -1.03,
-     "start": "2026-12-09",
+     "value": -0.07,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": -3.42,
-     "start": "2026-12-03",
+     "value": -2.35,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": -1.52,
-     "start": "2026-11-10",
+     "value": -3.52,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 1.15,
-     "start": "2026-09-10",
+     "value": 0.07,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 4.83,
-     "start": "2026-06-10",
+     "value": 4.82,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 13.38,
+     "value": 13.3,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 13.23,
-     "start": "2025-12-10",
+     "value": 13.89,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 16.42,
-     "start": "2024-12-10",
+     "value": 15.67,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 66.74,
+     "value": 66.63,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": 248.2,
+     "value": 247.97,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -98,58 +98,58 @@
    "hedged": false,
    "fund_name": "iShares Edge MSCI USA Value Factor UCITS ETF USD (Acc)",
    "first_close": "2016-10-24",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": -0.68,
-     "start": "2026-12-09",
+     "value": 0.52,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": -2.71,
-     "start": "2026-12-03",
+     "value": -1.82,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 0.9,
-     "start": "2026-11-10",
+     "value": -2.45,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": -2.66,
-     "start": "2026-09-10",
+     "value": -3.07,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 1.54,
-     "start": "2026-06-10",
+     "value": 1.77,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 44.4,
+     "value": 45.16,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 45.95,
-     "start": "2025-12-10",
+     "value": 46.15,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 64.95,
-     "start": "2024-12-10",
+     "value": 66.9,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 100.0,
+     "value": 101.04,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": 207.04,
+     "value": 208.64,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -166,58 +166,58 @@
    "hedged": false,
    "fund_name": "iShares MSCI USA Mid-Cap Equal Weight UCITS ETF",
    "first_close": "2016-10-24",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": -1.26,
-     "start": "2026-12-09",
+     "value": 0.29,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": -2.69,
-     "start": "2026-12-03",
+     "value": -2.44,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 0.59,
-     "start": "2026-11-10",
+     "value": -0.76,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 6.63,
-     "start": "2026-09-10",
+     "value": 6.44,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 7.29,
-     "start": "2026-06-10",
+     "value": 7.87,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 15.67,
+     "value": 16.01,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 15.98,
-     "start": "2025-12-10",
+     "value": 15.53,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 7.06,
-     "start": "2024-12-10",
+     "value": 7.68,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 33.78,
+     "value": 34.17,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": 139.18,
+     "value": 139.88,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -234,58 +234,58 @@
    "hedged": false,
    "fund_name": "iShares Edge MSCI USA Quality Factor UCITS ETF USD (Acc)",
    "first_close": "2016-10-24",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": -1.29,
-     "start": "2026-12-09",
+     "value": 0.15,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": -3.02,
-     "start": "2026-12-03",
+     "value": -2.23,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": -1.91,
-     "start": "2026-11-10",
+     "value": -3.08,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 4.36,
-     "start": "2026-09-10",
+     "value": 3.54,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 6.34,
-     "start": "2026-06-10",
+     "value": 6.16,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 15.59,
+     "value": 15.76,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 15.84,
-     "start": "2025-12-10",
+     "value": 16.31,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 12.86,
-     "start": "2024-12-10",
+     "value": 12.46,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 62.34,
+     "value": 62.58,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": 234.87,
+     "value": 235.36,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -302,58 +302,58 @@
    "hedged": false,
    "fund_name": "iShares Edge MSCI USA Momentum Factor UCITS ETF USD (Acc)",
    "first_close": "2016-10-24",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": -0.9,
-     "start": "2026-12-09",
+     "value": -0.79,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": -2.99,
-     "start": "2026-12-03",
+     "value": -2.72,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 1.38,
-     "start": "2026-11-10",
+     "value": -4.32,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": -8.71,
-     "start": "2026-09-10",
+     "value": -10.3,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": -9.38,
-     "start": "2026-06-10",
+     "value": -11.94,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 12.36,
+     "value": 11.47,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 10.88,
-     "start": "2025-12-10",
+     "value": 11.65,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 17.38,
-     "start": "2024-12-10",
+     "value": 15.57,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 52.81,
+     "value": 51.61,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": 252.81,
+     "value": 250.03,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -370,58 +370,58 @@
    "hedged": false,
    "fund_name": "State Street SPDR S&P US Dividend Aristocrats UCITS ETF Dis",
    "first_close": "2011-10-14",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": -0.78,
-     "start": "2026-12-09",
+     "value": 0.04,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": -1.87,
-     "start": "2026-12-03",
+     "value": -2.78,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 1.37,
-     "start": "2026-11-10",
+     "value": 0.87,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 13.42,
-     "start": "2026-09-10",
+     "value": 13.18,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 14.45,
-     "start": "2026-06-10",
+     "value": 14.41,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 26.08,
+     "value": 26.13,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 26.78,
-     "start": "2025-12-10",
+     "value": 25.82,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 16.28,
-     "start": "2024-12-10",
+     "value": 16.64,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 48.05,
+     "value": 48.1,
      "start": "2021-12-10",
      "status": "ok"
     },
     "10Y": {
-     "value": 130.28,
+     "value": 130.36,
      "start": "2016-12-09",
      "status": "ok"
     }
@@ -438,53 +438,53 @@
    "hedged": false,
    "fund_name": "iShares Edge MSCI USA Minimum Volatility Advanced UCITS ETF USD (Acc)",
    "first_close": "2020-04-24",
-   "last_close": "2026-12-10",
+   "last_close": "2026-12-11",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-11T11:46:01Z",
+   "last_success": "2026-12-11T22:26:06Z",
    "returns": {
     "1D": {
-     "value": -0.87,
-     "start": "2026-12-09",
+     "value": -0.14,
+     "start": "2026-12-10",
      "status": "ok"
     },
     "1W": {
-     "value": -1.66,
-     "start": "2026-12-03",
+     "value": -2.08,
+     "start": "2026-12-04",
      "status": "ok"
     },
     "1M": {
-     "value": 1.89,
-     "start": "2026-11-10",
+     "value": 0.16,
+     "start": "2026-11-11",
      "status": "ok"
     },
     "3M": {
-     "value": 10.63,
-     "start": "2026-09-10",
+     "value": 9.89,
+     "start": "2026-09-11",
      "status": "ok"
     },
     "6M": {
-     "value": 15.31,
-     "start": "2026-06-10",
+     "value": 15.23,
+     "start": "2026-06-11",
      "status": "ok"
     },
     "YTD": {
-     "value": 17.6,
+     "value": 17.43,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 18.38,
-     "start": "2025-12-10",
+     "value": 18.05,
+     "start": "2025-12-11",
      "status": "ok"
     },
     "2Y": {
-     "value": 5.19,
-     "start": "2024-12-10",
+     "value": 5.09,
+     "start": "2024-12-11",
      "status": "ok"
     },
     "5Y": {
-     "value": 37.03,
+     "value": 36.84,
      "start": "2021-12-10",
      "status": "ok"
     },
@@ -493,7 +493,7 @@
      "start": null,
      "status": "na_young",
      "since_launch": {
-      "value": 89.47,
+      "value": 89.2,
       "start": "2020-04-24"
      }
     }

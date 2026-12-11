@@ -3,8 +3,8 @@
  "page": "us-sectors",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-11T11:46:01Z",
- "as_of": "2026-12-10",
+ "generated_at": "2026-12-11T22:26:06Z",
+ "as_of": "2026-12-11",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-10",
+     "as_of": "2026-12-11",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-11T11:46:01Z",
+     "last_success": "2026-12-11T22:26:06Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -39,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+0.02%",
-         "value": 0.02,
+         "num": "+1.63%",
+         "value": 1.63,
          "src": {
           "k": "ret",
           "section": "us-sectors",
@@ -64,8 +64,8 @@
          "t": " "
         },
         {
-         "num": "−0.29%",
-         "value": -0.29,
+         "num": "−2.02%",
+         "value": -2.02,
          "src": {
           "k": "ret",
           "section": "us-sectors",
@@ -78,7 +78,7 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: Communications +0.02%, Health Care −0.29%."
+       "text": "Best 1W: Communications +1.63%, Health Care −2.02%."
       },
       {
        "key": "worst",
@@ -87,23 +87,23 @@
          "t": "Worst 1W: "
         },
         {
-         "name": "Technology",
+         "name": "Energy",
          "ref": {
           "k": "row",
           "section": "us-sectors",
-          "id": "qdve"
+          "id": "qdvf"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "−5.69%",
-         "value": -5.69,
+         "num": "−5.39%",
+         "value": -5.39,
          "src": {
           "k": "ret",
           "section": "us-sectors",
-          "id": "qdve",
+          "id": "qdvf",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -112,23 +112,23 @@
          "t": ", "
         },
         {
-         "name": "Cons. Discretionary",
+         "name": "Materials",
          "ref": {
           "k": "row",
           "section": "us-sectors",
-          "id": "qdvk"
+          "id": "2b7b"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "−4.73%",
-         "value": -4.73,
+         "num": "−3.80%",
+         "value": -3.8,
          "src": {
           "k": "ret",
           "section": "us-sectors",
-          "id": "qdvk",
+          "id": "2b7b",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -137,7 +137,7 @@
          "t": "."
         }
        ],
-       "text": "Worst 1W: Technology −5.69%, Cons. Discretionary −4.73%."
+       "text": "Worst 1W: Energy −5.39%, Materials −3.80%."
       }
      ],
      "notes": [],
@@ -147,7 +147,7 @@
        {
         "id": "iu5c",
         "label": "Communications",
-        "value": 0.02,
+        "value": 1.63,
         "ref": {
          "k": "row",
          "section": "us-sectors",
@@ -157,7 +157,7 @@
        {
         "id": "qdvg",
         "label": "Health Care",
-        "value": -0.29,
+        "value": -2.02,
         "ref": {
          "k": "row",
          "section": "us-sectors",
@@ -167,23 +167,23 @@
       ],
       "worst": [
        {
-        "id": "qdve",
-        "label": "Technology",
-        "value": -5.69,
+        "id": "qdvf",
+        "label": "Energy",
+        "value": -5.39,
         "ref": {
          "k": "row",
          "section": "us-sectors",
-         "id": "qdve"
+         "id": "qdvf"
         }
        },
        {
-        "id": "qdvk",
-        "label": "Cons. Discretionary",
-        "value": -4.73,
+        "id": "2b7b",
+        "label": "Materials",
+        "value": -3.8,
         "ref": {
          "k": "row",
          "section": "us-sectors",
-         "id": "qdvk"
+         "id": "2b7b"
         }
        }
       ],

@@ -3,8 +3,8 @@
  "page": "us-sectors",
  "topic": "momentum",
  "job": "markets",
- "generated_at": "2026-12-11T11:46:01Z",
- "as_of": "2026-12-04",
+ "generated_at": "2026-12-11T22:26:06Z",
+ "as_of": "2026-12-11",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "momentum",
      "label": "Momentum",
-     "as_of": "2026-12-04",
+     "as_of": "2026-12-11",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2026-12-11T11:46:01Z",
+     "last_success": "2026-12-11T22:26:06Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -26,20 +26,6 @@
        "parts": [
         {
          "t": "Leading, furthest from the centre: "
-        },
-        {
-         "name": "Materials",
-         "ref": {
-          "k": "mom",
-          "chart": "us-sectors",
-          "id": "2b7b"
-         }
-        },
-        {
-         "t": " (moved up from Improving)"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "Health Care",
@@ -53,21 +39,29 @@
          "t": ", "
         },
         {
-         "name": "Cons. Discretionary",
+         "name": "Materials",
          "ref": {
           "k": "mom",
           "chart": "us-sectors",
-          "id": "qdvk"
+          "id": "2b7b"
          }
         },
         {
-         "t": " (moved up from Improving)"
+         "t": ", "
+        },
+        {
+         "name": "Cons. Staples",
+         "ref": {
+          "k": "mom",
+          "chart": "us-sectors",
+          "id": "2b7d"
+         }
         },
         {
          "t": "."
         }
        ],
-       "text": "Leading, furthest from the centre: Materials (moved up from Improving), Health Care, Cons. Discretionary (moved up from Improving)."
+       "text": "Leading, furthest from the centre: Health Care, Materials, Cons. Staples."
       }
      ],
      "notes": [
@@ -82,31 +76,16 @@
       }
      ],
      "facts": {
-      "week": "2026-12-04",
+      "week": "2026-12-11",
       "benchmark": "S&P 500",
       "leading": [
-       {
-        "id": "2b7b",
-        "label": "Materials",
-        "quadrant": "Leading",
-        "x": 100.7397,
-        "y": 119.1848,
-        "distance": 19.1991,
-        "prev_quadrant": "Improving",
-        "moved_up": true,
-        "ref": {
-         "k": "mom",
-         "chart": "us-sectors",
-         "id": "2b7b"
-        }
-       },
        {
         "id": "qdvg",
         "label": "Health Care",
         "quadrant": "Leading",
-        "x": 108.2031,
-        "y": 116.2046,
-        "distance": 18.1626,
+        "x": 108.9963,
+        "y": 117.7206,
+        "distance": 19.8734,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -116,18 +95,33 @@
         }
        },
        {
-        "id": "qdvk",
-        "label": "Cons. Discretionary",
+        "id": "2b7b",
+        "label": "Materials",
         "quadrant": "Leading",
-        "x": 100.6244,
-        "y": 115.486,
-        "distance": 15.4986,
-        "prev_quadrant": "Improving",
-        "moved_up": true,
+        "x": 101.5633,
+        "y": 117.4245,
+        "distance": 17.4945,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
         "ref": {
          "k": "mom",
          "chart": "us-sectors",
-         "id": "qdvk"
+         "id": "2b7b"
+        }
+       },
+       {
+        "id": "2b7d",
+        "label": "Cons. Staples",
+        "quadrant": "Leading",
+        "x": 106.8141,
+        "y": 113.4656,
+        "distance": 15.0915,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
+        "ref": {
+         "k": "mom",
+         "chart": "us-sectors",
+         "id": "2b7d"
         }
        }
       ],
