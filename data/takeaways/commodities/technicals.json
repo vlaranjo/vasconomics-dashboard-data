@@ -3,7 +3,7 @@
  "page": "commodities",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-12T04:30:48Z",
+ "generated_at": "2026-12-12T10:19:37Z",
  "as_of": "2026-12-11",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-11",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-12T04:30:48Z",
+     "last_success": "2026-12-12T10:19:37Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -63,7 +63,7 @@
      "as_of": "2026-12-11",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-12T04:30:48Z",
+     "last_success": "2026-12-12T10:19:37Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -167,57 +167,6 @@
         }
        ],
        "text": "Latest 14-day RSI."
-      },
-      {
-       "key": "excluded",
-       "parts": [
-        {
-         "t": "Left out: "
-        },
-        {
-         "name": "Aluminium",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "ealu"
-         }
-        },
-        {
-         "t": " (stale)"
-        },
-        {
-         "t": ", "
-        },
-        {
-         "name": "Zinc",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "eznc"
-         }
-        },
-        {
-         "t": " (stale)"
-        },
-        {
-         "t": ", "
-        },
-        {
-         "name": "Nickel",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "enik"
-         }
-        },
-        {
-         "t": " (stale)"
-        },
-        {
-         "t": "."
-        }
-       ],
-       "text": "Left out: Aluminium (stale), Zinc (stale), Nickel (stale)."
       }
      ],
      "facts": {
@@ -258,39 +207,8 @@
        }
       ],
       "more_oversold": 0,
-      "n": 12,
-      "excluded": [
-       {
-        "id": "ealu",
-        "label": "Aluminium",
-        "reason": "stale",
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "ealu"
-        }
-       },
-       {
-        "id": "eznc",
-        "label": "Zinc",
-        "reason": "stale",
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "eznc"
-        }
-       },
-       {
-        "id": "enik",
-        "label": "Nickel",
-        "reason": "stale",
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "enik"
-        }
-       }
-      ]
+      "n": 15,
+      "excluded": []
      }
     }
    ]
