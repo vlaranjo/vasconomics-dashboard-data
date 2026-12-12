@@ -3,8 +3,8 @@
  "page": "fx",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-11T22:26:06Z",
- "as_of": "2026-12-10",
+ "generated_at": "2026-12-12T04:30:48Z",
+ "as_of": "2026-12-11",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,21 +14,78 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-10",
+     "as_of": "2026-12-11",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-11T22:26:06Z",
+     "last_success": "2026-12-12T04:30:48Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
       {
-       "key": "none",
+       "key": "overbought",
        "parts": [
         {
-         "t": "No exchange rate has an RSI above 70 or below 30."
+         "t": "Overbought (RSI above 70): "
+        },
+        {
+         "name": "EURSEK",
+         "ref": {
+          "k": "row",
+          "section": "fx",
+          "id": "eursek"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "70.4",
+         "value": 70.4,
+         "src": {
+          "k": "rsi",
+          "section": "fx",
+          "id": "eursek"
+         },
+         "tone": null
+        },
+        {
+         "t": "."
         }
        ],
-       "text": "No exchange rate has an RSI above 70 or below 30."
+       "text": "Overbought (RSI above 70): EURSEK 70.4."
+      },
+      {
+       "key": "oversold",
+       "parts": [
+        {
+         "t": "Oversold (RSI below 30): "
+        },
+        {
+         "name": "EURUSD",
+         "ref": {
+          "k": "row",
+          "section": "fx",
+          "id": "eurusd"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "27.9",
+         "value": 27.9,
+         "src": {
+          "k": "rsi",
+          "section": "fx",
+          "id": "eurusd"
+         },
+         "tone": null
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Oversold (RSI below 30): EURUSD 27.9."
       }
      ],
      "notes": [
@@ -44,9 +101,31 @@
      ],
      "facts": {
       "rsi_period": 14,
-      "overbought": [],
+      "overbought": [
+       {
+        "id": "eursek",
+        "label": "EURSEK",
+        "rsi": 70.4,
+        "ref": {
+         "k": "row",
+         "section": "fx",
+         "id": "eursek"
+        }
+       }
+      ],
       "more_overbought": 0,
-      "oversold": [],
+      "oversold": [
+       {
+        "id": "eurusd",
+        "label": "EURUSD",
+        "rsi": 27.9,
+        "ref": {
+         "k": "row",
+         "section": "fx",
+         "id": "eurusd"
+        }
+       }
+      ],
       "more_oversold": 0,
       "n": 18,
       "excluded": []

@@ -3,8 +3,8 @@
  "page": "fx",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-11T22:26:06Z",
- "as_of": "2026-12-10",
+ "generated_at": "2026-12-12T04:30:48Z",
+ "as_of": "2026-12-11",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-10",
+     "as_of": "2026-12-11",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-11T22:26:06Z",
+     "last_success": "2026-12-12T04:30:48Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -39,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+2.04%",
-         "value": 2.04,
+         "num": "+1.55%",
+         "value": 1.55,
          "src": {
           "k": "ret",
           "section": "fx",
@@ -53,23 +53,23 @@
          "t": ", "
         },
         {
-         "name": "EURCOP",
+         "name": "EURAUD",
          "ref": {
           "k": "row",
           "section": "fx",
-          "id": "eurcop"
+          "id": "euraud"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+1.76%",
-         "value": 1.76,
+         "num": "+1.48%",
+         "value": 1.48,
          "src": {
           "k": "ret",
           "section": "fx",
-          "id": "eurcop",
+          "id": "euraud",
           "lookback": "1W"
          },
          "tone": "good"
@@ -78,38 +78,13 @@
          "t": "."
         }
        ],
-       "text": "Highest 1W: EURBRL +2.04%, EURCOP +1.76%."
+       "text": "Highest 1W: EURBRL +1.55%, EURAUD +1.48%."
       },
       {
        "key": "worst",
        "parts": [
         {
          "t": "Lowest 1W: "
-        },
-        {
-         "name": "EURHUF",
-         "ref": {
-          "k": "row",
-          "section": "fx",
-          "id": "eurhuf"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "−0.42%",
-         "value": -0.42,
-         "src": {
-          "k": "ret",
-          "section": "fx",
-          "id": "eurhuf",
-          "lookback": "1W"
-         },
-         "tone": "bad"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "EURINR",
@@ -123,8 +98,8 @@
          "t": " "
         },
         {
-         "num": "−0.02%",
-         "value": -0.02,
+         "num": "−0.69%",
+         "value": -0.69,
          "src": {
           "k": "ret",
           "section": "fx",
@@ -134,10 +109,35 @@
          "tone": "bad"
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "EURUSD",
+         "ref": {
+          "k": "row",
+          "section": "fx",
+          "id": "eurusd"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−0.47%",
+         "value": -0.47,
+         "src": {
+          "k": "ret",
+          "section": "fx",
+          "id": "eurusd",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Lowest 1W: EURHUF −0.42%, EURINR −0.02%."
+       "text": "Lowest 1W: EURINR −0.69%, EURUSD −0.47%."
       }
      ],
      "notes": [
@@ -157,7 +157,7 @@
        {
         "id": "eurbrl",
         "label": "EURBRL",
-        "value": 2.04,
+        "value": 1.55,
         "ref": {
          "k": "row",
          "section": "fx",
@@ -165,35 +165,35 @@
         }
        },
        {
-        "id": "eurcop",
-        "label": "EURCOP",
-        "value": 1.76,
+        "id": "euraud",
+        "label": "EURAUD",
+        "value": 1.48,
         "ref": {
          "k": "row",
          "section": "fx",
-         "id": "eurcop"
+         "id": "euraud"
         }
        }
       ],
       "worst": [
        {
-        "id": "eurhuf",
-        "label": "EURHUF",
-        "value": -0.42,
-        "ref": {
-         "k": "row",
-         "section": "fx",
-         "id": "eurhuf"
-        }
-       },
-       {
         "id": "eurinr",
         "label": "EURINR",
-        "value": -0.02,
+        "value": -0.69,
         "ref": {
          "k": "row",
          "section": "fx",
          "id": "eurinr"
+        }
+       },
+       {
+        "id": "eurusd",
+        "label": "EURUSD",
+        "value": -0.47,
+        "ref": {
+         "k": "row",
+         "section": "fx",
+         "id": "eurusd"
         }
        }
       ],

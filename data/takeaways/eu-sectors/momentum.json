@@ -3,7 +3,7 @@
  "page": "eu-sectors",
  "topic": "momentum",
  "job": "markets",
- "generated_at": "2026-12-11T22:26:06Z",
+ "generated_at": "2026-12-12T04:30:48Z",
  "as_of": "2026-12-11",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-11",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2026-12-11T22:26:06Z",
+     "last_success": "2026-12-12T04:30:48Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -50,18 +50,18 @@
          "t": ", "
         },
         {
-         "name": "Communications",
+         "name": "Utilities",
          "ref": {
           "k": "mom",
           "chart": "eu-sectors",
-          "id": "sttx"
+          "id": "stux"
          }
         },
         {
          "t": "."
         }
        ],
-       "text": "Leading, furthest from the centre: Health Care, Cons. Staples, Communications."
+       "text": "Leading, furthest from the centre: Health Care, Cons. Staples, Utilities."
       }
      ],
      "notes": [
@@ -83,9 +83,9 @@
         "id": "stwx",
         "label": "Health Care",
         "quadrant": "Leading",
-        "x": 105.5803,
-        "y": 113.1048,
-        "distance": 14.2434,
+        "x": 105.5316,
+        "y": 113.0171,
+        "distance": 14.1437,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -98,9 +98,9 @@
         "id": "stsx",
         "label": "Cons. Staples",
         "quadrant": "Leading",
-        "x": 105.7177,
-        "y": 111.568,
-        "distance": 12.9039,
+        "x": 105.6436,
+        "y": 111.4333,
+        "distance": 12.7503,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -110,18 +110,18 @@
         }
        },
        {
-        "id": "sttx",
-        "label": "Communications",
+        "id": "stux",
+        "label": "Utilities",
         "quadrant": "Leading",
-        "x": 101.1324,
-        "y": 108.1508,
-        "distance": 8.2291,
+        "x": 102.3164,
+        "y": 107.7643,
+        "distance": 8.1025,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
          "k": "mom",
          "chart": "eu-sectors",
-         "id": "sttx"
+         "id": "stux"
         }
        }
       ],
