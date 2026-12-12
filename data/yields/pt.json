@@ -6,11 +6,11 @@
  "source_url": "https://www.worldgovernmentbonds.com/country/portugal/",
  "terms": "World Government Bonds: all rights reserved. Read once a week per country as a normal visitor, in a browser.",
  "status": "ok",
- "fetched_at": "2026-12-08T18:30:48Z",
- "last_success": "2026-12-08T18:30:48Z",
+ "fetched_at": "2026-12-12T22:47:07Z",
+ "last_success": "2026-12-12T22:47:07Z",
  "stale": false,
  "stale_reason": null,
- "as_of": "2026-12-08",
+ "as_of": "2026-12-11",
  "tenors": [
   "1M",
   "3M",
@@ -29,41 +29,41 @@
   {
    "id": "latest",
    "label": "Latest",
-   "date": "2026-12-08",
+   "date": "2026-12-11",
    "points": {
     "3M": {
-     "value": 2.796,
-     "date": "2026-12-08",
+     "value": 2.815,
+     "date": "2026-12-11",
      "kind": "D"
     },
     "6M": {
-     "value": 2.892,
-     "date": "2026-12-08",
+     "value": 2.911,
+     "date": "2026-12-11",
      "kind": "D"
     },
     "1Y": {
-     "value": 2.996,
-     "date": "2026-12-07",
+     "value": 2.991,
+     "date": "2026-12-11",
      "kind": "D"
     },
     "3Y": {
-     "value": 3.055,
-     "date": "2026-12-08",
+     "value": 3.032,
+     "date": "2026-12-11",
      "kind": "D"
     },
     "5Y": {
-     "value": 3.288,
-     "date": "2026-12-08",
+     "value": 3.235,
+     "date": "2026-12-11",
      "kind": "D"
     },
     "10Y": {
-     "value": 3.595,
-     "date": "2026-12-08",
+     "value": 3.56,
+     "date": "2026-12-11",
      "kind": "D"
     },
     "30Y": {
      "value": 4.113,
-     "date": "2026-12-08",
+     "date": "2026-12-11",
      "kind": "D"
     }
    }
@@ -71,47 +71,47 @@
   {
    "id": "1m",
    "label": "1 month earlier",
-   "date": "2026-11-08",
+   "date": "2026-11-11",
    "points": {
     "3M": {
-     "value": 2.671,
-     "date": "2026-11-08",
+     "value": 2.697,
+     "date": "2026-11-11",
      "kind": "C",
      "label": "derived from the site's 1-month change column (latest minus Chg 1M)"
     },
     "6M": {
-     "value": 2.786,
-     "date": "2026-11-08",
+     "value": 2.785,
+     "date": "2026-11-11",
      "kind": "C",
      "label": "derived from the site's 1-month change column (latest minus Chg 1M)"
     },
     "1Y": {
-     "value": 2.939,
-     "date": "2026-11-07",
+     "value": 3.037,
+     "date": "2026-11-11",
      "kind": "C",
      "label": "derived from the site's 1-month change column (latest minus Chg 1M)"
     },
     "3Y": {
-     "value": 3.079,
-     "date": "2026-11-08",
+     "value": 3.208,
+     "date": "2026-11-11",
      "kind": "C",
      "label": "derived from the site's 1-month change column (latest minus Chg 1M)"
     },
     "5Y": {
-     "value": 3.286,
-     "date": "2026-11-08",
+     "value": 3.463,
+     "date": "2026-11-11",
      "kind": "C",
      "label": "derived from the site's 1-month change column (latest minus Chg 1M)"
     },
     "10Y": {
-     "value": 3.704,
-     "date": "2026-11-08",
+     "value": 3.796,
+     "date": "2026-11-11",
      "kind": "C",
      "label": "derived from the site's 1-month change column (latest minus Chg 1M)"
     },
     "30Y": {
-     "value": 4.192,
-     "date": "2026-11-08",
+     "value": 4.239,
+     "date": "2026-11-11",
      "kind": "C",
      "label": "derived from the site's 1-month change column (latest minus Chg 1M)"
     }
@@ -120,47 +120,47 @@
   {
    "id": "6m",
    "label": "6 months earlier",
-   "date": "2026-06-08",
+   "date": "2026-06-11",
    "points": {
     "3M": {
-     "value": 2.233,
-     "date": "2026-06-08",
+     "value": 2.275,
+     "date": "2026-06-11",
      "kind": "C",
      "label": "derived from the site's 6-month change column (latest minus Chg 6M)"
     },
     "6M": {
-     "value": 2.415,
-     "date": "2026-06-08",
+     "value": 2.396,
+     "date": "2026-06-11",
      "kind": "C",
      "label": "derived from the site's 6-month change column (latest minus Chg 6M)"
     },
     "1Y": {
-     "value": 2.598,
-     "date": "2026-06-07",
+     "value": 2.558,
+     "date": "2026-06-11",
      "kind": "C",
      "label": "derived from the site's 6-month change column (latest minus Chg 6M)"
     },
     "3Y": {
-     "value": 2.745,
-     "date": "2026-06-08",
+     "value": 2.659,
+     "date": "2026-06-11",
      "kind": "C",
      "label": "derived from the site's 6-month change column (latest minus Chg 6M)"
     },
     "5Y": {
-     "value": 2.958,
-     "date": "2026-06-08",
+     "value": 2.864,
+     "date": "2026-06-11",
      "kind": "C",
      "label": "derived from the site's 6-month change column (latest minus Chg 6M)"
     },
     "10Y": {
-     "value": 3.447,
-     "date": "2026-06-08",
+     "value": 3.37,
+     "date": "2026-06-11",
      "kind": "C",
      "label": "derived from the site's 6-month change column (latest minus Chg 6M)"
     },
     "30Y": {
-     "value": 4.082,
-     "date": "2026-06-08",
+     "value": 4.035,
+     "date": "2026-06-11",
      "kind": "C",
      "label": "derived from the site's 6-month change column (latest minus Chg 6M)"
     }
@@ -169,47 +169,47 @@
   {
    "id": "1y",
    "label": "1 year earlier",
-   "date": "2025-12-08",
+   "date": "2025-12-11",
    "points": {
     "3M": {
-     "value": 2.014,
-     "date": "2025-12-08",
+     "value": 2.007,
+     "date": "2025-12-11",
      "kind": "C",
      "label": "derived from the site's 12-month change column (latest minus Chg 12M)"
     },
     "6M": {
-     "value": 2.039,
-     "date": "2025-12-08",
+     "value": 2.038,
+     "date": "2025-12-11",
      "kind": "C",
      "label": "derived from the site's 12-month change column (latest minus Chg 12M)"
     },
     "1Y": {
-     "value": 2.009,
-     "date": "2025-12-07",
+     "value": 2.008,
+     "date": "2025-12-11",
      "kind": "C",
      "label": "derived from the site's 12-month change column (latest minus Chg 12M)"
     },
     "3Y": {
-     "value": 2.226,
-     "date": "2025-12-08",
+     "value": 2.211,
+     "date": "2025-12-11",
      "kind": "C",
      "label": "derived from the site's 12-month change column (latest minus Chg 12M)"
     },
     "5Y": {
-     "value": 2.55,
-     "date": "2025-12-08",
+     "value": 2.539,
+     "date": "2025-12-11",
      "kind": "C",
      "label": "derived from the site's 12-month change column (latest minus Chg 12M)"
     },
     "10Y": {
-     "value": 3.225,
-     "date": "2025-12-08",
+     "value": 3.217,
+     "date": "2025-12-11",
      "kind": "C",
      "label": "derived from the site's 12-month change column (latest minus Chg 12M)"
     },
     "30Y": {
-     "value": 3.996,
-     "date": "2025-12-08",
+     "value": 3.988,
+     "date": "2025-12-11",
      "kind": "C",
      "label": "derived from the site's 12-month change column (latest minus Chg 12M)"
     }
@@ -217,7 +217,7 @@
   }
  ],
  "state": {
-  "wgb_page_updated": "2026-12-08T18:15Z",
+  "wgb_page_updated": "2026-12-12T00:15Z",
   "wgb_other_rows": [
    "2 years",
    "4 years",

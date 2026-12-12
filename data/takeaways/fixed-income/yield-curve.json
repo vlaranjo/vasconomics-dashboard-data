@@ -3,8 +3,8 @@
  "page": "fixed-income",
  "topic": "yield-curve",
  "job": "yields",
- "generated_at": "2026-12-08T18:30:48Z",
- "as_of": "2026-12-08",
+ "generated_at": "2026-12-12T22:47:07Z",
+ "as_of": "2026-12-11",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "yield-curve",
      "label": "Yield curve",
-     "as_of": "2026-12-08",
-     "as_of_from": "2026-12-07",
+     "as_of": "2026-12-11",
+     "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-08T18:30:48Z",
+     "last_success": "2026-12-12T22:47:07Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -26,45 +26,6 @@
        "parts": [
         {
          "t": "Newly inverted: "
-        },
-        {
-         "name": "Turkey",
-         "ref": {
-          "k": "yield",
-          "code": "tr"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "−0.03",
-         "value": -0.03,
-         "src": {
-          "k": "slope",
-          "code": "tr",
-          "short": "3M"
-         },
-         "tone": null
-        },
-        {
-         "t": " (from "
-        },
-        {
-         "num": "+0.92",
-         "value": 0.92,
-         "src": {
-          "k": "slope_1m",
-          "code": "tr",
-          "short": "3M"
-         },
-         "tone": null
-        },
-        {
-         "t": ")"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "Australia",
@@ -77,8 +38,8 @@
          "t": " "
         },
         {
-         "num": "−0.02",
-         "value": -0.02,
+         "num": "−0.12",
+         "value": -0.12,
          "src": {
           "k": "slope",
           "code": "au",
@@ -90,8 +51,8 @@
          "t": " (from "
         },
         {
-         "num": "+0.09",
-         "value": 0.09,
+         "num": "+0.13",
+         "value": 0.13,
          "src": {
           "k": "slope_1m",
           "code": "au",
@@ -106,7 +67,55 @@
          "t": "."
         }
        ],
-       "text": "Newly inverted: Turkey −0.03 (from +0.92), Australia −0.02 (from +0.09)."
+       "text": "Newly inverted: Australia −0.12 (from +0.13)."
+      },
+      {
+       "key": "uninverted",
+       "parts": [
+        {
+         "t": "No longer inverted: "
+        },
+        {
+         "name": "Turkey",
+         "ref": {
+          "k": "yield",
+          "code": "tr"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+0.07",
+         "value": 0.07,
+         "src": {
+          "k": "slope",
+          "code": "tr",
+          "short": "3M"
+         },
+         "tone": null
+        },
+        {
+         "t": " (from "
+        },
+        {
+         "num": "−0.04",
+         "value": -0.04,
+         "src": {
+          "k": "slope_1m",
+          "code": "tr",
+          "short": "3M"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "No longer inverted: Turkey +0.07 (from −0.04)."
       }
      ],
      "notes": [
@@ -139,33 +148,34 @@
      "facts": {
       "newly_inverted": [
        {
-        "id": "tr",
-        "label": "Turkey",
-        "short": "3M",
-        "slope": -0.03,
-        "slope_1m": 0.92,
-        "date": "2026-12-08",
-        "date_1m": "2026-11-08",
-        "ref": {
-         "k": "yield",
-         "code": "tr"
-        }
-       },
-       {
         "id": "au",
         "label": "Australia",
         "short": "1Y",
-        "slope": -0.02,
-        "slope_1m": 0.09,
-        "date": "2026-12-08",
-        "date_1m": "2026-11-08",
+        "slope": -0.12,
+        "slope_1m": 0.13,
+        "date": "2026-12-11",
+        "date_1m": "2026-11-11",
         "ref": {
          "k": "yield",
          "code": "au"
         }
        }
       ],
-      "uninverted": [],
+      "uninverted": [
+       {
+        "id": "tr",
+        "label": "Turkey",
+        "short": "3M",
+        "slope": 0.07,
+        "slope_1m": -0.04,
+        "date": "2026-12-11",
+        "date_1m": "2026-11-11",
+        "ref": {
+         "k": "yield",
+         "code": "tr"
+        }
+       }
+      ],
       "still_inverted": [],
       "close": [],
       "slope": "10Y minus 3M (6M, then 1Y, where 3M is missing)",
@@ -177,10 +187,10 @@
     {
      "id": "yield-moves",
      "label": "Yield moves",
-     "as_of": "2026-12-08",
-     "as_of_from": "2026-12-07",
+     "as_of": "2026-12-11",
+     "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-08T18:30:48Z",
+     "last_success": "2026-12-12T22:47:07Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -201,8 +211,8 @@
          "t": " 3M "
         },
         {
-         "num": "+37 bp",
-         "value": 37,
+         "num": "+43 bp",
+         "value": 43,
          "src": {
           "k": "bp",
           "code": "in",
@@ -214,22 +224,22 @@
          "t": ", "
         },
         {
-         "name": "United States",
+         "name": "Germany",
          "ref": {
           "k": "yield",
-          "code": "us"
+          "code": "de"
          }
         },
         {
-         "t": " 1Y "
+         "t": " 3M "
         },
         {
-         "num": "+36 bp",
-         "value": 36,
+         "num": "+25 bp",
+         "value": 25,
          "src": {
           "k": "bp",
-          "code": "us",
-          "tenor": "1Y"
+          "code": "de",
+          "tenor": "3M"
          },
          "tone": null
         },
@@ -237,7 +247,7 @@
          "t": "."
         }
        ],
-       "text": "Biggest rises: India 3M +37 bp, United States 1Y +36 bp."
+       "text": "Biggest rises: India 3M +43 bp, Germany 3M +25 bp."
       },
       {
        "key": "falls",
@@ -256,8 +266,8 @@
          "t": " 3Y "
         },
         {
-         "num": "−101 bp",
-         "value": -101,
+         "num": "−95 bp",
+         "value": -95,
          "src": {
           "k": "bp",
           "code": "br",
@@ -279,8 +289,8 @@
          "t": " 5Y "
         },
         {
-         "num": "−28 bp",
-         "value": -28,
+         "num": "−44 bp",
+         "value": -44,
          "src": {
           "k": "bp",
           "code": "fr",
@@ -292,7 +302,7 @@
          "t": "."
         }
        ],
-       "text": "Biggest falls: Brazil 3Y −101 bp, France 5Y −28 bp."
+       "text": "Biggest falls: Brazil 3Y −95 bp, France 5Y −44 bp."
       }
      ],
      "notes": [
@@ -334,25 +344,25 @@
        {
         "id": "in",
         "label": "India",
-        "date": "2026-12-08",
-        "date_1m": "2026-11-08",
+        "date": "2026-12-11",
+        "date_1m": "2026-11-11",
         "tenor": "3M",
-        "bp": 37,
+        "bp": 43,
         "ref": {
          "k": "yield",
          "code": "in"
         }
        },
        {
-        "id": "us",
-        "label": "United States",
-        "date": "2026-12-08",
-        "date_1m": "2026-11-08",
-        "tenor": "1Y",
-        "bp": 36,
+        "id": "de",
+        "label": "Germany",
+        "date": "2026-12-11",
+        "date_1m": "2026-11-11",
+        "tenor": "3M",
+        "bp": 25,
         "ref": {
          "k": "yield",
-         "code": "us"
+         "code": "de"
         }
        }
       ],
@@ -360,10 +370,10 @@
        {
         "id": "br",
         "label": "Brazil",
-        "date": "2026-12-08",
-        "date_1m": "2026-11-08",
+        "date": "2026-12-11",
+        "date_1m": "2026-11-11",
         "tenor": "3Y",
-        "bp": -101,
+        "bp": -95,
         "ref": {
          "k": "yield",
          "code": "br"
@@ -372,10 +382,10 @@
        {
         "id": "fr",
         "label": "France",
-        "date": "2026-12-08",
-        "date_1m": "2026-11-08",
+        "date": "2026-12-11",
+        "date_1m": "2026-11-11",
         "tenor": "5Y",
-        "bp": -28,
+        "bp": -44,
         "ref": {
          "k": "yield",
          "code": "fr"
