@@ -4,7 +4,7 @@
  "title": "European sectors",
  "page": "eu-sectors",
  "kind": "funds",
- "generated_at": "2026-12-15T14:50:38Z",
+ "generated_at": "2026-12-15T16:12:46Z",
  "as_of": "2026-12-14",
  "lookbacks": [
   "1D",
@@ -33,7 +33,7 @@
    "last_close": "2026-12-14",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-15T14:50:38Z",
+   "last_success": "2026-12-15T16:12:46Z",
    "returns": {
     "1D": {
      "value": 0.69,
@@ -101,7 +101,7 @@
    "last_close": "2026-12-14",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-15T14:50:38Z",
+   "last_success": "2026-12-15T16:12:46Z",
    "returns": {
     "1D": {
      "value": 0.18,
@@ -169,7 +169,7 @@
    "last_close": "2026-12-14",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-15T14:50:38Z",
+   "last_success": "2026-12-15T16:12:46Z",
    "returns": {
     "1D": {
      "value": 0.0,
@@ -237,7 +237,7 @@
    "last_close": "2026-12-14",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-15T14:50:38Z",
+   "last_success": "2026-12-15T16:12:46Z",
    "returns": {
     "1D": {
      "value": 0.19,
@@ -305,7 +305,7 @@
    "last_close": "2026-12-14",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-15T14:50:38Z",
+   "last_success": "2026-12-15T16:12:46Z",
    "returns": {
     "1D": {
      "value": 0.24,
@@ -373,7 +373,7 @@
    "last_close": "2026-12-14",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-15T14:50:38Z",
+   "last_success": "2026-12-15T16:12:46Z",
    "returns": {
     "1D": {
      "value": -1.09,
@@ -441,7 +441,7 @@
    "last_close": "2026-12-14",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-15T14:50:38Z",
+   "last_success": "2026-12-15T16:12:46Z",
    "returns": {
     "1D": {
      "value": -0.02,
@@ -509,7 +509,7 @@
    "last_close": "2026-12-14",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-15T14:50:38Z",
+   "last_success": "2026-12-15T16:12:46Z",
    "returns": {
     "1D": {
      "value": 0.0,
@@ -577,7 +577,7 @@
    "last_close": "2026-12-14",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-15T14:50:38Z",
+   "last_success": "2026-12-15T16:12:46Z",
    "returns": {
     "1D": {
      "value": 0.27,
@@ -645,7 +645,7 @@
    "last_close": "2026-12-14",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-15T14:50:38Z",
+   "last_success": "2026-12-15T16:12:46Z",
    "returns": {
     "1D": {
      "value": 0.43,
