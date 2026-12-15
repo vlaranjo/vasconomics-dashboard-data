@@ -3,8 +3,8 @@
  "page": "commodities",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-13T03:18:03Z",
- "as_of": "2026-12-11",
+ "generated_at": "2026-12-15T13:29:47Z",
+ "as_of": "2026-12-14",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-11",
+     "as_of": "2026-12-14",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-13T03:18:03Z",
+     "last_success": "2026-12-15T13:29:47Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -60,10 +60,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-11",
+     "as_of": "2026-12-14",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-13T03:18:03Z",
+     "last_success": "2026-12-15T13:29:47Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -85,8 +85,8 @@
          "t": " "
         },
         {
-         "num": "84.6",
-         "value": 84.6,
+         "num": "74.3",
+         "value": 74.3,
          "src": {
           "k": "rsi",
           "section": "commodity-components",
@@ -122,7 +122,7 @@
          "t": "."
         }
        ],
-       "text": "Overbought (RSI above 70): Cotton 84.6, Soybeans 72.7."
+       "text": "Overbought (RSI above 70): Cotton 74.3, Soybeans 72.7."
       },
       {
        "key": "oversold",
@@ -142,8 +142,8 @@
          "t": " "
         },
         {
-         "num": "27.8",
-         "value": 27.8,
+         "num": "25.7",
+         "value": 25.7,
          "src": {
           "k": "rsi",
           "section": "commodity-components",
@@ -152,10 +152,34 @@
          "tone": null
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "Aluminium",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "ealu"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "27.3",
+         "value": 27.3,
+         "src": {
+          "k": "rsi",
+          "section": "commodity-components",
+          "id": "ealu"
+         },
+         "tone": null
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Oversold (RSI below 30): Wheat 27.8."
+       "text": "Oversold (RSI below 30): Wheat 25.7, Aluminium 27.3."
       }
      ],
      "notes": [
@@ -175,7 +199,7 @@
        {
         "id": "ectn",
         "label": "Cotton",
-        "rsi": 84.6,
+        "rsi": 74.3,
         "ref": {
          "k": "row",
          "section": "commodity-components",
@@ -198,11 +222,21 @@
        {
         "id": "ewat",
         "label": "Wheat",
-        "rsi": 27.8,
+        "rsi": 25.7,
         "ref": {
          "k": "row",
          "section": "commodity-components",
          "id": "ewat"
+        }
+       },
+       {
+        "id": "ealu",
+        "label": "Aluminium",
+        "rsi": 27.3,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "ealu"
         }
        }
       ],
