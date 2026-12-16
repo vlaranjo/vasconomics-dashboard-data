@@ -3,8 +3,8 @@
  "page": "countries-regions",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-16T16:19:26Z",
- "as_of": "2026-12-15",
+ "generated_at": "2026-12-16T20:25:32Z",
+ "as_of": "2026-12-16",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-15",
+     "as_of": "2026-12-16",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-16T16:19:26Z",
+     "last_success": "2026-12-16T20:25:32Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -60,54 +60,21 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-15",
+     "as_of": "2026-12-16",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-16T16:19:26Z",
+     "last_success": "2026-12-16T20:25:32Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
       {
-       "key": "overbought",
+       "key": "none",
        "parts": [
         {
-         "t": "Overbought (RSI above 70): "
-        },
-        {
-         "name": "MSCI India",
-         "ref": {
-          "k": "row",
-          "section": "equity-countries",
-          "id": "qdv5"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "73.0",
-         "value": 73.0,
-         "src": {
-          "k": "rsi",
-          "section": "equity-countries",
-          "id": "qdv5"
-         },
-         "tone": null
-        },
-        {
-         "t": "."
+         "t": "No fund has an RSI above 70 or below 30."
         }
        ],
-       "text": "Overbought (RSI above 70): MSCI India 73.0."
-      },
-      {
-       "key": "oversold",
-       "parts": [
-        {
-         "t": "Oversold (RSI below 30): none."
-        }
-       ],
-       "text": "Oversold (RSI below 30): none."
+       "text": "No fund has an RSI above 70 or below 30."
       }
      ],
      "notes": [
@@ -119,61 +86,16 @@
         }
        ],
        "text": "Latest 14-day RSI."
-      },
-      {
-       "key": "excluded",
-       "parts": [
-        {
-         "t": "Left out: "
-        },
-        {
-         "name": "MSCI Taiwan",
-         "ref": {
-          "k": "row",
-          "section": "equity-countries",
-          "id": "dbx5"
-         }
-        },
-        {
-         "t": " (stale)"
-        },
-        {
-         "t": "."
-        }
-       ],
-       "text": "Left out: MSCI Taiwan (stale)."
       }
      ],
      "facts": {
       "rsi_period": 14,
-      "overbought": [
-       {
-        "id": "qdv5",
-        "label": "MSCI India",
-        "rsi": 73.0,
-        "ref": {
-         "k": "row",
-         "section": "equity-countries",
-         "id": "qdv5"
-        }
-       }
-      ],
+      "overbought": [],
       "more_overbought": 0,
       "oversold": [],
       "more_oversold": 0,
-      "n": 16,
-      "excluded": [
-       {
-        "id": "dbx5",
-        "label": "MSCI Taiwan",
-        "reason": "stale",
-        "ref": {
-         "k": "row",
-         "section": "equity-countries",
-         "id": "dbx5"
-        }
-       }
-      ]
+      "n": 17,
+      "excluded": []
      }
     }
    ]
