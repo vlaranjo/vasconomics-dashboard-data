@@ -3,8 +3,8 @@
  "page": "eu-sectors",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-16T08:59:49Z",
- "as_of": "2026-12-14",
+ "generated_at": "2026-12-16T09:57:08Z",
+ "as_of": "2026-12-15",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-14",
+     "as_of": "2026-12-15",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-16T08:59:49Z",
+     "last_success": "2026-12-16T09:57:08Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -39,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+1.06%",
-         "value": 1.06,
+         "num": "+0.90%",
+         "value": 0.9,
          "src": {
           "k": "ret",
           "section": "eu-sectors",
@@ -53,23 +53,23 @@
          "t": ", "
         },
         {
-         "name": "Industrials",
+         "name": "Cons. Staples",
          "ref": {
           "k": "row",
           "section": "eu-sectors",
-          "id": "stqx"
+          "id": "stsx"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "−0.03%",
-         "value": -0.03,
+         "num": "−1.05%",
+         "value": -1.05,
          "src": {
           "k": "ret",
           "section": "eu-sectors",
-          "id": "stqx",
+          "id": "stsx",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -78,7 +78,7 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: Communications +1.06%, Industrials −0.03%."
+       "text": "Best 1W: Communications +0.90%, Cons. Staples −1.05%."
       },
       {
        "key": "worst",
@@ -98,8 +98,8 @@
          "t": " "
         },
         {
-         "num": "−5.67%",
-         "value": -5.67,
+         "num": "−7.79%",
+         "value": -7.79,
          "src": {
           "k": "ret",
           "section": "eu-sectors",
@@ -112,23 +112,23 @@
          "t": ", "
         },
         {
-         "name": "Health Care",
+         "name": "Materials",
          "ref": {
           "k": "row",
           "section": "eu-sectors",
-          "id": "stwx"
+          "id": "stpx"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "−2.70%",
-         "value": -2.7,
+         "num": "−4.88%",
+         "value": -4.88,
          "src": {
           "k": "ret",
           "section": "eu-sectors",
-          "id": "stwx",
+          "id": "stpx",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -137,7 +137,7 @@
          "t": "."
         }
        ],
-       "text": "Worst 1W: Energy −5.67%, Health Care −2.70%."
+       "text": "Worst 1W: Energy −7.79%, Materials −4.88%."
       }
      ],
      "notes": [],
@@ -147,7 +147,7 @@
        {
         "id": "sttx",
         "label": "Communications",
-        "value": 1.06,
+        "value": 0.9,
         "ref": {
          "k": "row",
          "section": "eu-sectors",
@@ -155,13 +155,13 @@
         }
        },
        {
-        "id": "stqx",
-        "label": "Industrials",
-        "value": -0.03,
+        "id": "stsx",
+        "label": "Cons. Staples",
+        "value": -1.05,
         "ref": {
          "k": "row",
          "section": "eu-sectors",
-         "id": "stqx"
+         "id": "stsx"
         }
        }
       ],
@@ -169,7 +169,7 @@
        {
         "id": "stnx",
         "label": "Energy",
-        "value": -5.67,
+        "value": -7.79,
         "ref": {
          "k": "row",
          "section": "eu-sectors",
@@ -177,13 +177,13 @@
         }
        },
        {
-        "id": "stwx",
-        "label": "Health Care",
-        "value": -2.7,
+        "id": "stpx",
+        "label": "Materials",
+        "value": -4.88,
         "ref": {
          "k": "row",
          "section": "eu-sectors",
-         "id": "stwx"
+         "id": "stpx"
         }
        }
       ],

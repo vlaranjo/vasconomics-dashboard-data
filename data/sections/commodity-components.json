@@ -4,8 +4,8 @@
  "title": "Commodity components",
  "page": "commodities",
  "kind": "funds",
- "generated_at": "2026-12-16T08:59:49Z",
- "as_of": "2026-12-14",
+ "generated_at": "2026-12-16T09:57:08Z",
+ "as_of": "2026-12-15",
  "lookbacks": [
   "1D",
   "1W",
@@ -31,19 +31,19 @@
    "fund_name": "WisdomTree Brent Crude Oil - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
-     "value": 0.53,
-     "start": "2026-12-11",
+     "value": 0.0,
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
-     "value": -4.34,
-     "start": "2026-12-07",
+     "value": -4.14,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
@@ -52,13 +52,13 @@
      "status": "ok"
     },
     "3M": {
-     "value": -8.73,
-     "start": "2026-09-14",
+     "value": -9.54,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
-     "value": 9.96,
-     "start": "2026-06-12",
+     "value": 14.15,
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
@@ -67,8 +67,8 @@
      "status": "ok"
     },
     "1Y": {
-     "value": 72.94,
-     "start": "2025-12-12",
+     "value": 74.48,
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
@@ -77,13 +77,13 @@
      "status": "ok"
     },
     "5Y": {
-     "value": 108.11,
-     "start": "2021-12-14",
+     "value": 110.3,
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": 150.95,
-     "start": "2016-12-14",
+     "value": 158.54,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -100,59 +100,59 @@
    "fund_name": "WisdomTree Natural Gas - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
-     "value": -2.37,
-     "start": "2026-12-11",
+     "value": 0.23,
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
-     "value": 7.85,
-     "start": "2026-12-07",
+     "value": 4.58,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
-     "value": 4.15,
+     "value": 4.39,
      "start": "2026-11-13",
      "status": "ok"
     },
     "3M": {
-     "value": 1.41,
-     "start": "2026-09-14",
+     "value": 0.81,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
-     "value": -10.63,
-     "start": "2026-06-12",
+     "value": -10.19,
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
-     "value": -27.95,
+     "value": -27.79,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -28.9,
-     "start": "2025-12-12",
+     "value": -26.38,
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
-     "value": -35.47,
+     "value": -35.32,
      "start": "2024-12-13",
      "status": "ok"
     },
     "5Y": {
-     "value": -84.47,
-     "start": "2021-12-14",
+     "value": -84.98,
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": -95.85,
-     "start": "2016-12-14",
+     "value": -95.75,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -169,59 +169,59 @@
    "fund_name": "WisdomTree Corn - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
-     "value": 0.0,
-     "start": "2026-12-11",
+     "value": -1.29,
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
-     "value": -3.17,
-     "start": "2026-12-07",
+     "value": -3.49,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
-     "value": -2.5,
+     "value": -3.75,
      "start": "2026-11-13",
      "status": "ok"
     },
     "3M": {
-     "value": -18.34,
-     "start": "2026-09-14",
+     "value": -19.63,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
-     "value": -2.39,
-     "start": "2026-06-12",
+     "value": -3.56,
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
-     "value": -12.1,
+     "value": -13.24,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -12.85,
-     "start": "2025-12-12",
+     "value": -12.17,
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
-     "value": -20.04,
+     "value": -21.07,
      "start": "2024-12-13",
      "status": "ok"
     },
     "5Y": {
-     "value": -36.74,
-     "start": "2021-12-14",
+     "value": -37.55,
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": -36.96,
-     "start": "2016-12-14",
+     "value": -37.88,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -238,19 +238,19 @@
    "fund_name": "WisdomTree Soybeans - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
      "value": 0.0,
-     "start": "2026-12-11",
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
      "value": 1.86,
-     "start": "2026-12-07",
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
@@ -259,13 +259,13 @@
      "status": "ok"
     },
     "3M": {
-     "value": -4.66,
-     "start": "2026-09-14",
+     "value": -3.53,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
      "value": 11.81,
-     "start": "2026-06-12",
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
@@ -275,7 +275,7 @@
     },
     "1Y": {
      "value": 10.97,
-     "start": "2025-12-12",
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
@@ -285,12 +285,12 @@
     },
     "5Y": {
      "value": 18.97,
-     "start": "2021-12-14",
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": 6.33,
-     "start": "2016-12-14",
+     "value": 5.85,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -307,59 +307,59 @@
    "fund_name": "WisdomTree Wheat - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
-     "value": -1.15,
-     "start": "2026-12-11",
+     "value": -0.43,
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
-     "value": -5.04,
-     "start": "2026-12-07",
+     "value": -4.36,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
-     "value": -8.91,
+     "value": -9.31,
      "start": "2026-11-13",
      "status": "ok"
     },
     "3M": {
-     "value": -24.51,
-     "start": "2026-09-14",
+     "value": -25.49,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
-     "value": -11.87,
-     "start": "2026-06-12",
+     "value": -11.89,
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
-     "value": -1.22,
+     "value": -1.65,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -5.0,
-     "start": "2025-12-12",
+     "value": -3.8,
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
-     "value": -20.32,
+     "value": -20.66,
      "start": "2024-12-13",
      "status": "ok"
     },
     "5Y": {
-     "value": -58.81,
-     "start": "2021-12-14",
+     "value": -58.99,
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": -56.52,
-     "start": "2016-12-14",
+     "value": -56.33,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -376,59 +376,59 @@
    "fund_name": "Xtrackers Physical Gold EUR Hedged ETC",
    "etc": true,
    "first_close": "2010-06-15",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
-     "value": -1.22,
-     "start": "2026-12-11",
+     "value": 0.86,
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
-     "value": -2.45,
-     "start": "2026-12-07",
+     "value": -2.12,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
-     "value": -5.8,
+     "value": -4.99,
      "start": "2026-11-13",
      "status": "ok"
     },
     "3M": {
-     "value": -15.15,
-     "start": "2026-09-14",
+     "value": -14.23,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
-     "value": -14.29,
-     "start": "2026-06-12",
+     "value": -16.19,
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
-     "value": -19.1,
+     "value": -18.4,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -16.85,
-     "start": "2025-12-12",
+     "value": -16.42,
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
-     "value": 29.41,
+     "value": 30.52,
      "start": "2024-12-13",
      "status": "ok"
     },
     "5Y": {
-     "value": 79.04,
-     "start": "2021-12-14",
+     "value": 81.17,
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": 136.15,
-     "start": "2016-12-14",
+     "value": 146.42,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -445,59 +445,59 @@
    "fund_name": "WisdomTree Silver - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
-     "value": -2.52,
-     "start": "2026-12-11",
+     "value": 2.13,
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
-     "value": -6.13,
-     "start": "2026-12-07",
+     "value": -4.72,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
-     "value": -14.96,
+     "value": -13.15,
      "start": "2026-11-13",
      "status": "ok"
     },
     "3M": {
-     "value": -34.33,
-     "start": "2026-09-14",
+     "value": -32.94,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
-     "value": -39.58,
-     "start": "2026-06-12",
+     "value": -40.77,
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
-     "value": -47.18,
+     "value": -46.06,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -35.58,
-     "start": "2025-12-12",
+     "value": -35.3,
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
-     "value": 23.28,
+     "value": 25.91,
      "start": "2024-12-13",
      "status": "ok"
     },
     "5Y": {
-     "value": 47.65,
-     "start": "2021-12-14",
+     "value": 56.64,
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": 46.97,
-     "start": "2016-12-14",
+     "value": 61.32,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -514,59 +514,59 @@
    "fund_name": "WisdomTree Physical Platinum",
    "etc": true,
    "first_close": "2008-01-02",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
-     "value": -0.64,
-     "start": "2026-12-11",
+     "value": 1.87,
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
-     "value": -4.6,
-     "start": "2026-12-07",
+     "value": -1.71,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
-     "value": -11.86,
+     "value": -10.21,
      "start": "2026-11-13",
      "status": "ok"
     },
     "3M": {
-     "value": -22.02,
-     "start": "2026-09-14",
+     "value": -20.51,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
-     "value": -19.48,
-     "start": "2026-06-12",
+     "value": -21.17,
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
-     "value": -36.17,
+     "value": -34.98,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -19.33,
-     "start": "2025-12-12",
+     "value": -20.77,
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
-     "value": 35.08,
+     "value": 37.61,
      "start": "2024-12-13",
      "status": "ok"
     },
     "5Y": {
-     "value": 43.19,
-     "start": "2021-12-14",
+     "value": 48.45,
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": 28.66,
-     "start": "2016-12-14",
+     "value": 33.51,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -583,59 +583,59 @@
    "fund_name": "WisdomTree Copper - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
-     "value": -2.39,
-     "start": "2026-12-11",
+     "value": -0.37,
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
-     "value": -3.99,
-     "start": "2026-12-07",
+     "value": -4.86,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
-     "value": -13.92,
+     "value": -14.24,
      "start": "2026-11-13",
      "status": "ok"
     },
     "3M": {
-     "value": -17.44,
-     "start": "2026-09-14",
+     "value": -18.45,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
-     "value": -20.12,
-     "start": "2026-06-12",
+     "value": -21.07,
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
-     "value": -12.4,
+     "value": -12.72,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -5.42,
-     "start": "2025-12-12",
+     "value": -7.32,
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
-     "value": 13.52,
+     "value": 13.1,
      "start": "2024-12-13",
      "status": "ok"
     },
     "5Y": {
-     "value": 3.72,
-     "start": "2021-12-14",
+     "value": 6.55,
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": 37.8,
-     "start": "2016-12-14",
+     "value": 36.98,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -652,59 +652,59 @@
    "fund_name": "WisdomTree Aluminium - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
-     "value": -3.57,
-     "start": "2026-12-11",
+     "value": -0.7,
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
-     "value": -3.57,
-     "start": "2026-12-07",
+     "value": -4.25,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
-     "value": -10.67,
+     "value": -11.3,
      "start": "2026-11-13",
      "status": "ok"
     },
     "3M": {
-     "value": -14.92,
-     "start": "2026-09-14",
+     "value": -15.64,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
-     "value": -21.57,
-     "start": "2026-06-12",
+     "value": -18.59,
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
-     "value": -5.99,
+     "value": -6.65,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -2.32,
-     "start": "2025-12-12",
+     "value": -2.89,
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
-     "value": 6.1,
+     "value": 5.35,
      "start": "2024-12-13",
      "status": "ok"
     },
     "5Y": {
-     "value": -9.26,
-     "start": "2021-12-14",
+     "value": -8.93,
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": 5.75,
-     "start": "2016-12-14",
+     "value": 5.2,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -721,19 +721,19 @@
    "fund_name": "WisdomTree Zinc - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
      "value": 0.0,
-     "start": "2026-12-11",
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
      "value": 0.07,
-     "start": "2026-12-07",
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
@@ -742,13 +742,13 @@
      "status": "ok"
     },
     "3M": {
-     "value": -5.23,
-     "start": "2026-09-14",
+     "value": -5.94,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
-     "value": 3.86,
-     "start": "2026-06-12",
+     "value": 1.03,
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
@@ -757,8 +757,8 @@
      "status": "ok"
     },
     "1Y": {
-     "value": 15.16,
-     "start": "2025-12-12",
+     "value": 16.81,
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
@@ -768,12 +768,12 @@
     },
     "5Y": {
      "value": 8.51,
-     "start": "2021-12-14",
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": 19.87,
-     "start": "2016-12-14",
+     "value": 18.69,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -790,19 +790,19 @@
    "fund_name": "WisdomTree Nickel - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
      "value": 0.0,
-     "start": "2026-12-11",
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
      "value": -4.27,
-     "start": "2026-12-07",
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
@@ -811,13 +811,13 @@
      "status": "ok"
     },
     "3M": {
-     "value": -10.36,
-     "start": "2026-09-14",
+     "value": -5.04,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
      "value": -15.96,
-     "start": "2026-06-12",
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
@@ -826,8 +826,8 @@
      "status": "ok"
     },
     "1Y": {
-     "value": -0.14,
-     "start": "2025-12-12",
+     "value": 2.35,
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
@@ -836,13 +836,13 @@
      "status": "ok"
     },
     "5Y": {
-     "value": -35.93,
-     "start": "2021-12-14",
+     "value": -33.95,
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": -8.76,
-     "start": "2016-12-14",
+     "value": -7.75,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -859,59 +859,59 @@
    "fund_name": "WisdomTree Sugar - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
-     "value": 0.59,
-     "start": "2026-12-11",
+     "value": -2.23,
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
-     "value": 0.48,
-     "start": "2026-12-07",
+     "value": -0.64,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
-     "value": -3.61,
+     "value": -5.76,
      "start": "2026-11-13",
      "status": "ok"
     },
     "3M": {
-     "value": -6.04,
-     "start": "2026-09-14",
+     "value": -7.92,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
-     "value": 18.23,
-     "start": "2026-06-12",
+     "value": 15.91,
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
-     "value": 15.09,
+     "value": 12.52,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 11.37,
-     "start": "2025-12-12",
+     "value": 8.95,
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
-     "value": -17.89,
+     "value": -19.72,
      "start": "2024-12-13",
      "status": "ok"
     },
     "5Y": {
-     "value": 4.02,
-     "start": "2021-12-14",
+     "value": 1.7,
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": -24.55,
-     "start": "2016-12-14",
+     "value": -27.46,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -928,59 +928,59 @@
    "fund_name": "WisdomTree Coffee - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
-     "value": -0.86,
-     "start": "2026-12-11",
+     "value": -0.06,
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
-     "value": 1.32,
-     "start": "2026-12-07",
+     "value": 1.26,
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
-     "value": -0.31,
+     "value": -0.37,
      "start": "2026-11-13",
      "status": "ok"
     },
     "3M": {
-     "value": -4.21,
-     "start": "2026-09-14",
+     "value": -2.44,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
-     "value": 17.91,
-     "start": "2026-06-12",
+     "value": 14.84,
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
-     "value": -11.26,
+     "value": -11.31,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -15.61,
-     "start": "2025-12-12",
+     "value": -13.29,
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
-     "value": 10.67,
+     "value": 10.6,
      "start": "2024-12-13",
      "status": "ok"
     },
     "5Y": {
-     "value": 71.58,
-     "start": "2021-12-14",
+     "value": 71.51,
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": 49.24,
-     "start": "2016-12-14",
+     "value": 52.49,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
@@ -997,19 +997,19 @@
    "fund_name": "WisdomTree Cotton - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-14",
+   "last_close": "2026-12-15",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-16T08:59:49Z",
+   "last_success": "2026-12-16T09:57:08Z",
    "returns": {
     "1D": {
-     "value": -1.39,
-     "start": "2026-12-11",
+     "value": 0.0,
+     "start": "2026-12-14",
      "status": "ok"
     },
     "1W": {
      "value": 1.8,
-     "start": "2026-12-07",
+     "start": "2026-12-08",
      "status": "ok"
     },
     "1M": {
@@ -1018,13 +1018,13 @@
      "status": "ok"
     },
     "3M": {
-     "value": 2.89,
-     "start": "2026-09-14",
+     "value": 3.36,
+     "start": "2026-09-15",
      "status": "ok"
     },
     "6M": {
      "value": 15.31,
-     "start": "2026-06-12",
+     "start": "2026-06-15",
      "status": "ok"
     },
     "YTD": {
@@ -1034,7 +1034,7 @@
     },
     "1Y": {
      "value": 20.93,
-     "start": "2025-12-12",
+     "start": "2025-12-15",
      "status": "ok"
     },
     "2Y": {
@@ -1043,13 +1043,13 @@
      "status": "ok"
     },
     "5Y": {
-     "value": -20.66,
-     "start": "2021-12-14",
+     "value": -20.27,
+     "start": "2021-12-15",
      "status": "ok"
     },
     "10Y": {
-     "value": -3.59,
-     "start": "2016-12-14",
+     "value": -3.85,
+     "start": "2016-12-15",
      "status": "ok"
     }
    }
