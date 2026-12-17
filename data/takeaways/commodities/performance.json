@@ -3,8 +3,8 @@
  "page": "commodities",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-17T11:55:25Z",
- "as_of": "2026-12-16",
+ "generated_at": "2026-12-17T17:20:16Z",
+ "as_of": "2026-12-17",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-16",
+     "as_of": "2026-12-17",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-17T11:55:25Z",
+     "last_success": "2026-12-17T17:20:16Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -39,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+0.74%",
-         "value": 0.74,
+         "num": "+1.33%",
+         "value": 1.33,
          "src": {
           "k": "ret",
           "section": "commodity-sectors",
@@ -51,6 +51,40 @@
         },
         {
          "t": ", "
+        },
+        {
+         "name": "Energy",
+         "ref": {
+          "k": "row",
+          "section": "commodity-sectors",
+          "id": "aige"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−0.18%",
+         "value": -0.18,
+         "src": {
+          "k": "ret",
+          "section": "commodity-sectors",
+          "id": "aige",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Best 1W: Softs +1.33%, Energy −0.18%."
+      },
+      {
+       "key": "worst",
+       "parts": [
+        {
+         "t": "Worst 1W: "
         },
         {
          "name": "Agriculture",
@@ -64,46 +98,12 @@
          "t": " "
         },
         {
-         "num": "−0.97%",
-         "value": -0.97,
+         "num": "−1.61%",
+         "value": -1.61,
          "src": {
           "k": "ret",
           "section": "commodity-sectors",
           "id": "aiga",
-          "lookback": "1W"
-         },
-         "tone": "bad"
-        },
-        {
-         "t": "."
-        }
-       ],
-       "text": "Best 1W: Softs +0.74%, Agriculture −0.97%."
-      },
-      {
-       "key": "worst",
-       "parts": [
-        {
-         "t": "Worst 1W: "
-        },
-        {
-         "name": "Industrial Metals",
-         "ref": {
-          "k": "row",
-          "section": "commodity-sectors",
-          "id": "eimt"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "−5.30%",
-         "value": -5.3,
-         "src": {
-          "k": "ret",
-          "section": "commodity-sectors",
-          "id": "eimt",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -123,8 +123,8 @@
          "t": " "
         },
         {
-         "num": "−3.36%",
-         "value": -3.36,
+         "num": "−1.14%",
+         "value": -1.14,
          "src": {
           "k": "ret",
           "section": "commodity-sectors",
@@ -137,7 +137,7 @@
          "t": "."
         }
        ],
-       "text": "Worst 1W: Industrial Metals −5.30%, Precious Metals −3.36%."
+       "text": "Worst 1W: Agriculture −1.61%, Precious Metals −1.14%."
       }
      ],
      "notes": [],
@@ -147,7 +147,7 @@
        {
         "id": "aigs",
         "label": "Softs",
-        "value": 0.74,
+        "value": 1.33,
         "ref": {
          "k": "row",
          "section": "commodity-sectors",
@@ -155,31 +155,31 @@
         }
        },
        {
-        "id": "aiga",
-        "label": "Agriculture",
-        "value": -0.97,
+        "id": "aige",
+        "label": "Energy",
+        "value": -0.18,
         "ref": {
          "k": "row",
          "section": "commodity-sectors",
-         "id": "aiga"
+         "id": "aige"
         }
        }
       ],
       "worst": [
        {
-        "id": "eimt",
-        "label": "Industrial Metals",
-        "value": -5.3,
+        "id": "aiga",
+        "label": "Agriculture",
+        "value": -1.61,
         "ref": {
          "k": "row",
          "section": "commodity-sectors",
-         "id": "eimt"
+         "id": "aiga"
         }
        },
        {
         "id": "aigp",
         "label": "Precious Metals",
-        "value": -3.36,
+        "value": -1.14,
         "ref": {
          "k": "row",
          "section": "commodity-sectors",
@@ -199,10 +199,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-16",
+     "as_of": "2026-12-17",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-17T11:55:25Z",
+     "last_success": "2026-12-17T17:20:16Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -211,31 +211,6 @@
        "parts": [
         {
          "t": "Best 1W: "
-        },
-        {
-         "name": "Natural Gas",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "engs"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+3.98%",
-         "value": 3.98,
-         "src": {
-          "k": "ret",
-          "section": "commodity-components",
-          "id": "engs",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "Coffee",
@@ -249,12 +224,37 @@
          "t": " "
         },
         {
-         "num": "−0.96%",
-         "value": -0.96,
+         "num": "+0.21%",
+         "value": 0.21,
          "src": {
           "k": "ret",
           "section": "commodity-components",
           "id": "ecof",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Platinum",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "phpt"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−0.04%",
+         "value": -0.04,
+         "src": {
+          "k": "ret",
+          "section": "commodity-components",
+          "id": "phpt",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -263,7 +263,7 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: Natural Gas +3.98%, Coffee −0.96%."
+       "text": "Best 1W: Coffee +0.21%, Platinum −0.04%."
       },
       {
        "key": "worst",
@@ -272,23 +272,23 @@
          "t": "Worst 1W: "
         },
         {
-         "name": "Silver",
+         "name": "Natural Gas",
          "ref": {
           "k": "row",
           "section": "commodity-components",
-          "id": "esvr"
+          "id": "engs"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "−9.40%",
-         "value": -9.4,
+         "num": "−5.44%",
+         "value": -5.44,
          "src": {
           "k": "ret",
           "section": "commodity-components",
-          "id": "esvr",
+          "id": "engs",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -297,23 +297,23 @@
          "t": ", "
         },
         {
-         "name": "Copper",
+         "name": "Wheat",
          "ref": {
           "k": "row",
           "section": "commodity-components",
-          "id": "ecop"
+          "id": "ewat"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "−6.58%",
-         "value": -6.58,
+         "num": "−4.80%",
+         "value": -4.8,
          "src": {
           "k": "ret",
           "section": "commodity-components",
-          "id": "ecop",
+          "id": "ewat",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -322,7 +322,7 @@
          "t": "."
         }
        ],
-       "text": "Worst 1W: Silver −9.40%, Copper −6.58%."
+       "text": "Worst 1W: Natural Gas −5.44%, Wheat −4.80%."
       }
      ],
      "notes": [],
@@ -330,9 +330,31 @@
       "lookback": "1W",
       "best": [
        {
+        "id": "ecof",
+        "label": "Coffee",
+        "value": 0.21,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "ecof"
+        }
+       },
+       {
+        "id": "phpt",
+        "label": "Platinum",
+        "value": -0.04,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "phpt"
+        }
+       }
+      ],
+      "worst": [
+       {
         "id": "engs",
         "label": "Natural Gas",
-        "value": 3.98,
+        "value": -5.44,
         "ref": {
          "k": "row",
          "section": "commodity-components",
@@ -340,35 +362,13 @@
         }
        },
        {
-        "id": "ecof",
-        "label": "Coffee",
-        "value": -0.96,
+        "id": "ewat",
+        "label": "Wheat",
+        "value": -4.8,
         "ref": {
          "k": "row",
          "section": "commodity-components",
-         "id": "ecof"
-        }
-       }
-      ],
-      "worst": [
-       {
-        "id": "esvr",
-        "label": "Silver",
-        "value": -9.4,
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "esvr"
-        }
-       },
-       {
-        "id": "ecop",
-        "label": "Copper",
-        "value": -6.58,
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "ecop"
+         "id": "ewat"
         }
        }
       ],

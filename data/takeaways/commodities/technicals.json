@@ -3,8 +3,8 @@
  "page": "commodities",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-17T11:55:25Z",
- "as_of": "2026-12-16",
+ "generated_at": "2026-12-17T17:20:16Z",
+ "as_of": "2026-12-17",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,54 +14,21 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-16",
+     "as_of": "2026-12-17",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-17T11:55:25Z",
+     "last_success": "2026-12-17T17:20:16Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
       {
-       "key": "overbought",
+       "key": "none",
        "parts": [
         {
-         "t": "Overbought (RSI above 70): none."
+         "t": "No fund has an RSI above 70 or below 30."
         }
        ],
-       "text": "Overbought (RSI above 70): none."
-      },
-      {
-       "key": "oversold",
-       "parts": [
-        {
-         "t": "Oversold (RSI below 30): "
-        },
-        {
-         "name": "Industrial Metals",
-         "ref": {
-          "k": "row",
-          "section": "commodity-sectors",
-          "id": "eimt"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "29.8",
-         "value": 29.8,
-         "src": {
-          "k": "rsi",
-          "section": "commodity-sectors",
-          "id": "eimt"
-         },
-         "tone": null
-        },
-        {
-         "t": "."
-        }
-       ],
-       "text": "Oversold (RSI below 30): Industrial Metals 29.8."
+       "text": "No fund has an RSI above 70 or below 30."
       }
      ],
      "notes": [
@@ -79,18 +46,7 @@
       "rsi_period": 14,
       "overbought": [],
       "more_overbought": 0,
-      "oversold": [
-       {
-        "id": "eimt",
-        "label": "Industrial Metals",
-        "rsi": 29.8,
-        "ref": {
-         "k": "row",
-         "section": "commodity-sectors",
-         "id": "eimt"
-        }
-       }
-      ],
+      "oversold": [],
       "more_oversold": 0,
       "n": 5,
       "excluded": []
@@ -104,10 +60,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-16",
+     "as_of": "2026-12-17",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-17T11:55:25Z",
+     "last_success": "2026-12-17T17:20:16Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -151,30 +107,6 @@
          "t": ", "
         },
         {
-         "name": "Aluminium",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "ealu"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "23.4",
-         "value": 23.4,
-         "src": {
-          "k": "rsi",
-          "section": "commodity-components",
-          "id": "ealu"
-         },
-         "tone": null
-        },
-        {
-         "t": ", "
-        },
-        {
          "name": "Wheat",
          "ref": {
           "k": "row",
@@ -186,12 +118,36 @@
          "t": " "
         },
         {
-         "num": "26.9",
-         "value": 26.9,
+         "num": "23.6",
+         "value": 23.6,
          "src": {
           "k": "rsi",
           "section": "commodity-components",
           "id": "ewat"
+         },
+         "tone": null
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Corn",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "ecrn"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "25.3",
+         "value": 25.3,
+         "src": {
+          "k": "rsi",
+          "section": "commodity-components",
+          "id": "ecrn"
          },
          "tone": null
         },
@@ -220,34 +176,10 @@
          "tone": null
         },
         {
-         "t": ", "
-        },
-        {
-         "name": "Corn",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "ecrn"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "28.8",
-         "value": 28.8,
-         "src": {
-          "k": "rsi",
-          "section": "commodity-components",
-          "id": "ecrn"
-         },
-         "tone": null
-        },
-        {
          "t": "."
         }
        ],
-       "text": "Oversold (RSI below 30): Zinc 17.6, Aluminium 23.4, Wheat 26.9, Nickel 27.4, Corn 28.8."
+       "text": "Oversold (RSI below 30): Zinc 17.6, Wheat 23.6, Corn 25.3, Nickel 27.4."
       }
      ],
      "notes": [
@@ -277,23 +209,23 @@
         }
        },
        {
-        "id": "ealu",
-        "label": "Aluminium",
-        "rsi": 23.4,
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "ealu"
-        }
-       },
-       {
         "id": "ewat",
         "label": "Wheat",
-        "rsi": 26.9,
+        "rsi": 23.6,
         "ref": {
          "k": "row",
          "section": "commodity-components",
          "id": "ewat"
+        }
+       },
+       {
+        "id": "ecrn",
+        "label": "Corn",
+        "rsi": 25.3,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "ecrn"
         }
        },
        {
@@ -304,16 +236,6 @@
          "k": "row",
          "section": "commodity-components",
          "id": "enik"
-        }
-       },
-       {
-        "id": "ecrn",
-        "label": "Corn",
-        "rsi": 28.8,
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "ecrn"
         }
        }
       ],
