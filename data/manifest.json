@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T01:41:47Z",
+ "generated_at": "2026-12-18T01:42:55Z",
  "status": "status.json",
  "sections": {
   "asset-classes": {
@@ -45,7 +45,7 @@
   },
   "fx": {
    "path": "sections/fx.json",
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   }
  },
  "history": {
@@ -91,7 +91,7 @@
   },
   "fx": {
    "path": "history/fx.json",
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   }
  },
  "indicators": {
@@ -129,7 +129,7 @@
   },
   "fx": {
    "path": "indicators/fx.json",
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   }
  },
  "pe": {
@@ -727,13 +727,13 @@
   },
   "fx/performance": {
    "path": "takeaways/fx/performance.json",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "page": "fx",
    "topic": "performance"
   },
   "fx/technicals": {
    "path": "takeaways/fx/technicals.json",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "page": "fx",
    "topic": "technicals"
   }
