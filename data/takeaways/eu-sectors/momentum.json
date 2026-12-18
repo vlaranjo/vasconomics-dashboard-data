@@ -3,8 +3,8 @@
  "page": "eu-sectors",
  "topic": "momentum",
  "job": "markets",
- "generated_at": "2026-12-18T16:55:54Z",
- "as_of": "2026-12-11",
+ "generated_at": "2026-12-18T21:19:28Z",
+ "as_of": "2026-12-18",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "momentum",
      "label": "Momentum",
-     "as_of": "2026-12-11",
+     "as_of": "2026-12-18",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2026-12-18T16:55:54Z",
+     "last_success": "2026-12-18T21:19:28Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -26,6 +26,17 @@
        "parts": [
         {
          "t": "Leading, furthest from the centre: "
+        },
+        {
+         "name": "Communications",
+         "ref": {
+          "k": "mom",
+          "chart": "eu-sectors",
+          "id": "sttx"
+         }
+        },
+        {
+         "t": ", "
         },
         {
          "name": "Health Care",
@@ -47,21 +58,10 @@
          }
         },
         {
-         "t": ", "
-        },
-        {
-         "name": "Communications",
-         "ref": {
-          "k": "mom",
-          "chart": "eu-sectors",
-          "id": "sttx"
-         }
-        },
-        {
          "t": "."
         }
        ],
-       "text": "Leading, furthest from the centre: Health Care, Cons. Staples, Communications."
+       "text": "Leading, furthest from the centre: Communications, Health Care, Cons. Staples."
       }
      ],
      "notes": [
@@ -76,16 +76,31 @@
       }
      ],
      "facts": {
-      "week": "2026-12-11",
+      "week": "2026-12-18",
       "benchmark": "MSCI Europe",
       "leading": [
+       {
+        "id": "sttx",
+        "label": "Communications",
+        "quadrant": "Leading",
+        "x": 102.2084,
+        "y": 115.8051,
+        "distance": 15.9586,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
+        "ref": {
+         "k": "mom",
+         "chart": "eu-sectors",
+         "id": "sttx"
+        }
+       },
        {
         "id": "stwx",
         "label": "Health Care",
         "quadrant": "Leading",
-        "x": 105.5803,
-        "y": 113.1048,
-        "distance": 14.2434,
+        "x": 106.5267,
+        "y": 112.615,
+        "distance": 14.2034,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -98,30 +113,15 @@
         "id": "stsx",
         "label": "Cons. Staples",
         "quadrant": "Leading",
-        "x": 105.7177,
-        "y": 111.568,
-        "distance": 12.9039,
+        "x": 106.2864,
+        "y": 110.7462,
+        "distance": 12.4499,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
          "k": "mom",
          "chart": "eu-sectors",
          "id": "stsx"
-        }
-       },
-       {
-        "id": "sttx",
-        "label": "Communications",
-        "quadrant": "Leading",
-        "x": 101.1324,
-        "y": 108.1508,
-        "distance": 8.2291,
-        "prev_quadrant": "Leading",
-        "moved_up": false,
-        "ref": {
-         "k": "mom",
-         "chart": "eu-sectors",
-         "id": "sttx"
         }
        }
       ],

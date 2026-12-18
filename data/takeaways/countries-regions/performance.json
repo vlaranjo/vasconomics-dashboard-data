@@ -3,8 +3,8 @@
  "page": "countries-regions",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-18T16:55:54Z",
- "as_of": "2026-12-17",
+ "generated_at": "2026-12-18T21:19:28Z",
+ "as_of": "2026-12-18",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-17",
+     "as_of": "2026-12-18",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-18T16:55:54Z",
+     "last_success": "2026-12-18T21:19:28Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -26,6 +26,31 @@
        "parts": [
         {
          "t": "Best 1W: "
+        },
+        {
+         "name": "MSCI USA (EUR-hedged)",
+         "ref": {
+          "k": "row",
+          "section": "equity-regions",
+          "id": "ubuj"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+2.65%",
+         "value": 2.65,
+         "src": {
+          "k": "ret",
+          "section": "equity-regions",
+          "id": "ubuj",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": ", "
         },
         {
          "name": "MSCI EM Asia",
@@ -39,8 +64,8 @@
          "t": " "
         },
         {
-         "num": "+2.00%",
-         "value": 2.0,
+         "num": "+2.07%",
+         "value": 2.07,
          "src": {
           "k": "ret",
           "section": "equity-regions",
@@ -50,35 +75,10 @@
          "tone": "good"
         },
         {
-         "t": ", "
-        },
-        {
-         "name": "MSCI Emerging Markets",
-         "ref": {
-          "k": "row",
-          "section": "equity-regions",
-          "id": "eunm"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+1.64%",
-         "value": 1.64,
-         "src": {
-          "k": "ret",
-          "section": "equity-regions",
-          "id": "eunm",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
          "t": "."
         }
        ],
-       "text": "Best 1W: MSCI EM Asia +2.00%, MSCI Emerging Markets +1.64%."
+       "text": "Best 1W: MSCI USA (EUR-hedged) +2.65%, MSCI EM Asia +2.07%."
       },
       {
        "key": "worst",
@@ -98,8 +98,8 @@
          "t": " "
         },
         {
-         "num": "−3.76%",
-         "value": -3.76,
+         "num": "−1.60%",
+         "value": -1.6,
          "src": {
           "k": "ret",
           "section": "equity-regions",
@@ -123,8 +123,8 @@
          "t": " "
         },
         {
-         "num": "−1.66%",
-         "value": -1.66,
+         "num": "−0.13%",
+         "value": -0.13,
          "src": {
           "k": "ret",
           "section": "equity-regions",
@@ -137,7 +137,7 @@
          "t": "."
         }
        ],
-       "text": "Worst 1W: MSCI Pacific ex Japan −3.76%, MSCI Europe −1.66%."
+       "text": "Worst 1W: MSCI Pacific ex Japan −1.60%, MSCI Europe −0.13%."
       }
      ],
      "notes": [],
@@ -145,23 +145,23 @@
       "lookback": "1W",
       "best": [
        {
+        "id": "ubuj",
+        "label": "MSCI USA (EUR-hedged)",
+        "value": 2.65,
+        "ref": {
+         "k": "row",
+         "section": "equity-regions",
+         "id": "ubuj"
+        }
+       },
+       {
         "id": "aasi",
         "label": "MSCI EM Asia",
-        "value": 2.0,
+        "value": 2.07,
         "ref": {
          "k": "row",
          "section": "equity-regions",
          "id": "aasi"
-        }
-       },
-       {
-        "id": "eunm",
-        "label": "MSCI Emerging Markets",
-        "value": 1.64,
-        "ref": {
-         "k": "row",
-         "section": "equity-regions",
-         "id": "eunm"
         }
        }
       ],
@@ -169,7 +169,7 @@
        {
         "id": "sxr1",
         "label": "MSCI Pacific ex Japan",
-        "value": -3.76,
+        "value": -1.6,
         "ref": {
          "k": "row",
          "section": "equity-regions",
@@ -179,7 +179,7 @@
        {
         "id": "eunk",
         "label": "MSCI Europe",
-        "value": -1.66,
+        "value": -0.13,
         "ref": {
          "k": "row",
          "section": "equity-regions",
@@ -199,10 +199,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-17",
+     "as_of": "2026-12-18",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-18T16:55:54Z",
+     "last_success": "2026-12-18T21:19:28Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -224,8 +224,8 @@
          "t": " "
         },
         {
-         "num": "+4.75%",
-         "value": 4.75,
+         "num": "+3.85%",
+         "value": 3.85,
          "src": {
           "k": "ret",
           "section": "equity-countries",
@@ -249,8 +249,8 @@
          "t": " "
         },
         {
-         "num": "+2.02%",
-         "value": 2.02,
+         "num": "+2.78%",
+         "value": 2.78,
          "src": {
           "k": "ret",
           "section": "equity-countries",
@@ -263,13 +263,38 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: MSCI Taiwan +4.75%, MSCI Turkey +2.02%."
+       "text": "Best 1W: MSCI Taiwan +3.85%, MSCI Turkey +2.78%."
       },
       {
        "key": "worst",
        "parts": [
         {
          "t": "Worst 1W: "
+        },
+        {
+         "name": "MSCI South Africa",
+         "ref": {
+          "k": "row",
+          "section": "equity-countries",
+          "id": "ibc4"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−2.21%",
+         "value": -2.21,
+         "src": {
+          "k": "ret",
+          "section": "equity-countries",
+          "id": "ibc4",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
         },
         {
          "name": "MSCI Australia",
@@ -283,8 +308,8 @@
          "t": " "
         },
         {
-         "num": "−4.20%",
-         "value": -4.2,
+         "num": "−1.63%",
+         "value": -1.63,
          "src": {
           "k": "ret",
           "section": "equity-countries",
@@ -294,35 +319,10 @@
          "tone": "bad"
         },
         {
-         "t": ", "
-        },
-        {
-         "name": "MSCI Indonesia",
-         "ref": {
-          "k": "row",
-          "section": "equity-countries",
-          "id": "indo"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "−3.36%",
-         "value": -3.36,
-         "src": {
-          "k": "ret",
-          "section": "equity-countries",
-          "id": "indo",
-          "lookback": "1W"
-         },
-         "tone": "bad"
-        },
-        {
          "t": "."
         }
        ],
-       "text": "Worst 1W: MSCI Australia −4.20%, MSCI Indonesia −3.36%."
+       "text": "Worst 1W: MSCI South Africa −2.21%, MSCI Australia −1.63%."
       }
      ],
      "notes": [],
@@ -332,7 +332,7 @@
        {
         "id": "dbx5",
         "label": "MSCI Taiwan",
-        "value": 4.75,
+        "value": 3.85,
         "ref": {
          "k": "row",
          "section": "equity-countries",
@@ -342,7 +342,7 @@
        {
         "id": "ltur",
         "label": "MSCI Turkey",
-        "value": 2.02,
+        "value": 2.78,
         "ref": {
          "k": "row",
          "section": "equity-countries",
@@ -352,23 +352,23 @@
       ],
       "worst": [
        {
+        "id": "ibc4",
+        "label": "MSCI South Africa",
+        "value": -2.21,
+        "ref": {
+         "k": "row",
+         "section": "equity-countries",
+         "id": "ibc4"
+        }
+       },
+       {
         "id": "saus",
         "label": "MSCI Australia",
-        "value": -4.2,
+        "value": -1.63,
         "ref": {
          "k": "row",
          "section": "equity-countries",
          "id": "saus"
-        }
-       },
-       {
-        "id": "indo",
-        "label": "MSCI Indonesia",
-        "value": -3.36,
-        "ref": {
-         "k": "row",
-         "section": "equity-countries",
-         "id": "indo"
         }
        }
       ],

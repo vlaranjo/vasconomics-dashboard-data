@@ -3,8 +3,8 @@
  "page": "fixed-income",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-18T16:55:54Z",
- "as_of": "2026-12-17",
+ "generated_at": "2026-12-18T21:19:28Z",
+ "as_of": "2026-12-18",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-17",
+     "as_of": "2026-12-18",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-18T16:55:54Z",
+     "last_success": "2026-12-18T21:19:28Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -39,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+0.82%",
-         "value": 0.82,
+         "num": "+1.40%",
+         "value": 1.4,
          "src": {
           "k": "ret",
           "section": "fixed-income",
@@ -51,40 +51,6 @@
         },
         {
          "t": ", "
-        },
-        {
-         "name": "US Treasuries",
-         "ref": {
-          "k": "row",
-          "section": "fixed-income",
-          "id": "sybt"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+0.63%",
-         "value": 0.63,
-         "src": {
-          "k": "ret",
-          "section": "fixed-income",
-          "id": "sybt",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
-         "t": "."
-        }
-       ],
-       "text": "Best 1W: US HY Bonds +0.82%, US Treasuries +0.63%."
-      },
-      {
-       "key": "worst",
-       "parts": [
-        {
-         "t": "Worst 1W: "
         },
         {
          "name": "US MBS",
@@ -98,12 +64,46 @@
          "t": " "
         },
         {
-         "num": "−1.20%",
-         "value": -1.2,
+         "num": "+0.89%",
+         "value": 0.89,
          "src": {
           "k": "ret",
           "section": "fixed-income",
           "id": "qdvp",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Best 1W: US HY Bonds +1.40%, US MBS +0.89%."
+      },
+      {
+       "key": "worst",
+       "parts": [
+        {
+         "t": "Worst 1W: "
+        },
+        {
+         "name": "EUR Govies",
+         "ref": {
+          "k": "row",
+          "section": "fixed-income",
+          "id": "vgea"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−0.34%",
+         "value": -0.34,
+         "src": {
+          "k": "ret",
+          "section": "fixed-income",
+          "id": "vgea",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -112,23 +112,23 @@
          "t": ", "
         },
         {
-         "name": "US IG Bonds",
+         "name": "EUR Infl. Protected Bonds",
          "ref": {
           "k": "row",
           "section": "fixed-income",
-          "id": "ibcd"
+          "id": "ibci"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "−1.04%",
-         "value": -1.04,
+         "num": "−0.04%",
+         "value": -0.04,
          "src": {
           "k": "ret",
           "section": "fixed-income",
-          "id": "ibcd",
+          "id": "ibci",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -137,7 +137,7 @@
          "t": "."
         }
        ],
-       "text": "Worst 1W: US MBS −1.20%, US IG Bonds −1.04%."
+       "text": "Worst 1W: EUR Govies −0.34%, EUR Infl. Protected Bonds −0.04%."
       }
      ],
      "notes": [
@@ -171,7 +171,7 @@
        {
         "id": "ihyu",
         "label": "US HY Bonds",
-        "value": 0.82,
+        "value": 1.4,
         "ref": {
          "k": "row",
          "section": "fixed-income",
@@ -179,35 +179,35 @@
         }
        },
        {
-        "id": "sybt",
-        "label": "US Treasuries",
-        "value": 0.63,
-        "ref": {
-         "k": "row",
-         "section": "fixed-income",
-         "id": "sybt"
-        }
-       }
-      ],
-      "worst": [
-       {
         "id": "qdvp",
         "label": "US MBS",
-        "value": -1.2,
+        "value": 0.89,
         "ref": {
          "k": "row",
          "section": "fixed-income",
          "id": "qdvp"
         }
-       },
+       }
+      ],
+      "worst": [
        {
-        "id": "ibcd",
-        "label": "US IG Bonds",
-        "value": -1.04,
+        "id": "vgea",
+        "label": "EUR Govies",
+        "value": -0.34,
         "ref": {
          "k": "row",
          "section": "fixed-income",
-         "id": "ibcd"
+         "id": "vgea"
+        }
+       },
+       {
+        "id": "ibci",
+        "label": "EUR Infl. Protected Bonds",
+        "value": -0.04,
+        "ref": {
+         "k": "row",
+         "section": "fixed-income",
+         "id": "ibci"
         }
        }
       ],

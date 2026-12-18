@@ -3,8 +3,8 @@
  "page": "countries-regions",
  "topic": "momentum",
  "job": "markets",
- "generated_at": "2026-12-18T16:55:54Z",
- "as_of": "2026-12-11",
+ "generated_at": "2026-12-18T21:19:28Z",
+ "as_of": "2026-12-18",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "momentum",
      "label": "Momentum",
-     "as_of": "2026-12-11",
+     "as_of": "2026-12-18",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2026-12-18T16:55:54Z",
+     "last_success": "2026-12-18T21:19:28Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -26,6 +26,20 @@
        "parts": [
         {
          "t": "Leading, furthest from the centre: "
+        },
+        {
+         "name": "MSCI Europe",
+         "ref": {
+          "k": "mom",
+          "chart": "equity-regions",
+          "id": "eunk"
+         }
+        },
+        {
+         "t": " (moved up from Improving)"
+        },
+        {
+         "t": ", "
         },
         {
          "name": "MSCI Pacific ex Japan",
@@ -50,7 +64,7 @@
          "t": "."
         }
        ],
-       "text": "Leading, furthest from the centre: MSCI Pacific ex Japan, MSCI USA."
+       "text": "Leading, furthest from the centre: MSCI Europe (moved up from Improving), MSCI Pacific ex Japan, MSCI USA."
       }
      ],
      "notes": [
@@ -65,16 +79,31 @@
       }
      ],
      "facts": {
-      "week": "2026-12-11",
+      "week": "2026-12-18",
       "benchmark": "MSCI ACWI",
       "leading": [
+       {
+        "id": "eunk",
+        "label": "MSCI Europe",
+        "quadrant": "Leading",
+        "x": 100.3273,
+        "y": 108.8804,
+        "distance": 8.8864,
+        "prev_quadrant": "Improving",
+        "moved_up": true,
+        "ref": {
+         "k": "mom",
+         "chart": "equity-regions",
+         "id": "eunk"
+        }
+       },
        {
         "id": "sxr1",
         "label": "MSCI Pacific ex Japan",
         "quadrant": "Leading",
-        "x": 100.7138,
-        "y": 107.6362,
-        "distance": 7.6695,
+        "x": 100.7506,
+        "y": 107.8475,
+        "distance": 7.8833,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -87,9 +116,9 @@
         "id": "ubuj",
         "label": "MSCI USA",
         "quadrant": "Leading",
-        "x": 100.8909,
-        "y": 106.612,
-        "distance": 6.6717,
+        "x": 100.8729,
+        "y": 103.7139,
+        "distance": 3.8151,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -112,10 +141,10 @@
     {
      "id": "momentum",
      "label": "Momentum",
-     "as_of": "2026-12-11",
+     "as_of": "2026-12-18",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2026-12-18T16:55:54Z",
+     "last_success": "2026-12-18T21:19:28Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -126,22 +155,22 @@
          "t": "Leading, furthest from the centre: "
         },
         {
-         "name": "MSCI Australia",
+         "name": "MSCI India",
          "ref": {
           "k": "mom",
           "chart": "equity-countries",
-          "id": "saus"
+          "id": "qdv5"
          }
         },
         {
          "t": ", "
         },
         {
-         "name": "MSCI India",
+         "name": "MSCI Australia",
          "ref": {
           "k": "mom",
           "chart": "equity-countries",
-          "id": "qdv5"
+          "id": "saus"
          }
         },
         {
@@ -159,7 +188,7 @@
          "t": "."
         }
        ],
-       "text": "Leading, furthest from the centre: MSCI Australia, MSCI India, FTSE 100."
+       "text": "Leading, furthest from the centre: MSCI India, MSCI Australia, FTSE 100."
       }
      ],
      "notes": [
@@ -174,31 +203,16 @@
       }
      ],
      "facts": {
-      "week": "2026-12-11",
+      "week": "2026-12-18",
       "benchmark": "MSCI ACWI",
       "leading": [
-       {
-        "id": "saus",
-        "label": "MSCI Australia",
-        "quadrant": "Leading",
-        "x": 101.1126,
-        "y": 116.4621,
-        "distance": 16.4997,
-        "prev_quadrant": "Leading",
-        "moved_up": false,
-        "ref": {
-         "k": "mom",
-         "chart": "equity-countries",
-         "id": "saus"
-        }
-       },
        {
         "id": "qdv5",
         "label": "MSCI India",
         "quadrant": "Leading",
-        "x": 103.7609,
-        "y": 114.7674,
-        "distance": 15.2388,
+        "x": 105.5431,
+        "y": 114.278,
+        "distance": 15.3162,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -208,12 +222,27 @@
         }
        },
        {
+        "id": "saus",
+        "label": "MSCI Australia",
+        "quadrant": "Leading",
+        "x": 101.2401,
+        "y": 115.0307,
+        "distance": 15.0818,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
+        "ref": {
+         "k": "mom",
+         "chart": "equity-countries",
+         "id": "saus"
+        }
+       },
+       {
         "id": "sxrw",
         "label": "FTSE 100",
         "quadrant": "Leading",
-        "x": 102.0722,
-        "y": 114.4356,
-        "distance": 14.5836,
+        "x": 102.4848,
+        "y": 114.2826,
+        "distance": 14.4971,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {

@@ -3,8 +3,8 @@
  "page": "commodities",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-18T16:55:54Z",
- "as_of": "2026-12-17",
+ "generated_at": "2026-12-18T21:19:28Z",
+ "as_of": "2026-12-18",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-17",
+     "as_of": "2026-12-18",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-18T16:55:54Z",
+     "last_success": "2026-12-18T21:19:28Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -60,10 +60,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-17",
+     "as_of": "2026-12-18",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-18T16:55:54Z",
+     "last_success": "2026-12-18T21:19:28Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -81,54 +81,6 @@
        "parts": [
         {
          "t": "Oversold (RSI below 30): "
-        },
-        {
-         "name": "Zinc",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "eznc"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "17.6",
-         "value": 17.6,
-         "src": {
-          "k": "rsi",
-          "section": "commodity-components",
-          "id": "eznc"
-         },
-         "tone": null
-        },
-        {
-         "t": ", "
-        },
-        {
-         "name": "Wheat",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "ewat"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "23.6",
-         "value": 23.6,
-         "src": {
-          "k": "rsi",
-          "section": "commodity-components",
-          "id": "ewat"
-         },
-         "tone": null
-        },
-        {
-         "t": ", "
         },
         {
          "name": "Corn",
@@ -155,23 +107,23 @@
          "t": ", "
         },
         {
-         "name": "Nickel",
+         "name": "Wheat",
          "ref": {
           "k": "row",
           "section": "commodity-components",
-          "id": "enik"
+          "id": "ewat"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "27.4",
-         "value": 27.4,
+         "num": "29.3",
+         "value": 29.3,
          "src": {
           "k": "rsi",
           "section": "commodity-components",
-          "id": "enik"
+          "id": "ewat"
          },
          "tone": null
         },
@@ -179,7 +131,7 @@
          "t": "."
         }
        ],
-       "text": "Oversold (RSI below 30): Zinc 17.6, Wheat 23.6, Corn 25.3, Nickel 27.4."
+       "text": "Oversold (RSI below 30): Corn 25.3, Wheat 29.3."
       }
      ],
      "notes": [
@@ -191,6 +143,57 @@
         }
        ],
        "text": "Latest 14-day RSI."
+      },
+      {
+       "key": "excluded",
+       "parts": [
+        {
+         "t": "Left out: "
+        },
+        {
+         "name": "Zinc",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "eznc"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Nickel",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "enik"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Sugar",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "esug"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Left out: Zinc (stale), Nickel (stale), Sugar (stale)."
       }
      ],
      "facts": {
@@ -198,26 +201,6 @@
       "overbought": [],
       "more_overbought": 0,
       "oversold": [
-       {
-        "id": "eznc",
-        "label": "Zinc",
-        "rsi": 17.6,
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "eznc"
-        }
-       },
-       {
-        "id": "ewat",
-        "label": "Wheat",
-        "rsi": 23.6,
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "ewat"
-        }
-       },
        {
         "id": "ecrn",
         "label": "Corn",
@@ -229,19 +212,50 @@
         }
        },
        {
+        "id": "ewat",
+        "label": "Wheat",
+        "rsi": 29.3,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "ewat"
+        }
+       }
+      ],
+      "more_oversold": 0,
+      "n": 12,
+      "excluded": [
+       {
+        "id": "eznc",
+        "label": "Zinc",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "eznc"
+        }
+       },
+       {
         "id": "enik",
         "label": "Nickel",
-        "rsi": 27.4,
+        "reason": "stale",
         "ref": {
          "k": "row",
          "section": "commodity-components",
          "id": "enik"
         }
+       },
+       {
+        "id": "esug",
+        "label": "Sugar",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "esug"
+        }
        }
-      ],
-      "more_oversold": 0,
-      "n": 15,
-      "excluded": []
+      ]
      }
     }
    ]

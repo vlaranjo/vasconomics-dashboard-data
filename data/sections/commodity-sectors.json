@@ -4,8 +4,8 @@
  "title": "Commodity sectors",
  "page": "commodities",
  "kind": "funds",
- "generated_at": "2026-12-18T16:55:54Z",
- "as_of": "2026-12-17",
+ "generated_at": "2026-12-18T21:19:28Z",
+ "as_of": "2026-12-18",
  "lookbacks": [
   "1D",
   "1W",
@@ -31,58 +31,58 @@
    "fund_name": "WisdomTree Energy",
    "etc": true,
    "first_close": "2008-01-02",
-   "last_close": "2026-12-17",
+   "last_close": "2026-12-18",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-18T16:55:54Z",
+   "last_success": "2026-12-18T21:19:28Z",
    "returns": {
     "1D": {
-     "value": 2.15,
-     "start": "2026-12-16",
+     "value": 0.59,
+     "start": "2026-12-17",
      "status": "ok"
     },
     "1W": {
-     "value": -0.18,
-     "start": "2026-12-10",
+     "value": 4.17,
+     "start": "2026-12-11",
      "status": "ok"
     },
     "1M": {
-     "value": -1.29,
-     "start": "2026-11-17",
+     "value": 0.97,
+     "start": "2026-11-18",
      "status": "ok"
     },
     "3M": {
-     "value": -5.38,
-     "start": "2026-09-17",
+     "value": -5.68,
+     "start": "2026-09-18",
      "status": "ok"
     },
     "6M": {
-     "value": 28.67,
-     "start": "2026-06-17",
+     "value": 31.19,
+     "start": "2026-06-18",
      "status": "ok"
     },
     "YTD": {
-     "value": 83.35,
+     "value": 84.43,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 87.42,
-     "start": "2025-12-17",
+     "value": 88.18,
+     "start": "2025-12-18",
      "status": "ok"
     },
     "2Y": {
-     "value": 58.87,
-     "start": "2024-12-17",
+     "value": 55.45,
+     "start": "2024-12-18",
      "status": "ok"
     },
     "5Y": {
-     "value": 79.45,
+     "value": 80.51,
      "start": "2021-12-17",
      "status": "ok"
     },
     "10Y": {
-     "value": 35.4,
+     "value": 36.2,
      "start": "2016-12-16",
      "status": "ok"
     }
@@ -100,58 +100,58 @@
    "fund_name": "WisdomTree Agriculture",
    "etc": true,
    "first_close": "2008-01-02",
-   "last_close": "2026-12-17",
+   "last_close": "2026-12-18",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-18T16:55:54Z",
+   "last_success": "2026-12-18T21:19:28Z",
    "returns": {
     "1D": {
-     "value": -0.1,
-     "start": "2026-12-16",
+     "value": 1.94,
+     "start": "2026-12-17",
      "status": "ok"
     },
     "1W": {
-     "value": -1.61,
-     "start": "2026-12-10",
+     "value": 1.1,
+     "start": "2026-12-11",
      "status": "ok"
     },
     "1M": {
-     "value": 0.05,
-     "start": "2026-11-17",
+     "value": 3.15,
+     "start": "2026-11-18",
      "status": "ok"
     },
     "3M": {
-     "value": -5.56,
-     "start": "2026-09-17",
+     "value": -2.54,
+     "start": "2026-09-18",
      "status": "ok"
     },
     "6M": {
-     "value": 9.93,
-     "start": "2026-06-17",
+     "value": 12.04,
+     "start": "2026-06-18",
      "status": "ok"
     },
     "YTD": {
-     "value": 15.18,
+     "value": 17.41,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 16.11,
-     "start": "2025-12-17",
+     "value": 18.05,
+     "start": "2025-12-18",
      "status": "ok"
     },
     "2Y": {
-     "value": 2.23,
-     "start": "2024-12-17",
+     "value": 4.15,
+     "start": "2024-12-18",
      "status": "ok"
     },
     "5Y": {
-     "value": 11.52,
+     "value": 13.68,
      "start": "2021-12-17",
      "status": "ok"
     },
     "10Y": {
-     "value": 13.49,
+     "value": 15.69,
      "start": "2016-12-16",
      "status": "ok"
     }
@@ -169,58 +169,58 @@
    "fund_name": "WisdomTree Industrial Metals - EUR Daily Hedged",
    "etc": true,
    "first_close": "2012-07-03",
-   "last_close": "2026-12-17",
+   "last_close": "2026-12-18",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-18T16:55:54Z",
+   "last_success": "2026-12-18T21:19:28Z",
    "returns": {
     "1D": {
-     "value": 2.64,
-     "start": "2026-12-16",
+     "value": 0.52,
+     "start": "2026-12-17",
      "status": "ok"
     },
     "1W": {
-     "value": -1.05,
-     "start": "2026-12-10",
+     "value": 0.36,
+     "start": "2026-12-11",
      "status": "ok"
     },
     "1M": {
-     "value": -7.65,
-     "start": "2026-11-17",
+     "value": -2.16,
+     "start": "2026-11-18",
      "status": "ok"
     },
     "3M": {
-     "value": -14.53,
-     "start": "2026-09-17",
+     "value": -14.22,
+     "start": "2026-09-18",
      "status": "ok"
     },
     "6M": {
-     "value": -15.34,
-     "start": "2026-06-17",
+     "value": -14.32,
+     "start": "2026-06-18",
      "status": "ok"
     },
     "YTD": {
-     "value": -6.11,
+     "value": -5.62,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -0.79,
-     "start": "2025-12-17",
+     "value": -0.8,
+     "start": "2025-12-18",
      "status": "ok"
     },
     "2Y": {
-     "value": 7.68,
-     "start": "2024-12-17",
+     "value": 9.63,
+     "start": "2024-12-18",
      "status": "ok"
     },
     "5Y": {
-     "value": -6.51,
+     "value": -6.02,
      "start": "2021-12-17",
      "status": "ok"
     },
     "10Y": {
-     "value": 22.65,
+     "value": 23.29,
      "start": "2016-12-16",
      "status": "ok"
     }
@@ -238,58 +238,58 @@
    "fund_name": "WisdomTree Precious Metals",
    "etc": true,
    "first_close": "2008-01-02",
-   "last_close": "2026-12-17",
+   "last_close": "2026-12-18",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-18T16:55:54Z",
+   "last_success": "2026-12-18T21:19:28Z",
    "returns": {
     "1D": {
-     "value": 1.61,
-     "start": "2026-12-16",
+     "value": -0.52,
+     "start": "2026-12-17",
      "status": "ok"
     },
     "1W": {
-     "value": -1.14,
-     "start": "2026-12-10",
+     "value": -0.72,
+     "start": "2026-12-11",
      "status": "ok"
     },
     "1M": {
-     "value": -3.23,
-     "start": "2026-11-17",
+     "value": -0.65,
+     "start": "2026-11-18",
      "status": "ok"
     },
     "3M": {
-     "value": -13.83,
-     "start": "2026-09-17",
+     "value": -14.47,
+     "start": "2026-09-18",
      "status": "ok"
     },
     "6M": {
-     "value": -14.45,
-     "start": "2026-06-17",
+     "value": -12.67,
+     "start": "2026-06-18",
      "status": "ok"
     },
     "YTD": {
-     "value": -14.93,
+     "value": -15.37,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": -10.67,
-     "start": "2025-12-17",
+     "value": -11.9,
+     "start": "2025-12-18",
      "status": "ok"
     },
     "2Y": {
-     "value": 37.47,
-     "start": "2024-12-17",
+     "value": 36.46,
+     "start": "2024-12-18",
      "status": "ok"
     },
     "5Y": {
-     "value": 100.71,
+     "value": 99.67,
      "start": "2021-12-17",
      "status": "ok"
     },
     "10Y": {
-     "value": 153.35,
+     "value": 152.04,
      "start": "2016-12-16",
      "status": "ok"
     }
@@ -310,7 +310,7 @@
    "last_close": "2026-12-17",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-18T16:55:54Z",
+   "last_success": "2026-12-18T21:19:28Z",
    "returns": {
     "1D": {
      "value": 1.94,
