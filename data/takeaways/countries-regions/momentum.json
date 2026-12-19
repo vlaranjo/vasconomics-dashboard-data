@@ -3,7 +3,7 @@
  "page": "countries-regions",
  "topic": "momentum",
  "job": "markets",
- "generated_at": "2026-12-19T01:37:36Z",
+ "generated_at": "2026-12-19T11:00:07Z",
  "as_of": "2026-12-18",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-18",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2026-12-19T01:37:36Z",
+     "last_success": "2026-12-19T11:00:07Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -76,6 +76,29 @@
         }
        ],
        "text": "Against MSCI ACWI; distance from the centre (100, 100) of the chart."
+      },
+      {
+       "key": "excluded",
+       "parts": [
+        {
+         "t": "Left out: "
+        },
+        {
+         "name": "MSCI Japan",
+         "ref": {
+          "k": "mom",
+          "chart": "equity-regions",
+          "id": "ibcg"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Left out: MSCI Japan (stale)."
       }
      ],
      "facts": {
@@ -129,8 +152,19 @@
        }
       ],
       "improving": [],
-      "n": 7,
-      "excluded": []
+      "n": 6,
+      "excluded": [
+       {
+        "id": "ibcg",
+        "label": "MSCI Japan",
+        "reason": "stale",
+        "ref": {
+         "k": "mom",
+         "chart": "equity-regions",
+         "id": "ibcg"
+        }
+       }
+      ]
      }
     }
    ]
@@ -144,7 +178,7 @@
      "as_of": "2026-12-18",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2026-12-19T01:37:36Z",
+     "last_success": "2026-12-19T11:00:07Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -208,11 +242,11 @@
          "t": "Left out: "
         },
         {
-         "name": "MSCI Taiwan",
+         "name": "MSCI Japan",
          "ref": {
           "k": "mom",
           "chart": "equity-countries",
-          "id": "dbx5"
+          "id": "ibcg"
          }
         },
         {
@@ -222,7 +256,7 @@
          "t": "."
         }
        ],
-       "text": "Left out: MSCI Taiwan (stale)."
+       "text": "Left out: MSCI Japan (stale)."
       }
      ],
      "facts": {
@@ -279,13 +313,13 @@
       "n": 16,
       "excluded": [
        {
-        "id": "dbx5",
-        "label": "MSCI Taiwan",
+        "id": "ibcg",
+        "label": "MSCI Japan",
         "reason": "stale",
         "ref": {
          "k": "mom",
          "chart": "equity-countries",
-         "id": "dbx5"
+         "id": "ibcg"
         }
        }
       ]
