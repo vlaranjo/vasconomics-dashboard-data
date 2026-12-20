@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T12:49:55Z",
+ "generated_at": "2026-12-20T09:14:28Z",
  "run": {
-  "workflow": "yields",
-  "run_id": 50489366972,
-  "run_url": "https://github.com/vlaranjo/vasconomics-dashboard-data/actions/runs/50489366972",
-  "started_at": "2026-12-19T12:49:55Z",
-  "finished_at": "2026-12-19T12:49:55Z"
+  "workflow": "pe",
+  "run_id": 50606253102,
+  "run_url": "https://github.com/vlaranjo/vasconomics-dashboard-data/actions/runs/50606253102",
+  "started_at": "2026-12-20T09:14:28Z",
+  "finished_at": "2026-12-20T09:14:28Z"
  },
  "sources": {
   "yahoo_markets": {
@@ -63,8 +63,8 @@
    ]
   },
   "worldperatio": {
-   "last_attempt": "2026-12-13T17:24:31Z",
-   "last_success": "2026-12-13T17:24:31Z",
+   "last_attempt": "2026-12-20T09:14:28Z",
+   "last_success": "2026-12-20T09:14:28Z",
    "ok": true,
    "expected_cadence_hours": 168,
    "stale": false,
@@ -77,10 +77,10 @@
      "slug": "emerging-markets",
      "name": "MSCI Emerging Markets",
      "month": "2026-12",
-     "value": 4.2638,
+     "value": 4.2452,
      "reference": 14.4137,
      "reference_month": "2026-11",
-     "change_pct": -70.4,
+     "change_pct": -70.5,
      "kind": "provisional_current_month",
      "kept": null
     },
@@ -88,10 +88,21 @@
      "slug": "latin-america",
      "name": "FTSE Latin America RIC Capped",
      "month": "2026-12",
-     "value": 0.43,
+     "value": 0.4344,
      "reference": 10.3716,
      "reference_month": "2026-11",
-     "change_pct": -95.9,
+     "change_pct": -95.8,
+     "kind": "provisional_current_month",
+     "kept": null
+    },
+    {
+     "slug": "united-kingdom",
+     "name": "MSCI United Kingdom",
+     "month": "2026-12",
+     "value": 12.2215,
+     "reference": 16.4159,
+     "reference_month": "2026-11",
+     "change_pct": -25.6,
      "kind": "provisional_current_month",
      "kept": null
     },
@@ -99,7 +110,7 @@
      "slug": "brazil",
      "name": "MSCI Brazil",
      "month": "2026-12",
-     "value": 0.2524,
+     "value": 0.2477,
      "reference": 10.7987,
      "reference_month": "2026-11",
      "change_pct": -97.7,
@@ -110,10 +121,10 @@
      "slug": "south-korea",
      "name": "MSCI South Korea",
      "month": "2026-12",
-     "value": 6.5099,
+     "value": 5.7322,
      "reference": 10.9453,
      "reference_month": "2026-11",
-     "change_pct": -40.5,
+     "change_pct": -47.6,
      "kind": "provisional_current_month",
      "kept": null
     },
@@ -121,10 +132,10 @@
      "slug": "taiwan",
      "name": "MSCI Taiwan",
      "month": "2026-12",
-     "value": 19.818,
+     "value": 18.9015,
      "reference": 27.8007,
      "reference_month": "2026-11",
-     "change_pct": -28.7,
+     "change_pct": -32.0,
      "kind": "provisional_current_month",
      "kept": null
     },
@@ -132,10 +143,10 @@
      "slug": "sp-500-energy",
      "name": "S&P 500 Energy",
      "month": "2026-12",
-     "value": 12.8187,
+     "value": 13.0867,
      "reference": 17.6502,
      "reference_month": "2026-11",
-     "change_pct": -27.4,
+     "change_pct": -25.9,
      "kind": "provisional_current_month",
      "kept": null
     }
@@ -164,5 +175,5 @@
    "failed": []
   }
  },
- "heartbeat": "2026-12-19T12:49:55Z"
+ "heartbeat": "2026-12-20T09:14:28Z"
 }

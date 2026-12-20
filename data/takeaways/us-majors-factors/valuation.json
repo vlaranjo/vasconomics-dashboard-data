@@ -3,7 +3,7 @@
  "page": "us-majors-factors",
  "topic": "valuation",
  "job": "pe",
- "generated_at": "2026-12-13T17:24:31Z",
+ "generated_at": "2026-12-20T09:14:28Z",
  "as_of": "2026-12",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12",
      "as_of_from": null,
      "as_of_kind": "month",
-     "last_success": "2026-12-13T17:24:31Z",
+     "last_success": "2026-12-20T09:14:28Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -38,8 +38,8 @@
          "t": " "
         },
         {
-         "num": "23.4",
-         "value": 23.3606,
+         "num": "24.1",
+         "value": 24.1263,
          "src": {
           "k": "pe",
           "slug": "united-states"
@@ -50,8 +50,8 @@
          "t": " ("
         },
         {
-         "num": "+11.7%",
-         "value": 11.7,
+         "num": "+15.3%",
+         "value": 15.3,
          "src": {
           "k": "pct",
           "slug": "united-states"
@@ -75,8 +75,8 @@
          "t": " "
         },
         {
-         "num": "21.5",
-         "value": 21.5342,
+         "num": "22.2",
+         "value": 22.2089,
          "src": {
           "k": "pe",
           "slug": "sp-500"
@@ -87,8 +87,8 @@
          "t": " ("
         },
         {
-         "num": "+2.9%",
-         "value": 2.9,
+         "num": "+6.1%",
+         "value": 6.1,
          "src": {
           "k": "pct",
           "slug": "sp-500"
@@ -102,50 +102,13 @@
          "t": "."
         }
        ],
-       "text": "Furthest above the 10-year average: CRSP US Total Market 23.4 (+11.7%), S&P 500 21.5 (+2.9%)."
+       "text": "Furthest above the 10-year average: CRSP US Total Market 24.1 (+15.3%), S&P 500 22.2 (+6.1%)."
       },
       {
        "key": "below",
        "parts": [
         {
          "t": "Furthest below the 10-year average: "
-        },
-        {
-         "name": "Nasdaq 100",
-         "ref": {
-          "k": "pe",
-          "slug": "nasdaq-100"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "24.2",
-         "value": 24.2168,
-         "src": {
-          "k": "pe",
-          "slug": "nasdaq-100"
-         },
-         "tone": null
-        },
-        {
-         "t": " ("
-        },
-        {
-         "num": "−12.3%",
-         "value": -12.3,
-         "src": {
-          "k": "pct",
-          "slug": "nasdaq-100"
-         },
-         "tone": null
-        },
-        {
-         "t": ")"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "Dow Jones Industrial Average",
@@ -158,8 +121,8 @@
          "t": " "
         },
         {
-         "num": "19.0",
-         "value": 19.0073,
+         "num": "19.2",
+         "value": 19.2062,
          "src": {
           "k": "pe",
           "slug": "dow-jones"
@@ -170,8 +133,8 @@
          "t": " ("
         },
         {
-         "num": "−10.0%",
-         "value": -10.0,
+         "num": "−9.1%",
+         "value": -9.1,
          "src": {
           "k": "pct",
           "slug": "dow-jones"
@@ -182,10 +145,47 @@
          "t": ")"
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "Nasdaq 100",
+         "ref": {
+          "k": "pe",
+          "slug": "nasdaq-100"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "25.6",
+         "value": 25.628,
+         "src": {
+          "k": "pe",
+          "slug": "nasdaq-100"
+         },
+         "tone": null
+        },
+        {
+         "t": " ("
+        },
+        {
+         "num": "−7.2%",
+         "value": -7.2,
+         "src": {
+          "k": "pct",
+          "slug": "nasdaq-100"
+         },
+         "tone": null
+        },
+        {
+         "t": ")"
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Furthest below the 10-year average: Nasdaq 100 24.2 (−12.3%), Dow Jones Industrial Average 19.0 (−10.0%)."
+       "text": "Furthest below the 10-year average: Dow Jones Industrial Average 19.2 (−9.1%), Nasdaq 100 25.6 (−7.2%)."
       }
      ],
      "notes": [
@@ -206,9 +206,9 @@
        {
         "id": "united-states",
         "label": "CRSP US Total Market",
-        "pe": 23.3606,
-        "avg_10y": 20.9154,
-        "pct": 11.7,
+        "pe": 24.1263,
+        "avg_10y": 20.9218,
+        "pct": 15.3,
         "month": "2026-12",
         "ref": {
          "k": "pe",
@@ -218,9 +218,9 @@
        {
         "id": "sp-500",
         "label": "S&P 500",
-        "pe": 21.5342,
-        "avg_10y": 20.925,
-        "pct": 2.9,
+        "pe": 22.2089,
+        "avg_10y": 20.9307,
+        "pct": 6.1,
         "month": "2026-12",
         "ref": {
          "k": "pe",
@@ -230,27 +230,27 @@
       ],
       "below": [
        {
-        "id": "nasdaq-100",
-        "label": "Nasdaq 100",
-        "pe": 24.2168,
-        "avg_10y": 27.6118,
-        "pct": -12.3,
-        "month": "2026-12",
-        "ref": {
-         "k": "pe",
-         "slug": "nasdaq-100"
-        }
-       },
-       {
         "id": "dow-jones",
         "label": "Dow Jones Industrial Average",
-        "pe": 19.0073,
-        "avg_10y": 21.13,
-        "pct": -10.0,
+        "pe": 19.2062,
+        "avg_10y": 21.1316,
+        "pct": -9.1,
         "month": "2026-12",
         "ref": {
          "k": "pe",
          "slug": "dow-jones"
+        }
+       },
+       {
+        "id": "nasdaq-100",
+        "label": "Nasdaq 100",
+        "pe": 25.628,
+        "avg_10y": 27.6236,
+        "pct": -7.2,
+        "month": "2026-12",
+        "ref": {
+         "k": "pe",
+         "slug": "nasdaq-100"
         }
        }
       ],
