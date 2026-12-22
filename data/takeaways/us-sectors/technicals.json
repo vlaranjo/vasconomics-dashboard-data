@@ -3,8 +3,8 @@
  "page": "us-sectors",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-22T12:58:43Z",
- "as_of": "2026-12-18",
+ "generated_at": "2026-12-22T18:16:22Z",
+ "as_of": "2026-12-22",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,21 +14,54 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-22",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-18T21:19:28Z",
+     "last_success": "2026-12-22T18:16:22Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
       {
-       "key": "none",
+       "key": "overbought",
        "parts": [
         {
-         "t": "No fund has an RSI above 70 or below 30."
+         "t": "Overbought (RSI above 70): "
+        },
+        {
+         "name": "Communications",
+         "ref": {
+          "k": "row",
+          "section": "us-sectors",
+          "id": "iu5c"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "71.6",
+         "value": 71.6,
+         "src": {
+          "k": "rsi",
+          "section": "us-sectors",
+          "id": "iu5c"
+         },
+         "tone": null
+        },
+        {
+         "t": "."
         }
        ],
-       "text": "No fund has an RSI above 70 or below 30."
+       "text": "Overbought (RSI above 70): Communications 71.6."
+      },
+      {
+       "key": "oversold",
+       "parts": [
+        {
+         "t": "Oversold (RSI below 30): none."
+        }
+       ],
+       "text": "Oversold (RSI below 30): none."
       }
      ],
      "notes": [
@@ -44,7 +77,18 @@
      ],
      "facts": {
       "rsi_period": 14,
-      "overbought": [],
+      "overbought": [
+       {
+        "id": "iu5c",
+        "label": "Communications",
+        "rsi": 71.6,
+        "ref": {
+         "k": "row",
+         "section": "us-sectors",
+         "id": "iu5c"
+        }
+       }
+      ],
       "more_overbought": 0,
       "oversold": [],
       "more_oversold": 0,

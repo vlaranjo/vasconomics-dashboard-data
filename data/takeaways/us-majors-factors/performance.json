@@ -3,8 +3,8 @@
  "page": "us-majors-factors",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-22T12:58:43Z",
- "as_of": "2026-12-18",
+ "generated_at": "2026-12-22T18:16:22Z",
+ "as_of": "2026-12-22",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-22",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-18T21:19:28Z",
+     "last_success": "2026-12-22T18:16:22Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -39,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+5.67%",
-         "value": 5.67,
+         "num": "+5.70%",
+         "value": 5.7,
          "src": {
           "k": "ret",
           "section": "us-majors",
@@ -64,8 +64,8 @@
          "t": " "
         },
         {
-         "num": "+3.50%",
-         "value": 3.5,
+         "num": "+5.45%",
+         "value": 5.45,
          "src": {
           "k": "ret",
           "section": "us-majors",
@@ -78,38 +78,13 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: Nasdaq 100 +5.67%, S&P 500 +3.50%."
+       "text": "Best 1W: Nasdaq 100 +5.70%, S&P 500 +5.45%."
       },
       {
        "key": "worst",
        "parts": [
         {
          "t": "Worst 1W: "
-        },
-        {
-         "name": "Dow Jones Ind. Avg.",
-         "ref": {
-          "k": "row",
-          "section": "us-majors",
-          "id": "sxru"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+1.57%",
-         "value": 1.57,
-         "src": {
-          "k": "ret",
-          "section": "us-majors",
-          "id": "sxru",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "Russell 2000",
@@ -123,8 +98,8 @@
          "t": " "
         },
         {
-         "num": "+1.80%",
-         "value": 1.8,
+         "num": "+2.89%",
+         "value": 2.89,
          "src": {
           "k": "ret",
           "section": "us-majors",
@@ -134,10 +109,35 @@
          "tone": "good"
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "Dow Jones Ind. Avg.",
+         "ref": {
+          "k": "row",
+          "section": "us-majors",
+          "id": "sxru"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+3.99%",
+         "value": 3.99,
+         "src": {
+          "k": "ret",
+          "section": "us-majors",
+          "id": "sxru",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Worst 1W: Dow Jones Ind. Avg. +1.57%, Russell 2000 +1.80%."
+       "text": "Worst 1W: Russell 2000 +2.89%, Dow Jones Ind. Avg. +3.99%."
       }
      ],
      "notes": [],
@@ -147,7 +147,7 @@
        {
         "id": "sxrv",
         "label": "Nasdaq 100",
-        "value": 5.67,
+        "value": 5.7,
         "ref": {
          "k": "row",
          "section": "us-majors",
@@ -157,7 +157,7 @@
        {
         "id": "sxr8",
         "label": "S&P 500",
-        "value": 3.5,
+        "value": 5.45,
         "ref": {
          "k": "row",
          "section": "us-majors",
@@ -167,23 +167,23 @@
       ],
       "worst": [
        {
-        "id": "sxru",
-        "label": "Dow Jones Ind. Avg.",
-        "value": 1.57,
-        "ref": {
-         "k": "row",
-         "section": "us-majors",
-         "id": "sxru"
-        }
-       },
-       {
         "id": "zprr",
         "label": "Russell 2000",
-        "value": 1.8,
+        "value": 2.89,
         "ref": {
          "k": "row",
          "section": "us-majors",
          "id": "zprr"
+        }
+       },
+       {
+        "id": "sxru",
+        "label": "Dow Jones Ind. Avg.",
+        "value": 3.99,
+        "ref": {
+         "k": "row",
+         "section": "us-majors",
+         "id": "sxru"
         }
        }
       ],
@@ -199,10 +199,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-22",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-18T21:19:28Z",
+     "last_success": "2026-12-22T18:16:22Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -211,31 +211,6 @@
        "parts": [
         {
          "t": "Best 1W: "
-        },
-        {
-         "name": "Momentum",
-         "ref": {
-          "k": "row",
-          "section": "us-factors",
-          "id": "qdva"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+4.49%",
-         "value": 4.49,
-         "src": {
-          "k": "ret",
-          "section": "us-factors",
-          "id": "qdva",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "Market",
@@ -249,8 +224,8 @@
          "t": " "
         },
         {
-         "num": "+3.60%",
-         "value": 3.6,
+         "num": "+5.44%",
+         "value": 5.44,
          "src": {
           "k": "ret",
           "section": "us-factors",
@@ -260,10 +235,35 @@
          "tone": "good"
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "Momentum",
+         "ref": {
+          "k": "row",
+          "section": "us-factors",
+          "id": "qdva"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+5.26%",
+         "value": 5.26,
+         "src": {
+          "k": "ret",
+          "section": "us-factors",
+          "id": "qdva",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Best 1W: Momentum +4.49%, Market +3.60%."
+       "text": "Best 1W: Market +5.44%, Momentum +5.26%."
       },
       {
        "key": "worst",
@@ -283,8 +283,8 @@
          "t": " "
         },
         {
-         "num": "+0.06%",
-         "value": 0.06,
+         "num": "+1.51%",
+         "value": 1.51,
          "src": {
           "k": "ret",
           "section": "us-factors",
@@ -297,23 +297,23 @@
          "t": ", "
         },
         {
-         "name": "Value",
+         "name": "Mid-Cap Equal Weighted",
          "ref": {
           "k": "row",
           "section": "us-factors",
-          "id": "qdvi"
+          "id": "qdvc"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+1.63%",
-         "value": 1.63,
+         "num": "+3.18%",
+         "value": 3.18,
          "src": {
           "k": "ret",
           "section": "us-factors",
-          "id": "qdvi",
+          "id": "qdvc",
           "lookback": "1W"
          },
          "tone": "good"
@@ -322,7 +322,7 @@
          "t": "."
         }
        ],
-       "text": "Worst 1W: High Dividend Aristocrats +0.06%, Value +1.63%."
+       "text": "Worst 1W: High Dividend Aristocrats +1.51%, Mid-Cap Equal Weighted +3.18%."
       }
      ],
      "notes": [],
@@ -330,23 +330,23 @@
       "lookback": "1W",
       "best": [
        {
-        "id": "qdva",
-        "label": "Momentum",
-        "value": 4.49,
-        "ref": {
-         "k": "row",
-         "section": "us-factors",
-         "id": "qdva"
-        }
-       },
-       {
         "id": "sxr4",
         "label": "Market",
-        "value": 3.6,
+        "value": 5.44,
         "ref": {
          "k": "row",
          "section": "us-factors",
          "id": "sxr4"
+        }
+       },
+       {
+        "id": "qdva",
+        "label": "Momentum",
+        "value": 5.26,
+        "ref": {
+         "k": "row",
+         "section": "us-factors",
+         "id": "qdva"
         }
        }
       ],
@@ -354,7 +354,7 @@
        {
         "id": "spyd",
         "label": "High Dividend Aristocrats",
-        "value": 0.06,
+        "value": 1.51,
         "ref": {
          "k": "row",
          "section": "us-factors",
@@ -362,13 +362,13 @@
         }
        },
        {
-        "id": "qdvi",
-        "label": "Value",
-        "value": 1.63,
+        "id": "qdvc",
+        "label": "Mid-Cap Equal Weighted",
+        "value": 3.18,
         "ref": {
          "k": "row",
          "section": "us-factors",
-         "id": "qdvi"
+         "id": "qdvc"
         }
        }
       ],

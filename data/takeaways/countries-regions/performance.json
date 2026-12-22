@@ -3,8 +3,8 @@
  "page": "countries-regions",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-22T12:58:43Z",
- "as_of": "2026-12-18",
+ "generated_at": "2026-12-22T18:16:22Z",
+ "as_of": "2026-12-22",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-22",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-18T21:19:28Z",
+     "last_success": "2026-12-22T18:16:22Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -39,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+2.65%",
-         "value": 2.65,
+         "num": "+4.86%",
+         "value": 4.86,
          "src": {
           "k": "ret",
           "section": "equity-regions",
@@ -53,23 +53,23 @@
          "t": ", "
         },
         {
-         "name": "MSCI EM Asia",
+         "name": "MSCI Japan (EUR-hedged)",
          "ref": {
           "k": "row",
           "section": "equity-regions",
-          "id": "aasi"
+          "id": "ibcg"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+2.07%",
-         "value": 2.07,
+         "num": "+4.11%",
+         "value": 4.11,
          "src": {
           "k": "ret",
           "section": "equity-regions",
-          "id": "aasi",
+          "id": "ibcg",
           "lookback": "1W"
          },
          "tone": "good"
@@ -78,7 +78,7 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: MSCI USA (EUR-hedged) +2.65%, MSCI EM Asia +2.07%."
+       "text": "Best 1W: MSCI USA (EUR-hedged) +4.86%, MSCI Japan (EUR-hedged) +4.11%."
       },
       {
        "key": "worst",
@@ -98,15 +98,15 @@
          "t": " "
         },
         {
-         "num": "−1.60%",
-         "value": -1.6,
+         "num": "+2.17%",
+         "value": 2.17,
          "src": {
           "k": "ret",
           "section": "equity-regions",
           "id": "sxr1",
           "lookback": "1W"
          },
-         "tone": "bad"
+         "tone": "good"
         },
         {
          "t": ", "
@@ -123,21 +123,21 @@
          "t": " "
         },
         {
-         "num": "−0.13%",
-         "value": -0.13,
+         "num": "+2.45%",
+         "value": 2.45,
          "src": {
           "k": "ret",
           "section": "equity-regions",
           "id": "eunk",
           "lookback": "1W"
          },
-         "tone": "bad"
+         "tone": "good"
         },
         {
          "t": "."
         }
        ],
-       "text": "Worst 1W: MSCI Pacific ex Japan −1.60%, MSCI Europe −0.13%."
+       "text": "Worst 1W: MSCI Pacific ex Japan +2.17%, MSCI Europe +2.45%."
       }
      ],
      "notes": [],
@@ -147,7 +147,7 @@
        {
         "id": "ubuj",
         "label": "MSCI USA (EUR-hedged)",
-        "value": 2.65,
+        "value": 4.86,
         "ref": {
          "k": "row",
          "section": "equity-regions",
@@ -155,13 +155,13 @@
         }
        },
        {
-        "id": "aasi",
-        "label": "MSCI EM Asia",
-        "value": 2.07,
+        "id": "ibcg",
+        "label": "MSCI Japan (EUR-hedged)",
+        "value": 4.11,
         "ref": {
          "k": "row",
          "section": "equity-regions",
-         "id": "aasi"
+         "id": "ibcg"
         }
        }
       ],
@@ -169,7 +169,7 @@
        {
         "id": "sxr1",
         "label": "MSCI Pacific ex Japan",
-        "value": -1.6,
+        "value": 2.17,
         "ref": {
          "k": "row",
          "section": "equity-regions",
@@ -179,7 +179,7 @@
        {
         "id": "eunk",
         "label": "MSCI Europe",
-        "value": -0.13,
+        "value": 2.45,
         "ref": {
          "k": "row",
          "section": "equity-regions",
@@ -199,10 +199,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-22",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-18T21:19:28Z",
+     "last_success": "2026-12-22T18:16:22Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -213,23 +213,23 @@
          "t": "Best 1W: "
         },
         {
-         "name": "MSCI Taiwan",
+         "name": "S&P 500 (EUR-hedged)",
          "ref": {
           "k": "row",
           "section": "equity-countries",
-          "id": "dbx5"
+          "id": "ibcf"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+3.85%",
-         "value": 3.85,
+         "num": "+4.87%",
+         "value": 4.87,
          "src": {
           "k": "ret",
           "section": "equity-countries",
-          "id": "dbx5",
+          "id": "ibcf",
           "lookback": "1W"
          },
          "tone": "good"
@@ -238,23 +238,23 @@
          "t": ", "
         },
         {
-         "name": "MSCI Turkey",
+         "name": "MSCI Japan (EUR-hedged)",
          "ref": {
           "k": "row",
           "section": "equity-countries",
-          "id": "ltur"
+          "id": "ibcg"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+2.78%",
-         "value": 2.78,
+         "num": "+4.11%",
+         "value": 4.11,
          "src": {
           "k": "ret",
           "section": "equity-countries",
-          "id": "ltur",
+          "id": "ibcg",
           "lookback": "1W"
          },
          "tone": "good"
@@ -263,13 +263,38 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: MSCI Taiwan +3.85%, MSCI Turkey +2.78%."
+       "text": "Best 1W: S&P 500 (EUR-hedged) +4.87%, MSCI Japan (EUR-hedged) +4.11%."
       },
       {
        "key": "worst",
        "parts": [
         {
          "t": "Worst 1W: "
+        },
+        {
+         "name": "MSCI India",
+         "ref": {
+          "k": "row",
+          "section": "equity-countries",
+          "id": "qdv5"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−1.70%",
+         "value": -1.7,
+         "src": {
+          "k": "ret",
+          "section": "equity-countries",
+          "id": "qdv5",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
         },
         {
          "name": "MSCI South Africa",
@@ -283,97 +308,107 @@
          "t": " "
         },
         {
-         "num": "−2.21%",
-         "value": -2.21,
+         "num": "+0.95%",
+         "value": 0.95,
          "src": {
           "k": "ret",
           "section": "equity-countries",
           "id": "ibc4",
           "lookback": "1W"
          },
-         "tone": "bad"
-        },
-        {
-         "t": ", "
-        },
-        {
-         "name": "MSCI Australia",
-         "ref": {
-          "k": "row",
-          "section": "equity-countries",
-          "id": "saus"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "−1.63%",
-         "value": -1.63,
-         "src": {
-          "k": "ret",
-          "section": "equity-countries",
-          "id": "saus",
-          "lookback": "1W"
-         },
-         "tone": "bad"
+         "tone": "good"
         },
         {
          "t": "."
         }
        ],
-       "text": "Worst 1W: MSCI South Africa −2.21%, MSCI Australia −1.63%."
+       "text": "Worst 1W: MSCI India −1.70%, MSCI South Africa +0.95%."
       }
      ],
-     "notes": [],
+     "notes": [
+      {
+       "key": "excluded",
+       "parts": [
+        {
+         "t": "Left out: "
+        },
+        {
+         "name": "MSCI Taiwan",
+         "ref": {
+          "k": "row",
+          "section": "equity-countries",
+          "id": "dbx5"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Left out: MSCI Taiwan (stale)."
+      }
+     ],
      "facts": {
       "lookback": "1W",
       "best": [
        {
-        "id": "dbx5",
-        "label": "MSCI Taiwan",
-        "value": 3.85,
+        "id": "ibcf",
+        "label": "S&P 500 (EUR-hedged)",
+        "value": 4.87,
         "ref": {
          "k": "row",
          "section": "equity-countries",
-         "id": "dbx5"
+         "id": "ibcf"
         }
        },
        {
-        "id": "ltur",
-        "label": "MSCI Turkey",
-        "value": 2.78,
+        "id": "ibcg",
+        "label": "MSCI Japan (EUR-hedged)",
+        "value": 4.11,
         "ref": {
          "k": "row",
          "section": "equity-countries",
-         "id": "ltur"
+         "id": "ibcg"
         }
        }
       ],
       "worst": [
        {
+        "id": "qdv5",
+        "label": "MSCI India",
+        "value": -1.7,
+        "ref": {
+         "k": "row",
+         "section": "equity-countries",
+         "id": "qdv5"
+        }
+       },
+       {
         "id": "ibc4",
         "label": "MSCI South Africa",
-        "value": -2.21,
+        "value": 0.95,
         "ref": {
          "k": "row",
          "section": "equity-countries",
          "id": "ibc4"
         }
-       },
+       }
+      ],
+      "n": 16,
+      "excluded": [
        {
-        "id": "saus",
-        "label": "MSCI Australia",
-        "value": -1.63,
+        "id": "dbx5",
+        "label": "MSCI Taiwan",
+        "reason": "stale",
         "ref": {
          "k": "row",
          "section": "equity-countries",
-         "id": "saus"
+         "id": "dbx5"
         }
        }
-      ],
-      "n": 17,
-      "excluded": []
+      ]
      }
     }
    ]

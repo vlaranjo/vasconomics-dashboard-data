@@ -3,8 +3,8 @@
  "page": "commodities",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-22T12:58:43Z",
- "as_of": "2026-12-18",
+ "generated_at": "2026-12-22T18:16:22Z",
+ "as_of": "2026-12-22",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-22",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-22T12:58:43Z",
+     "last_success": "2026-12-22T18:16:22Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -39,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+4.17%",
-         "value": 4.17,
+         "num": "+8.85%",
+         "value": 8.85,
          "src": {
           "k": "ret",
           "section": "commodity-sectors",
@@ -53,23 +53,23 @@
          "t": ", "
         },
         {
-         "name": "Softs",
+         "name": "Agriculture",
          "ref": {
           "k": "row",
           "section": "commodity-sectors",
-          "id": "aigs"
+          "id": "aiga"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+1.33%",
-         "value": 1.33,
+         "num": "+2.72%",
+         "value": 2.72,
          "src": {
           "k": "ret",
           "section": "commodity-sectors",
-          "id": "aigs",
+          "id": "aiga",
           "lookback": "1W"
          },
          "tone": "good"
@@ -78,7 +78,7 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: Energy +4.17%, Softs +1.33%."
+       "text": "Best 1W: Energy +8.85%, Agriculture +2.72%."
       },
       {
        "key": "worst",
@@ -98,8 +98,8 @@
          "t": " "
         },
         {
-         "num": "−0.72%",
-         "value": -0.72,
+         "num": "−2.46%",
+         "value": -2.46,
          "src": {
           "k": "ret",
           "section": "commodity-sectors",
@@ -123,8 +123,8 @@
          "t": " "
         },
         {
-         "num": "+0.36%",
-         "value": 0.36,
+         "num": "+1.95%",
+         "value": 1.95,
          "src": {
           "k": "ret",
           "section": "commodity-sectors",
@@ -137,17 +137,41 @@
          "t": "."
         }
        ],
-       "text": "Worst 1W: Precious Metals −0.72%, Industrial Metals +0.36%."
+       "text": "Worst 1W: Precious Metals −2.46%, Industrial Metals +1.95%."
       }
      ],
-     "notes": [],
+     "notes": [
+      {
+       "key": "excluded",
+       "parts": [
+        {
+         "t": "Left out: "
+        },
+        {
+         "name": "Softs",
+         "ref": {
+          "k": "row",
+          "section": "commodity-sectors",
+          "id": "aigs"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Left out: Softs (stale)."
+      }
+     ],
      "facts": {
       "lookback": "1W",
       "best": [
        {
         "id": "aige",
         "label": "Energy",
-        "value": 4.17,
+        "value": 8.85,
         "ref": {
          "k": "row",
          "section": "commodity-sectors",
@@ -155,13 +179,13 @@
         }
        },
        {
-        "id": "aigs",
-        "label": "Softs",
-        "value": 1.33,
+        "id": "aiga",
+        "label": "Agriculture",
+        "value": 2.72,
         "ref": {
          "k": "row",
          "section": "commodity-sectors",
-         "id": "aigs"
+         "id": "aiga"
         }
        }
       ],
@@ -169,7 +193,7 @@
        {
         "id": "aigp",
         "label": "Precious Metals",
-        "value": -0.72,
+        "value": -2.46,
         "ref": {
          "k": "row",
          "section": "commodity-sectors",
@@ -179,7 +203,7 @@
        {
         "id": "eimt",
         "label": "Industrial Metals",
-        "value": 0.36,
+        "value": 1.95,
         "ref": {
          "k": "row",
          "section": "commodity-sectors",
@@ -187,8 +211,19 @@
         }
        }
       ],
-      "n": 5,
-      "excluded": []
+      "n": 4,
+      "excluded": [
+       {
+        "id": "aigs",
+        "label": "Softs",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-sectors",
+         "id": "aigs"
+        }
+       }
+      ]
      }
     }
    ]
@@ -199,10 +234,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-22",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-22T12:58:43Z",
+     "last_success": "2026-12-22T18:16:22Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -211,31 +246,6 @@
        "parts": [
         {
          "t": "Best 1W: "
-        },
-        {
-         "name": "Coffee",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "ecof"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+5.08%",
-         "value": 5.08,
-         "src": {
-          "k": "ret",
-          "section": "commodity-components",
-          "id": "ecof",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "Brent Crude Oil",
@@ -249,8 +259,8 @@
          "t": " "
         },
         {
-         "num": "+4.65%",
-         "value": 4.65,
+         "num": "+7.67%",
+         "value": 7.67,
          "src": {
           "k": "ret",
           "section": "commodity-components",
@@ -260,10 +270,35 @@
          "tone": "good"
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "Coffee",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "ecof"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+3.82%",
+         "value": 3.82,
+         "src": {
+          "k": "ret",
+          "section": "commodity-components",
+          "id": "ecof",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Best 1W: Coffee +5.08%, Brent Crude Oil +4.65%."
+       "text": "Best 1W: Brent Crude Oil +7.67%, Coffee +3.82%."
       },
       {
        "key": "worst",
@@ -283,8 +318,8 @@
          "t": " "
         },
         {
-         "num": "−7.10%",
-         "value": -7.1,
+         "num": "−4.21%",
+         "value": -4.21,
          "src": {
           "k": "ret",
           "section": "commodity-components",
@@ -297,23 +332,23 @@
          "t": ", "
         },
         {
-         "name": "Corn",
+         "name": "Silver",
          "ref": {
           "k": "row",
           "section": "commodity-components",
-          "id": "ecrn"
+          "id": "esvr"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "−3.67%",
-         "value": -3.67,
+         "num": "−4.00%",
+         "value": -4.0,
          "src": {
           "k": "ret",
           "section": "commodity-components",
-          "id": "ecrn",
+          "id": "esvr",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -322,7 +357,7 @@
          "t": "."
         }
        ],
-       "text": "Worst 1W: Natural Gas −7.10%, Corn −3.67%."
+       "text": "Worst 1W: Natural Gas −4.21%, Silver −4.00%."
       }
      ],
      "notes": [
@@ -331,6 +366,20 @@
        "parts": [
         {
          "t": "Left out: "
+        },
+        {
+         "name": "Soybeans",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "esoy"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": ", "
         },
         {
          "name": "Zinc",
@@ -344,33 +393,47 @@
          "t": " (stale)"
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "Cotton",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "ectn"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Left out: Zinc (stale)."
+       "text": "Left out: Soybeans (stale), Zinc (stale), Cotton (stale)."
       }
      ],
      "facts": {
       "lookback": "1W",
       "best": [
        {
-        "id": "ecof",
-        "label": "Coffee",
-        "value": 5.08,
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "ecof"
-        }
-       },
-       {
         "id": "ebrt",
         "label": "Brent Crude Oil",
-        "value": 4.65,
+        "value": 7.67,
         "ref": {
          "k": "row",
          "section": "commodity-components",
          "id": "ebrt"
+        }
+       },
+       {
+        "id": "ecof",
+        "label": "Coffee",
+        "value": 3.82,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "ecof"
         }
        }
       ],
@@ -378,7 +441,7 @@
        {
         "id": "engs",
         "label": "Natural Gas",
-        "value": -7.1,
+        "value": -4.21,
         "ref": {
          "k": "row",
          "section": "commodity-components",
@@ -386,18 +449,28 @@
         }
        },
        {
-        "id": "ecrn",
-        "label": "Corn",
-        "value": -3.67,
+        "id": "esvr",
+        "label": "Silver",
+        "value": -4.0,
         "ref": {
          "k": "row",
          "section": "commodity-components",
-         "id": "ecrn"
+         "id": "esvr"
         }
        }
       ],
-      "n": 14,
+      "n": 12,
       "excluded": [
+       {
+        "id": "esoy",
+        "label": "Soybeans",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "esoy"
+        }
+       },
        {
         "id": "eznc",
         "label": "Zinc",
@@ -406,6 +479,16 @@
          "k": "row",
          "section": "commodity-components",
          "id": "eznc"
+        }
+       },
+       {
+        "id": "ectn",
+        "label": "Cotton",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "ectn"
         }
        }
       ]

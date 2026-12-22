@@ -3,8 +3,8 @@
  "page": "eu-sectors",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-22T12:58:43Z",
- "as_of": "2026-12-18",
+ "generated_at": "2026-12-22T18:16:22Z",
+ "as_of": "2026-12-22",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,21 +14,54 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-22",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-22T12:58:43Z",
+     "last_success": "2026-12-22T18:16:22Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
       {
-       "key": "none",
+       "key": "overbought",
        "parts": [
         {
-         "t": "No fund has an RSI above 70 or below 30."
+         "t": "Overbought (RSI above 70): "
+        },
+        {
+         "name": "Communications",
+         "ref": {
+          "k": "row",
+          "section": "eu-sectors",
+          "id": "sttx"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "73.3",
+         "value": 73.3,
+         "src": {
+          "k": "rsi",
+          "section": "eu-sectors",
+          "id": "sttx"
+         },
+         "tone": null
+        },
+        {
+         "t": "."
         }
        ],
-       "text": "No fund has an RSI above 70 or below 30."
+       "text": "Overbought (RSI above 70): Communications 73.3."
+      },
+      {
+       "key": "oversold",
+       "parts": [
+        {
+         "t": "Oversold (RSI below 30): none."
+        }
+       ],
+       "text": "Oversold (RSI below 30): none."
       }
      ],
      "notes": [
@@ -48,6 +81,34 @@
          "t": "Left out: "
         },
         {
+         "name": "Cons. Discretionary",
+         "ref": {
+          "k": "row",
+          "section": "eu-sectors",
+          "id": "strx"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Cons. Staples",
+         "ref": {
+          "k": "row",
+          "section": "eu-sectors",
+          "id": "stsx"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": ", "
+        },
+        {
          "name": "Materials",
          "ref": {
           "k": "row",
@@ -62,17 +123,48 @@
          "t": "."
         }
        ],
-       "text": "Left out: Materials (stale)."
+       "text": "Left out: Cons. Discretionary (stale), Cons. Staples (stale), Materials (stale)."
       }
      ],
      "facts": {
       "rsi_period": 14,
-      "overbought": [],
+      "overbought": [
+       {
+        "id": "sttx",
+        "label": "Communications",
+        "rsi": 73.3,
+        "ref": {
+         "k": "row",
+         "section": "eu-sectors",
+         "id": "sttx"
+        }
+       }
+      ],
       "more_overbought": 0,
       "oversold": [],
       "more_oversold": 0,
-      "n": 9,
+      "n": 7,
       "excluded": [
+       {
+        "id": "strx",
+        "label": "Cons. Discretionary",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "eu-sectors",
+         "id": "strx"
+        }
+       },
+       {
+        "id": "stsx",
+        "label": "Cons. Staples",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "eu-sectors",
+         "id": "stsx"
+        }
+       },
        {
         "id": "stpx",
         "label": "Materials",
