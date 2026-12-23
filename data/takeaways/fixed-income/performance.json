@@ -3,8 +3,8 @@
  "page": "fixed-income",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-23T12:41:46Z",
- "as_of": "2026-12-22",
+ "generated_at": "2026-12-23T18:13:30Z",
+ "as_of": "2026-12-23",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-23T12:41:46Z",
+     "last_success": "2026-12-23T18:13:30Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -26,31 +26,6 @@
        "parts": [
         {
          "t": "Best 1W: "
-        },
-        {
-         "name": "US HY Bonds",
-         "ref": {
-          "k": "row",
-          "section": "fixed-income",
-          "id": "ihyu"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+1.14%",
-         "value": 1.14,
-         "src": {
-          "k": "ret",
-          "section": "fixed-income",
-          "id": "ihyu",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "EUR HY Bonds",
@@ -64,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+0.83%",
-         "value": 0.83,
+         "num": "+0.86%",
+         "value": 0.86,
          "src": {
           "k": "ret",
           "section": "fixed-income",
@@ -75,10 +50,35 @@
          "tone": "good"
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "US HY Bonds",
+         "ref": {
+          "k": "row",
+          "section": "fixed-income",
+          "id": "ihyu"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+0.60%",
+         "value": 0.6,
+         "src": {
+          "k": "ret",
+          "section": "fixed-income",
+          "id": "ihyu",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Best 1W: US HY Bonds +1.14%, EUR HY Bonds +0.83%."
+       "text": "Best 1W: EUR HY Bonds +0.86%, US HY Bonds +0.60%."
       },
       {
        "key": "worst",
@@ -98,8 +98,8 @@
          "t": " "
         },
         {
-         "num": "−0.94%",
-         "value": -0.94,
+         "num": "−1.04%",
+         "value": -1.04,
          "src": {
           "k": "ret",
           "section": "fixed-income",
@@ -112,23 +112,23 @@
          "t": ", "
         },
         {
-         "name": "EUR Infl. Protected Bonds",
+         "name": "US Treasuries",
          "ref": {
           "k": "row",
           "section": "fixed-income",
-          "id": "ibci"
+          "id": "sybt"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "−0.31%",
-         "value": -0.31,
+         "num": "−1.02%",
+         "value": -1.02,
          "src": {
           "k": "ret",
           "section": "fixed-income",
-          "id": "ibci",
+          "id": "sybt",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -137,7 +137,7 @@
          "t": "."
         }
        ],
-       "text": "Worst 1W: EUR Govies −0.94%, EUR Infl. Protected Bonds −0.31%."
+       "text": "Worst 1W: EUR Govies −1.04%, US Treasuries −1.02%."
       }
      ],
      "notes": [
@@ -169,23 +169,23 @@
       "lookback": "1W",
       "best": [
        {
-        "id": "ihyu",
-        "label": "US HY Bonds",
-        "value": 1.14,
-        "ref": {
-         "k": "row",
-         "section": "fixed-income",
-         "id": "ihyu"
-        }
-       },
-       {
         "id": "ihyg",
         "label": "EUR HY Bonds",
-        "value": 0.83,
+        "value": 0.86,
         "ref": {
          "k": "row",
          "section": "fixed-income",
          "id": "ihyg"
+        }
+       },
+       {
+        "id": "ihyu",
+        "label": "US HY Bonds",
+        "value": 0.6,
+        "ref": {
+         "k": "row",
+         "section": "fixed-income",
+         "id": "ihyu"
         }
        }
       ],
@@ -193,7 +193,7 @@
        {
         "id": "vgea",
         "label": "EUR Govies",
-        "value": -0.94,
+        "value": -1.04,
         "ref": {
          "k": "row",
          "section": "fixed-income",
@@ -201,13 +201,13 @@
         }
        },
        {
-        "id": "ibci",
-        "label": "EUR Infl. Protected Bonds",
-        "value": -0.31,
+        "id": "sybt",
+        "label": "US Treasuries",
+        "value": -1.02,
         "ref": {
          "k": "row",
          "section": "fixed-income",
-         "id": "ibci"
+         "id": "sybt"
         }
        }
       ],

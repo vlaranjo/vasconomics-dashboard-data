@@ -3,8 +3,8 @@
  "page": "commodities",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-23T12:41:46Z",
- "as_of": "2026-12-22",
+ "generated_at": "2026-12-23T18:13:30Z",
+ "as_of": "2026-12-23",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-23T12:41:46Z",
+     "last_success": "2026-12-23T18:13:30Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -60,10 +60,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-23T12:41:46Z",
+     "last_success": "2026-12-23T18:13:30Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -83,30 +83,6 @@
          "t": "Oversold (RSI below 30): "
         },
         {
-         "name": "Wheat",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "ewat"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "27.7",
-         "value": 27.7,
-         "src": {
-          "k": "rsi",
-          "section": "commodity-components",
-          "id": "ewat"
-         },
-         "tone": null
-        },
-        {
-         "t": ", "
-        },
-        {
          "name": "Nickel",
          "ref": {
           "k": "row",
@@ -118,8 +94,8 @@
          "t": " "
         },
         {
-         "num": "27.9",
-         "value": 27.9,
+         "num": "25.9",
+         "value": 25.9,
          "src": {
           "k": "rsi",
           "section": "commodity-components",
@@ -128,10 +104,58 @@
          "tone": null
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "Aluminium",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "ealu"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "28.8",
+         "value": 28.8,
+         "src": {
+          "k": "rsi",
+          "section": "commodity-components",
+          "id": "ealu"
+         },
+         "tone": null
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Wheat",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "ewat"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "29.8",
+         "value": 29.8,
+         "src": {
+          "k": "rsi",
+          "section": "commodity-components",
+          "id": "ewat"
+         },
+         "tone": null
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Oversold (RSI below 30): Wheat 27.7, Nickel 27.9."
+       "text": "Oversold (RSI below 30): Nickel 25.9, Aluminium 28.8, Wheat 29.8."
       }
      ],
      "notes": [
@@ -188,23 +212,33 @@
       "more_overbought": 0,
       "oversold": [
        {
-        "id": "ewat",
-        "label": "Wheat",
-        "rsi": 27.7,
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "ewat"
-        }
-       },
-       {
         "id": "enik",
         "label": "Nickel",
-        "rsi": 27.9,
+        "rsi": 25.9,
         "ref": {
          "k": "row",
          "section": "commodity-components",
          "id": "enik"
+        }
+       },
+       {
+        "id": "ealu",
+        "label": "Aluminium",
+        "rsi": 28.8,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "ealu"
+        }
+       },
+       {
+        "id": "ewat",
+        "label": "Wheat",
+        "rsi": 29.8,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "ewat"
         }
        }
       ],
