@@ -3,7 +3,7 @@
  "page": "eu-sectors",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-22T23:58:28Z",
+ "generated_at": "2026-12-23T12:41:46Z",
  "as_of": "2026-12-22",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-22",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-22T23:58:28Z",
+     "last_success": "2026-12-23T12:41:46Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -95,20 +95,6 @@
          "t": ", "
         },
         {
-         "name": "Cons. Staples",
-         "ref": {
-          "k": "row",
-          "section": "eu-sectors",
-          "id": "stsx"
-         }
-        },
-        {
-         "t": " (stale)"
-        },
-        {
-         "t": ", "
-        },
-        {
          "name": "Materials",
          "ref": {
           "k": "row",
@@ -123,7 +109,7 @@
          "t": "."
         }
        ],
-       "text": "Left out: Cons. Discretionary (stale), Cons. Staples (stale), Materials (stale)."
+       "text": "Left out: Cons. Discretionary (stale), Materials (stale)."
       }
      ],
      "facts": {
@@ -143,7 +129,7 @@
       "more_overbought": 0,
       "oversold": [],
       "more_oversold": 0,
-      "n": 7,
+      "n": 8,
       "excluded": [
        {
         "id": "strx",
@@ -153,16 +139,6 @@
          "k": "row",
          "section": "eu-sectors",
          "id": "strx"
-        }
-       },
-       {
-        "id": "stsx",
-        "label": "Cons. Staples",
-        "reason": "stale",
-        "ref": {
-         "k": "row",
-         "section": "eu-sectors",
-         "id": "stsx"
         }
        },
        {

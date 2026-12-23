@@ -3,7 +3,7 @@
  "page": "commodities",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-22T23:58:28Z",
+ "generated_at": "2026-12-23T12:41:46Z",
  "as_of": "2026-12-22",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-22",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-22T23:58:28Z",
+     "last_success": "2026-12-23T12:41:46Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -53,23 +53,23 @@
          "t": ", "
         },
         {
-         "name": "Agriculture",
+         "name": "Softs",
          "ref": {
           "k": "row",
           "section": "commodity-sectors",
-          "id": "aiga"
+          "id": "aigs"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+2.72%",
-         "value": 2.72,
+         "num": "+3.83%",
+         "value": 3.83,
          "src": {
           "k": "ret",
           "section": "commodity-sectors",
-          "id": "aiga",
+          "id": "aigs",
           "lookback": "1W"
          },
          "tone": "good"
@@ -78,7 +78,7 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: Energy +8.85%, Agriculture +2.72%."
+       "text": "Best 1W: Energy +8.85%, Softs +3.83%."
       },
       {
        "key": "worst",
@@ -140,31 +140,7 @@
        "text": "Worst 1W: Precious Metals −2.46%, Industrial Metals +1.95%."
       }
      ],
-     "notes": [
-      {
-       "key": "excluded",
-       "parts": [
-        {
-         "t": "Left out: "
-        },
-        {
-         "name": "Softs",
-         "ref": {
-          "k": "row",
-          "section": "commodity-sectors",
-          "id": "aigs"
-         }
-        },
-        {
-         "t": " (stale)"
-        },
-        {
-         "t": "."
-        }
-       ],
-       "text": "Left out: Softs (stale)."
-      }
-     ],
+     "notes": [],
      "facts": {
       "lookback": "1W",
       "best": [
@@ -179,13 +155,13 @@
         }
        },
        {
-        "id": "aiga",
-        "label": "Agriculture",
-        "value": 2.72,
+        "id": "aigs",
+        "label": "Softs",
+        "value": 3.83,
         "ref": {
          "k": "row",
          "section": "commodity-sectors",
-         "id": "aiga"
+         "id": "aigs"
         }
        }
       ],
@@ -211,19 +187,8 @@
         }
        }
       ],
-      "n": 4,
-      "excluded": [
-       {
-        "id": "aigs",
-        "label": "Softs",
-        "reason": "stale",
-        "ref": {
-         "k": "row",
-         "section": "commodity-sectors",
-         "id": "aigs"
-        }
-       }
-      ]
+      "n": 5,
+      "excluded": []
      }
     }
    ]
@@ -237,7 +202,7 @@
      "as_of": "2026-12-22",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-22T23:58:28Z",
+     "last_success": "2026-12-23T12:41:46Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -393,24 +358,10 @@
          "t": " (stale)"
         },
         {
-         "t": ", "
-        },
-        {
-         "name": "Cotton",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "ectn"
-         }
-        },
-        {
-         "t": " (stale)"
-        },
-        {
          "t": "."
         }
        ],
-       "text": "Left out: Soybeans (stale), Zinc (stale), Cotton (stale)."
+       "text": "Left out: Soybeans (stale), Zinc (stale)."
       }
      ],
      "facts": {
@@ -459,7 +410,7 @@
         }
        }
       ],
-      "n": 12,
+      "n": 13,
       "excluded": [
        {
         "id": "esoy",
@@ -479,16 +430,6 @@
          "k": "row",
          "section": "commodity-components",
          "id": "eznc"
-        }
-       },
-       {
-        "id": "ectn",
-        "label": "Cotton",
-        "reason": "stale",
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "ectn"
         }
        }
       ]

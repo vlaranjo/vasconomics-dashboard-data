@@ -3,7 +3,7 @@
  "page": "eu-sectors",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-22T23:58:28Z",
+ "generated_at": "2026-12-23T12:41:46Z",
  "as_of": "2026-12-22",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-22",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-22T23:58:28Z",
+     "last_success": "2026-12-23T12:41:46Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -87,6 +87,31 @@
          "t": "Worst 1W: "
         },
         {
+         "name": "Cons. Staples",
+         "ref": {
+          "k": "row",
+          "section": "eu-sectors",
+          "id": "stsx"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−2.36%",
+         "value": -2.36,
+         "src": {
+          "k": "ret",
+          "section": "eu-sectors",
+          "id": "stsx",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
+         "t": ", "
+        },
+        {
          "name": "Health Care",
          "ref": {
           "k": "row",
@@ -109,35 +134,10 @@
          "tone": "good"
         },
         {
-         "t": ", "
-        },
-        {
-         "name": "Utilities",
-         "ref": {
-          "k": "row",
-          "section": "eu-sectors",
-          "id": "stux"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+0.78%",
-         "value": 0.78,
-         "src": {
-          "k": "ret",
-          "section": "eu-sectors",
-          "id": "stux",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
          "t": "."
         }
        ],
-       "text": "Worst 1W: Health Care +0.68%, Utilities +0.78%."
+       "text": "Worst 1W: Cons. Staples −2.36%, Health Care +0.68%."
       }
      ],
      "notes": [
@@ -162,20 +162,6 @@
          "t": ", "
         },
         {
-         "name": "Cons. Staples",
-         "ref": {
-          "k": "row",
-          "section": "eu-sectors",
-          "id": "stsx"
-         }
-        },
-        {
-         "t": " (stale)"
-        },
-        {
-         "t": ", "
-        },
-        {
          "name": "Materials",
          "ref": {
           "k": "row",
@@ -190,7 +176,7 @@
          "t": "."
         }
        ],
-       "text": "Left out: Cons. Discretionary (stale), Cons. Staples (stale), Materials (stale)."
+       "text": "Left out: Cons. Discretionary (stale), Materials (stale)."
       }
      ],
      "facts": {
@@ -219,6 +205,16 @@
       ],
       "worst": [
        {
+        "id": "stsx",
+        "label": "Cons. Staples",
+        "value": -2.36,
+        "ref": {
+         "k": "row",
+         "section": "eu-sectors",
+         "id": "stsx"
+        }
+       },
+       {
         "id": "stwx",
         "label": "Health Care",
         "value": 0.68,
@@ -227,19 +223,9 @@
          "section": "eu-sectors",
          "id": "stwx"
         }
-       },
-       {
-        "id": "stux",
-        "label": "Utilities",
-        "value": 0.78,
-        "ref": {
-         "k": "row",
-         "section": "eu-sectors",
-         "id": "stux"
-        }
        }
       ],
-      "n": 7,
+      "n": 8,
       "excluded": [
        {
         "id": "strx",
@@ -249,16 +235,6 @@
          "k": "row",
          "section": "eu-sectors",
          "id": "strx"
-        }
-       },
-       {
-        "id": "stsx",
-        "label": "Cons. Staples",
-        "reason": "stale",
-        "ref": {
-         "k": "row",
-         "section": "eu-sectors",
-         "id": "stsx"
         }
        },
        {
