@@ -4,7 +4,7 @@
  "title": "Fixed income",
  "page": "fixed-income",
  "kind": "funds",
- "generated_at": "2026-12-23T23:52:36Z",
+ "generated_at": "2026-12-24T02:54:22Z",
  "as_of": "2026-12-23",
  "lookbacks": [
   "1D",
@@ -793,7 +793,7 @@
    "last_close": "2026-12-07",
    "stale": true,
    "stale_reason": "too_old",
-   "last_success": "2026-12-23T23:52:36Z",
+   "last_success": "2026-12-24T02:54:22Z",
    "returns": {
     "1D": {
      "value": -0.53,
