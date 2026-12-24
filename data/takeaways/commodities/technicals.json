@@ -3,7 +3,7 @@
  "page": "commodities",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-24T12:48:37Z",
+ "generated_at": "2026-12-24T17:56:00Z",
  "as_of": "2026-12-23",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-23",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-24T12:48:37Z",
+     "last_success": "2026-12-24T17:56:00Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -63,7 +63,7 @@
      "as_of": "2026-12-23",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-24T12:48:37Z",
+     "last_success": "2026-12-24T17:56:00Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
