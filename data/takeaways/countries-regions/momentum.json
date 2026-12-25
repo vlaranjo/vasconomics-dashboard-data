@@ -3,8 +3,8 @@
  "page": "countries-regions",
  "topic": "momentum",
  "job": "markets",
- "generated_at": "2026-12-25T12:37:58Z",
- "as_of": "2026-12-18",
+ "generated_at": "2026-12-25T17:56:37Z",
+ "as_of": "2026-12-25",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "momentum",
      "label": "Momentum",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-25",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2026-12-25T12:37:58Z",
+     "last_success": "2026-12-25T17:56:37Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -36,9 +36,6 @@
          }
         },
         {
-         "t": " (moved up from Improving)"
-        },
-        {
          "t": ", "
         },
         {
@@ -50,21 +47,10 @@
          }
         },
         {
-         "t": ", "
-        },
-        {
-         "name": "MSCI USA",
-         "ref": {
-          "k": "mom",
-          "chart": "equity-regions",
-          "id": "ubuj"
-         }
-        },
-        {
          "t": "."
         }
        ],
-       "text": "Leading, furthest from the centre: MSCI Europe (moved up from Improving), MSCI Pacific ex Japan, MSCI USA."
+       "text": "Leading, furthest from the centre: MSCI Europe, MSCI Pacific ex Japan."
       }
      ],
      "notes": [
@@ -102,18 +88,18 @@
       }
      ],
      "facts": {
-      "week": "2026-12-18",
+      "week": "2026-12-25",
       "benchmark": "MSCI ACWI",
       "leading": [
        {
         "id": "eunk",
         "label": "MSCI Europe",
         "quadrant": "Leading",
-        "x": 100.3733,
-        "y": 109.0752,
-        "distance": 9.0829,
-        "prev_quadrant": "Improving",
-        "moved_up": true,
+        "x": 100.5615,
+        "y": 108.4236,
+        "distance": 8.4423,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
         "ref": {
          "k": "mom",
          "chart": "equity-regions",
@@ -124,30 +110,15 @@
         "id": "sxr1",
         "label": "MSCI Pacific ex Japan",
         "quadrant": "Leading",
-        "x": 100.7811,
-        "y": 108.0472,
-        "distance": 8.085,
+        "x": 100.7034,
+        "y": 106.5944,
+        "distance": 6.6318,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
          "k": "mom",
          "chart": "equity-regions",
          "id": "sxr1"
-        }
-       },
-       {
-        "id": "ubuj",
-        "label": "MSCI USA",
-        "quadrant": "Leading",
-        "x": 100.8408,
-        "y": 102.7666,
-        "distance": 2.8915,
-        "prev_quadrant": "Leading",
-        "moved_up": false,
-        "ref": {
-         "k": "mom",
-         "chart": "equity-regions",
-         "id": "ubuj"
         }
        }
       ],
@@ -175,10 +146,10 @@
     {
      "id": "momentum",
      "label": "Momentum",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-25",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2026-12-25T12:37:58Z",
+     "last_success": "2026-12-25T17:56:37Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -274,16 +245,16 @@
       }
      ],
      "facts": {
-      "week": "2026-12-18",
+      "week": "2026-12-25",
       "benchmark": "MSCI ACWI",
       "leading": [
        {
         "id": "qdv5",
         "label": "MSCI India",
         "quadrant": "Leading",
-        "x": 105.6533,
-        "y": 114.4001,
-        "distance": 15.4701,
+        "x": 106.7105,
+        "y": 112.0568,
+        "distance": 13.7985,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -296,9 +267,9 @@
         "id": "saus",
         "label": "MSCI Australia",
         "quadrant": "Leading",
-        "x": 101.2478,
-        "y": 115.0749,
-        "distance": 15.1265,
+        "x": 101.2494,
+        "y": 112.6209,
+        "distance": 12.6826,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -311,9 +282,9 @@
         "id": "sxrw",
         "label": "FTSE 100",
         "quadrant": "Leading",
-        "x": 102.5255,
-        "y": 114.4662,
-        "distance": 14.685,
+        "x": 102.4971,
+        "y": 111.7328,
+        "distance": 11.9956,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {

@@ -3,8 +3,8 @@
  "page": "us-sectors",
  "topic": "momentum",
  "job": "markets",
- "generated_at": "2026-12-25T12:37:58Z",
- "as_of": "2026-12-18",
+ "generated_at": "2026-12-25T17:56:37Z",
+ "as_of": "2026-12-25",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "momentum",
      "label": "Momentum",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-25",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2026-12-25T12:37:58Z",
+     "last_success": "2026-12-25T17:56:37Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -76,16 +76,16 @@
       }
      ],
      "facts": {
-      "week": "2026-12-18",
+      "week": "2026-12-25",
       "benchmark": "S&P 500",
       "leading": [
        {
         "id": "qdvg",
         "label": "Health Care",
         "quadrant": "Leading",
-        "x": 109.5194,
-        "y": 119.1252,
-        "distance": 21.3633,
+        "x": 109.4156,
+        "y": 114.1804,
+        "distance": 17.0217,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -98,9 +98,9 @@
         "id": "2b7b",
         "label": "Materials",
         "quadrant": "Leading",
-        "x": 101.9735,
-        "y": 115.7654,
-        "distance": 15.8884,
+        "x": 102.0571,
+        "y": 113.2588,
+        "distance": 13.4174,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -113,9 +113,9 @@
         "id": "2b7d",
         "label": "Cons. Staples",
         "quadrant": "Leading",
-        "x": 107.9077,
-        "y": 112.8324,
-        "distance": 15.0732,
+        "x": 108.2094,
+        "y": 110.5881,
+        "distance": 13.3978,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
