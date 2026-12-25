@@ -1,146 +1,146 @@
 {
- "schema_version": 1,
- "generated_at": "2026-12-25T02:44:45Z",
- "run": {
-  "workflow": "volatility",
-  "run_id": 51711549528,
-  "run_url": "https://github.com/vlaranjo/vasconomics-dashboard-data/actions/runs/51711549528",
-  "started_at": "2026-12-25T02:44:45Z",
-  "finished_at": "2026-12-25T02:45:13Z"
- },
- "sources": {
-  "yahoo_markets": {
-   "last_attempt": "2026-12-24T23:48:07Z",
-   "last_success": "2026-12-24T23:48:07Z",
-   "ok": false,
-   "expected_cadence_hours": 24,
-   "stale": true,
-   "items_ok": 106,
-   "items_total": 112,
-   "failed": [
-    "DBX5.DE: DBX5.DE: +1984.4% on 2026-12-03 is above 25.0% and the date is not in validation.jump_exceptions",
-    "asset-classes/EPRA.PA: newest bar 2026-12-23 is older than the published 2026-12-24",
-    "asset-classes/PEU.PA: newest bar 2026-12-23 is older than the published 2026-12-24",
-    "equity-regions/ALAT.PA: newest bar 2026-12-23 is older than the published 2026-12-24",
-    "fixed-income/IBCI.AS: newest bar 2026-12-23 is older than the published 2026-12-24",
-    "MUNI.MI: last close 2026-12-07 is older than the 5-day limit; kept, marked stale",
-    "momentum/equity-regions: LCUJ.DE: LCUJ.DE: +17219.6% on 2026-12-18 is above 25.0% and the date is not in validation.jump_exceptions",
-    "momentum/equity-countries: LCUJ.DE: LCUJ.DE: +17219.6% on 2026-12-18 is above 25.0% and the date is not in validation.jump_exceptions",
-    "momentum/equity-countries: DBX5.DE: DBX5.DE: +1984.4% on 2026-12-03 is above 25.0% and the date is not in validation.jump_exceptions"
-   ]
+  "schema_version": 1,
+  "generated_at": "2026-12-25T02:44:45Z",
+  "run": {
+    "workflow": "volatility",
+    "run_id": 51711549528,
+    "run_url": "https://github.com/vlaranjo/vasconomics-dashboard-data/actions/runs/51711549528",
+    "started_at": "2026-12-25T02:44:45Z",
+    "finished_at": "2026-12-25T02:45:13Z"
   },
-  "worldperatio": {
-   "last_attempt": "2026-12-20T09:14:28Z",
-   "last_success": "2026-12-20T09:14:28Z",
-   "ok": true,
-   "expected_cadence_hours": 168,
-   "stale": false,
-   "items_ok": 34,
-   "items_total": 34,
-   "failed": [],
-   "max_month_change_pct": 25.0,
-   "held_back": [
-    {
-     "slug": "emerging-markets",
-     "name": "MSCI Emerging Markets",
-     "month": "2026-12",
-     "value": 4.2452,
-     "reference": 14.4137,
-     "reference_month": "2026-11",
-     "change_pct": -70.5,
-     "kind": "provisional_current_month",
-     "kept": null
+  "sources": {
+    "yahoo_markets": {
+      "last_attempt": "2026-12-25T02:44:31Z",
+      "last_success": "2026-12-25T02:44:31Z",
+      "ok": false,
+      "expected_cadence_hours": 24,
+      "stale": true,
+      "items_ok": 106,
+      "items_total": 112,
+      "failed": [
+        "DBX5.DE: DBX5.DE: +1984.4% on 2026-12-03 is above 25.0% and the date is not in validation.jump_exceptions",
+        "asset-classes/EPRA.PA: newest bar 2026-12-23 is older than the published 2026-12-24",
+        "asset-classes/PEU.PA: newest bar 2026-12-23 is older than the published 2026-12-24",
+        "equity-regions/ALAT.PA: newest bar 2026-12-23 is older than the published 2026-12-24",
+        "fixed-income/IBCI.AS: newest bar 2026-12-23 is older than the published 2026-12-24",
+        "MUNI.MI: last close 2026-12-07 is older than the 5-day limit; kept, marked stale",
+        "momentum/equity-regions: LCUJ.DE: LCUJ.DE: +17219.6% on 2026-12-18 is above 25.0% and the date is not in validation.jump_exceptions",
+        "momentum/equity-countries: LCUJ.DE: LCUJ.DE: +17219.6% on 2026-12-18 is above 25.0% and the date is not in validation.jump_exceptions",
+        "momentum/equity-countries: DBX5.DE: DBX5.DE: +1984.4% on 2026-12-03 is above 25.0% and the date is not in validation.jump_exceptions"
+      ]
     },
-    {
-     "slug": "latin-america",
-     "name": "FTSE Latin America RIC Capped",
-     "month": "2026-12",
-     "value": 0.4344,
-     "reference": 10.3716,
-     "reference_month": "2026-11",
-     "change_pct": -95.8,
-     "kind": "provisional_current_month",
-     "kept": null
+    "worldperatio": {
+      "last_attempt": "2026-12-20T09:14:28Z",
+      "last_success": "2026-12-20T09:14:28Z",
+      "ok": true,
+      "expected_cadence_hours": 168,
+      "stale": false,
+      "items_ok": 34,
+      "items_total": 34,
+      "failed": [],
+      "max_month_change_pct": 25.0,
+      "held_back": [
+        {
+          "slug": "emerging-markets",
+          "name": "MSCI Emerging Markets",
+          "month": "2026-12",
+          "value": 4.2452,
+          "reference": 14.4137,
+          "reference_month": "2026-11",
+          "change_pct": -70.5,
+          "kind": "provisional_current_month",
+          "kept": null
+        },
+        {
+          "slug": "latin-america",
+          "name": "FTSE Latin America RIC Capped",
+          "month": "2026-12",
+          "value": 0.4344,
+          "reference": 10.3716,
+          "reference_month": "2026-11",
+          "change_pct": -95.8,
+          "kind": "provisional_current_month",
+          "kept": null
+        },
+        {
+          "slug": "united-kingdom",
+          "name": "MSCI United Kingdom",
+          "month": "2026-12",
+          "value": 12.2215,
+          "reference": 16.4159,
+          "reference_month": "2026-11",
+          "change_pct": -25.6,
+          "kind": "provisional_current_month",
+          "kept": null
+        },
+        {
+          "slug": "brazil",
+          "name": "MSCI Brazil",
+          "month": "2026-12",
+          "value": 0.2477,
+          "reference": 10.7987,
+          "reference_month": "2026-11",
+          "change_pct": -97.7,
+          "kind": "provisional_current_month",
+          "kept": null
+        },
+        {
+          "slug": "south-korea",
+          "name": "MSCI South Korea",
+          "month": "2026-12",
+          "value": 5.7322,
+          "reference": 10.9453,
+          "reference_month": "2026-11",
+          "change_pct": -47.6,
+          "kind": "provisional_current_month",
+          "kept": null
+        },
+        {
+          "slug": "taiwan",
+          "name": "MSCI Taiwan",
+          "month": "2026-12",
+          "value": 18.9015,
+          "reference": 27.8007,
+          "reference_month": "2026-11",
+          "change_pct": -32.0,
+          "kind": "provisional_current_month",
+          "kept": null
+        },
+        {
+          "slug": "sp-500-energy",
+          "name": "S&P 500 Energy",
+          "month": "2026-12",
+          "value": 13.0867,
+          "reference": 17.6502,
+          "reference_month": "2026-11",
+          "change_pct": -25.9,
+          "kind": "provisional_current_month",
+          "kept": null
+        }
+      ]
     },
-    {
-     "slug": "united-kingdom",
-     "name": "MSCI United Kingdom",
-     "month": "2026-12",
-     "value": 12.2215,
-     "reference": 16.4159,
-     "reference_month": "2026-11",
-     "change_pct": -25.6,
-     "kind": "provisional_current_month",
-     "kept": null
+    "yield_curves": {
+      "last_attempt": "2026-12-19T12:49:55Z",
+      "last_success": "2026-12-19T12:49:55Z",
+      "ok": true,
+      "expected_cadence_hours": 168,
+      "stale": false,
+      "items_ok": 18,
+      "items_total": 18,
+      "failed": [],
+      "skipped": [],
+      "warnings": []
     },
-    {
-     "slug": "brazil",
-     "name": "MSCI Brazil",
-     "month": "2026-12",
-     "value": 0.2477,
-     "reference": 10.7987,
-     "reference_month": "2026-11",
-     "change_pct": -97.7,
-     "kind": "provisional_current_month",
-     "kept": null
-    },
-    {
-     "slug": "south-korea",
-     "name": "MSCI South Korea",
-     "month": "2026-12",
-     "value": 5.7322,
-     "reference": 10.9453,
-     "reference_month": "2026-11",
-     "change_pct": -47.6,
-     "kind": "provisional_current_month",
-     "kept": null
-    },
-    {
-     "slug": "taiwan",
-     "name": "MSCI Taiwan",
-     "month": "2026-12",
-     "value": 18.9015,
-     "reference": 27.8007,
-     "reference_month": "2026-11",
-     "change_pct": -32.0,
-     "kind": "provisional_current_month",
-     "kept": null
-    },
-    {
-     "slug": "sp-500-energy",
-     "name": "S&P 500 Energy",
-     "month": "2026-12",
-     "value": 13.0867,
-     "reference": 17.6502,
-     "reference_month": "2026-11",
-     "change_pct": -25.9,
-     "kind": "provisional_current_month",
-     "kept": null
+    "volatility": {
+      "last_attempt": "2026-12-25T02:44:45Z",
+      "last_success": "2026-12-25T02:44:45Z",
+      "ok": true,
+      "expected_cadence_hours": 24,
+      "stale": false,
+      "items_ok": 4,
+      "items_total": 4,
+      "failed": []
     }
-   ]
   },
-  "yield_curves": {
-   "last_attempt": "2026-12-19T12:49:55Z",
-   "last_success": "2026-12-19T12:49:55Z",
-   "ok": true,
-   "expected_cadence_hours": 168,
-   "stale": false,
-   "items_ok": 18,
-   "items_total": 18,
-   "failed": [],
-   "skipped": [],
-   "warnings": []
-  },
-  "volatility": {
-   "last_attempt": "2026-12-25T02:44:45Z",
-   "last_success": "2026-12-25T02:44:45Z",
-   "ok": true,
-   "expected_cadence_hours": 24,
-   "stale": false,
-   "items_ok": 4,
-   "items_total": 4,
-   "failed": []
-  }
- },
- "heartbeat": "2026-12-25T02:44:45Z"
+  "heartbeat": "2026-12-25T02:44:45Z"
 }

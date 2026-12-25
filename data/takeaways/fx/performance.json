@@ -3,8 +3,8 @@
  "page": "fx",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-24T23:48:07Z",
- "as_of": "2026-12-23",
+ "generated_at": "2026-12-25T02:44:31Z",
+ "as_of": "2026-12-24",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-24T23:48:07Z",
+     "last_success": "2026-12-25T02:44:31Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -28,23 +28,23 @@
          "t": "Highest 1W: "
         },
         {
-         "name": "EURZAR",
+         "name": "EURCLP",
          "ref": {
           "k": "row",
           "section": "fx",
-          "id": "eurzar"
+          "id": "eurclp"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+0.42%",
-         "value": 0.42,
+         "num": "+1.10%",
+         "value": 1.1,
          "src": {
           "k": "ret",
           "section": "fx",
-          "id": "eurzar",
+          "id": "eurclp",
           "lookback": "1W"
          },
          "tone": "good"
@@ -64,8 +64,8 @@
          "t": " "
         },
         {
-         "num": "+0.27%",
-         "value": 0.27,
+         "num": "+0.87%",
+         "value": 0.87,
          "src": {
           "k": "ret",
           "section": "fx",
@@ -78,7 +78,7 @@
          "t": "."
         }
        ],
-       "text": "Highest 1W: EURZAR +0.42%, EURINR +0.27%."
+       "text": "Highest 1W: EURCLP +1.10%, EURINR +0.87%."
       },
       {
        "key": "worst",
@@ -98,8 +98,8 @@
          "t": " "
         },
         {
-         "num": "−2.66%",
-         "value": -2.66,
+         "num": "−1.99%",
+         "value": -1.99,
          "src": {
           "k": "ret",
           "section": "fx",
@@ -112,23 +112,23 @@
          "t": ", "
         },
         {
-         "name": "EURCOP",
+         "name": "EURNOK",
          "ref": {
           "k": "row",
           "section": "fx",
-          "id": "eurcop"
+          "id": "eurnok"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "−2.42%",
-         "value": -2.42,
+         "num": "−1.94%",
+         "value": -1.94,
          "src": {
           "k": "ret",
           "section": "fx",
-          "id": "eurcop",
+          "id": "eurnok",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -137,7 +137,7 @@
          "t": "."
         }
        ],
-       "text": "Lowest 1W: EURBRL −2.66%, EURCOP −2.42%."
+       "text": "Lowest 1W: EURBRL −1.99%, EURNOK −1.94%."
       }
      ],
      "notes": [
@@ -155,19 +155,19 @@
       "lookback": "1W",
       "best": [
        {
-        "id": "eurzar",
-        "label": "EURZAR",
-        "value": 0.42,
+        "id": "eurclp",
+        "label": "EURCLP",
+        "value": 1.1,
         "ref": {
          "k": "row",
          "section": "fx",
-         "id": "eurzar"
+         "id": "eurclp"
         }
        },
        {
         "id": "eurinr",
         "label": "EURINR",
-        "value": 0.27,
+        "value": 0.87,
         "ref": {
          "k": "row",
          "section": "fx",
@@ -179,7 +179,7 @@
        {
         "id": "eurbrl",
         "label": "EURBRL",
-        "value": -2.66,
+        "value": -1.99,
         "ref": {
          "k": "row",
          "section": "fx",
@@ -187,13 +187,13 @@
         }
        },
        {
-        "id": "eurcop",
-        "label": "EURCOP",
-        "value": -2.42,
+        "id": "eurnok",
+        "label": "EURNOK",
+        "value": -1.94,
         "ref": {
          "k": "row",
          "section": "fx",
-         "id": "eurcop"
+         "id": "eurnok"
         }
        }
       ],
