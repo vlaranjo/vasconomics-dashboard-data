@@ -4,8 +4,8 @@
  "name": "S&P 500 Information Technology",
  "source": "worldperatio.com",
  "source_url": "https://worldperatio.com/sector/sp-500-information-technology",
- "fetched_at": "2026-12-20T09:14:28Z",
- "last_success": "2026-12-20T09:14:28Z",
+ "fetched_at": "2026-12-27T10:01:58Z",
+ "last_success": "2026-12-27T10:01:58Z",
  "stale": false,
  "stale_reason": null,
  "frequency": "monthly",
@@ -1544,7 +1544,7 @@
   ],
   [
    "2026-12",
-   26.0865
+   25.9764
   ]
  ]
 }
