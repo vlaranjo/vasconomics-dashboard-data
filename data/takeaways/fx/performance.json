@@ -3,8 +3,8 @@
  "page": "fx",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-26T16:58:23Z",
- "as_of": "2026-12-24",
+ "generated_at": "2026-12-29T13:58:56Z",
+ "as_of": "2026-12-28",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-28",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-26T16:58:23Z",
+     "last_success": "2026-12-29T13:58:56Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -26,31 +26,6 @@
        "parts": [
         {
          "t": "Highest 1W: "
-        },
-        {
-         "name": "EURCLP",
-         "ref": {
-          "k": "row",
-          "section": "fx",
-          "id": "eurclp"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+1.10%",
-         "value": 1.1,
-         "src": {
-          "k": "ret",
-          "section": "fx",
-          "id": "eurclp",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "EURINR",
@@ -64,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+0.87%",
-         "value": 0.87,
+         "num": "+1.05%",
+         "value": 1.05,
          "src": {
           "k": "ret",
           "section": "fx",
@@ -75,10 +50,35 @@
          "tone": "good"
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "EURJPY",
+         "ref": {
+          "k": "row",
+          "section": "fx",
+          "id": "eurjpy"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+0.31%",
+         "value": 0.31,
+         "src": {
+          "k": "ret",
+          "section": "fx",
+          "id": "eurjpy",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Highest 1W: EURCLP +1.10%, EURINR +0.87%."
+       "text": "Highest 1W: EURINR +1.05%, EURJPY +0.31%."
       },
       {
        "key": "worst",
@@ -87,23 +87,23 @@
          "t": "Lowest 1W: "
         },
         {
-         "name": "EURBRL",
+         "name": "EURCOP",
          "ref": {
           "k": "row",
           "section": "fx",
-          "id": "eurbrl"
+          "id": "eurcop"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "−1.99%",
-         "value": -1.99,
+         "num": "−1.50%",
+         "value": -1.5,
          "src": {
           "k": "ret",
           "section": "fx",
-          "id": "eurbrl",
+          "id": "eurcop",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -112,23 +112,23 @@
          "t": ", "
         },
         {
-         "name": "EURNOK",
+         "name": "EURMXN",
          "ref": {
           "k": "row",
           "section": "fx",
-          "id": "eurnok"
+          "id": "eurmxn"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "−1.94%",
-         "value": -1.94,
+         "num": "−1.06%",
+         "value": -1.06,
          "src": {
           "k": "ret",
           "section": "fx",
-          "id": "eurnok",
+          "id": "eurmxn",
           "lookback": "1W"
          },
          "tone": "bad"
@@ -137,7 +137,7 @@
          "t": "."
         }
        ],
-       "text": "Lowest 1W: EURBRL −1.99%, EURNOK −1.94%."
+       "text": "Lowest 1W: EURCOP −1.50%, EURMXN −1.06%."
       }
      ],
      "notes": [
@@ -155,45 +155,45 @@
       "lookback": "1W",
       "best": [
        {
-        "id": "eurclp",
-        "label": "EURCLP",
-        "value": 1.1,
-        "ref": {
-         "k": "row",
-         "section": "fx",
-         "id": "eurclp"
-        }
-       },
-       {
         "id": "eurinr",
         "label": "EURINR",
-        "value": 0.87,
+        "value": 1.05,
         "ref": {
          "k": "row",
          "section": "fx",
          "id": "eurinr"
         }
+       },
+       {
+        "id": "eurjpy",
+        "label": "EURJPY",
+        "value": 0.31,
+        "ref": {
+         "k": "row",
+         "section": "fx",
+         "id": "eurjpy"
+        }
        }
       ],
       "worst": [
        {
-        "id": "eurbrl",
-        "label": "EURBRL",
-        "value": -1.99,
+        "id": "eurcop",
+        "label": "EURCOP",
+        "value": -1.5,
         "ref": {
          "k": "row",
          "section": "fx",
-         "id": "eurbrl"
+         "id": "eurcop"
         }
        },
        {
-        "id": "eurnok",
-        "label": "EURNOK",
-        "value": -1.94,
+        "id": "eurmxn",
+        "label": "EURMXN",
+        "value": -1.06,
         "ref": {
          "k": "row",
          "section": "fx",
-         "id": "eurnok"
+         "id": "eurmxn"
         }
        }
       ],

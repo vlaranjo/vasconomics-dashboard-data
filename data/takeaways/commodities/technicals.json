@@ -3,8 +3,8 @@
  "page": "commodities",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-26T16:58:23Z",
- "as_of": "2026-12-23",
+ "generated_at": "2026-12-29T13:58:56Z",
+ "as_of": "2026-12-28",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-28",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-26T16:58:23Z",
+     "last_success": "2026-12-29T13:58:56Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -40,6 +40,29 @@
         }
        ],
        "text": "Latest 14-day RSI."
+      },
+      {
+       "key": "excluded",
+       "parts": [
+        {
+         "t": "Left out: "
+        },
+        {
+         "name": "Softs",
+         "ref": {
+          "k": "row",
+          "section": "commodity-sectors",
+          "id": "aigs"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Left out: Softs (stale)."
       }
      ],
      "facts": {
@@ -48,8 +71,19 @@
       "more_overbought": 0,
       "oversold": [],
       "more_oversold": 0,
-      "n": 5,
-      "excluded": []
+      "n": 4,
+      "excluded": [
+       {
+        "id": "aigs",
+        "label": "Softs",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-sectors",
+         "id": "aigs"
+        }
+       }
+      ]
      }
     }
    ]
@@ -60,10 +94,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-28",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-26T16:58:23Z",
+     "last_success": "2026-12-29T13:58:56Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -83,30 +117,6 @@
          "t": "Oversold (RSI below 30): "
         },
         {
-         "name": "Zinc",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "eznc"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "17.6",
-         "value": 17.6,
-         "src": {
-          "k": "rsi",
-          "section": "commodity-components",
-          "id": "eznc"
-         },
-         "tone": null
-        },
-        {
-         "t": ", "
-        },
-        {
          "name": "Nickel",
          "ref": {
           "k": "row",
@@ -118,36 +128,12 @@
          "t": " "
         },
         {
-         "num": "25.9",
-         "value": 25.9,
+         "num": "28.6",
+         "value": 28.6,
          "src": {
           "k": "rsi",
           "section": "commodity-components",
           "id": "enik"
-         },
-         "tone": null
-        },
-        {
-         "t": ", "
-        },
-        {
-         "name": "Aluminium",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "ealu"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "28.8",
-         "value": 28.8,
-         "src": {
-          "k": "rsi",
-          "section": "commodity-components",
-          "id": "ealu"
          },
          "tone": null
         },
@@ -166,8 +152,8 @@
          "t": " "
         },
         {
-         "num": "29.8",
-         "value": 29.8,
+         "num": "29.6",
+         "value": 29.6,
          "src": {
           "k": "rsi",
           "section": "commodity-components",
@@ -179,7 +165,7 @@
          "t": "."
         }
        ],
-       "text": "Oversold (RSI below 30): Zinc 17.6, Nickel 25.9, Aluminium 28.8, Wheat 29.8."
+       "text": "Oversold (RSI below 30): Nickel 28.6, Wheat 29.6."
       }
      ],
      "notes": [
@@ -191,6 +177,29 @@
         }
        ],
        "text": "Latest 14-day RSI."
+      },
+      {
+       "key": "excluded",
+       "parts": [
+        {
+         "t": "Left out: "
+        },
+        {
+         "name": "Zinc",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "eznc"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Left out: Zinc (stale)."
       }
      ],
      "facts": {
@@ -199,19 +208,9 @@
       "more_overbought": 0,
       "oversold": [
        {
-        "id": "eznc",
-        "label": "Zinc",
-        "rsi": 17.6,
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "eznc"
-        }
-       },
-       {
         "id": "enik",
         "label": "Nickel",
-        "rsi": 25.9,
+        "rsi": 28.6,
         "ref": {
          "k": "row",
          "section": "commodity-components",
@@ -219,19 +218,9 @@
         }
        },
        {
-        "id": "ealu",
-        "label": "Aluminium",
-        "rsi": 28.8,
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "ealu"
-        }
-       },
-       {
         "id": "ewat",
         "label": "Wheat",
-        "rsi": 29.8,
+        "rsi": 29.6,
         "ref": {
          "k": "row",
          "section": "commodity-components",
@@ -240,8 +229,19 @@
        }
       ],
       "more_oversold": 0,
-      "n": 15,
-      "excluded": []
+      "n": 14,
+      "excluded": [
+       {
+        "id": "eznc",
+        "label": "Zinc",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "eznc"
+        }
+       }
+      ]
      }
     }
    ]
