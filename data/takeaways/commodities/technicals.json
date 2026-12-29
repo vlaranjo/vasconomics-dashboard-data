@@ -3,8 +3,8 @@
  "page": "commodities",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-29T13:58:56Z",
- "as_of": "2026-12-28",
+ "generated_at": "2026-12-29T19:08:47Z",
+ "as_of": "2026-12-29",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-28",
+     "as_of": "2026-12-29",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-29T13:58:56Z",
+     "last_success": "2026-12-29T19:08:47Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -94,10 +94,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-28",
+     "as_of": "2026-12-29",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-29T13:58:56Z",
+     "last_success": "2026-12-29T19:08:47Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -128,8 +128,8 @@
          "t": " "
         },
         {
-         "num": "28.6",
-         "value": 28.6,
+         "num": "26.7",
+         "value": 26.7,
          "src": {
           "k": "rsi",
           "section": "commodity-components",
@@ -141,23 +141,23 @@
          "t": ", "
         },
         {
-         "name": "Wheat",
+         "name": "Aluminium",
          "ref": {
           "k": "row",
           "section": "commodity-components",
-          "id": "ewat"
+          "id": "ealu"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "29.6",
-         "value": 29.6,
+         "num": "27.1",
+         "value": 27.1,
          "src": {
           "k": "rsi",
           "section": "commodity-components",
-          "id": "ewat"
+          "id": "ealu"
          },
          "tone": null
         },
@@ -165,7 +165,7 @@
          "t": "."
         }
        ],
-       "text": "Oversold (RSI below 30): Nickel 28.6, Wheat 29.6."
+       "text": "Oversold (RSI below 30): Nickel 26.7, Aluminium 27.1."
       }
      ],
      "notes": [
@@ -210,7 +210,7 @@
        {
         "id": "enik",
         "label": "Nickel",
-        "rsi": 28.6,
+        "rsi": 26.7,
         "ref": {
          "k": "row",
          "section": "commodity-components",
@@ -218,13 +218,13 @@
         }
        },
        {
-        "id": "ewat",
-        "label": "Wheat",
-        "rsi": 29.6,
+        "id": "ealu",
+        "label": "Aluminium",
+        "rsi": 27.1,
         "ref": {
          "k": "row",
          "section": "commodity-components",
-         "id": "ewat"
+         "id": "ealu"
         }
        }
       ],

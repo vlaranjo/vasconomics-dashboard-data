@@ -3,8 +3,8 @@
  "page": "commodities",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-29T13:58:56Z",
- "as_of": "2026-12-28",
+ "generated_at": "2026-12-29T19:08:47Z",
+ "as_of": "2026-12-29",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-28",
+     "as_of": "2026-12-29",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-29T13:58:56Z",
+     "last_success": "2026-12-29T19:08:47Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -26,31 +26,6 @@
        "parts": [
         {
          "t": "Best 1W: "
-        },
-        {
-         "name": "Industrial Metals",
-         "ref": {
-          "k": "row",
-          "section": "commodity-sectors",
-          "id": "eimt"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "−0.53%",
-         "value": -0.53,
-         "src": {
-          "k": "ret",
-          "section": "commodity-sectors",
-          "id": "eimt",
-          "lookback": "1W"
-         },
-         "tone": "bad"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "Precious Metals",
@@ -64,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "−0.81%",
-         "value": -0.81,
+         "num": "−0.33%",
+         "value": -0.33,
          "src": {
           "k": "ret",
           "section": "commodity-sectors",
@@ -75,16 +50,7 @@
          "tone": "bad"
         },
         {
-         "t": "."
-        }
-       ],
-       "text": "Best 1W: Industrial Metals −0.53%, Precious Metals −0.81%."
-      },
-      {
-       "key": "worst",
-       "parts": [
-        {
-         "t": "Worst 1W: "
+         "t": ", "
         },
         {
          "name": "Agriculture",
@@ -98,8 +64,8 @@
          "t": " "
         },
         {
-         "num": "−2.65%",
-         "value": -2.65,
+         "num": "−0.36%",
+         "value": -0.36,
          "src": {
           "k": "ret",
           "section": "commodity-sectors",
@@ -109,7 +75,16 @@
          "tone": "bad"
         },
         {
-         "t": ", "
+         "t": "."
+        }
+       ],
+       "text": "Best 1W: Precious Metals −0.33%, Agriculture −0.36%."
+      },
+      {
+       "key": "worst",
+       "parts": [
+        {
+         "t": "Worst 1W: "
         },
         {
          "name": "Energy",
@@ -123,8 +98,8 @@
          "t": " "
         },
         {
-         "num": "−1.72%",
-         "value": -1.72,
+         "num": "−5.02%",
+         "value": -5.02,
          "src": {
           "k": "ret",
           "section": "commodity-sectors",
@@ -134,10 +109,35 @@
          "tone": "bad"
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "Industrial Metals",
+         "ref": {
+          "k": "row",
+          "section": "commodity-sectors",
+          "id": "eimt"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−1.15%",
+         "value": -1.15,
+         "src": {
+          "k": "ret",
+          "section": "commodity-sectors",
+          "id": "eimt",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Worst 1W: Agriculture −2.65%, Energy −1.72%."
+       "text": "Worst 1W: Energy −5.02%, Industrial Metals −1.15%."
       }
      ],
      "notes": [
@@ -169,45 +169,45 @@
       "lookback": "1W",
       "best": [
        {
-        "id": "eimt",
-        "label": "Industrial Metals",
-        "value": -0.53,
-        "ref": {
-         "k": "row",
-         "section": "commodity-sectors",
-         "id": "eimt"
-        }
-       },
-       {
         "id": "aigp",
         "label": "Precious Metals",
-        "value": -0.81,
+        "value": -0.33,
         "ref": {
          "k": "row",
          "section": "commodity-sectors",
          "id": "aigp"
         }
-       }
-      ],
-      "worst": [
+       },
        {
         "id": "aiga",
         "label": "Agriculture",
-        "value": -2.65,
+        "value": -0.36,
         "ref": {
          "k": "row",
          "section": "commodity-sectors",
          "id": "aiga"
         }
-       },
+       }
+      ],
+      "worst": [
        {
         "id": "aige",
         "label": "Energy",
-        "value": -1.72,
+        "value": -5.02,
         "ref": {
          "k": "row",
          "section": "commodity-sectors",
          "id": "aige"
+        }
+       },
+       {
+        "id": "eimt",
+        "label": "Industrial Metals",
+        "value": -1.15,
+        "ref": {
+         "k": "row",
+         "section": "commodity-sectors",
+         "id": "eimt"
         }
        }
       ],
@@ -234,10 +234,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-28",
+     "as_of": "2026-12-29",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-29T13:58:56Z",
+     "last_success": "2026-12-29T19:08:47Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -259,8 +259,8 @@
          "t": " "
         },
         {
-         "num": "+4.03%",
-         "value": 4.03,
+         "num": "+6.20%",
+         "value": 6.2,
          "src": {
           "k": "ret",
           "section": "commodity-components",
@@ -273,11 +273,11 @@
          "t": ", "
         },
         {
-         "name": "Soybeans",
+         "name": "Corn",
          "ref": {
           "k": "row",
           "section": "commodity-components",
-          "id": "esoy"
+          "id": "ecrn"
          }
         },
         {
@@ -289,7 +289,7 @@
          "src": {
           "k": "ret",
           "section": "commodity-components",
-          "id": "esoy",
+          "id": "ecrn",
           "lookback": "1W"
          },
          "tone": "good"
@@ -298,38 +298,13 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: Platinum +4.03%, Soybeans +1.02%."
+       "text": "Best 1W: Platinum +6.20%, Corn +1.02%."
       },
       {
        "key": "worst",
        "parts": [
         {
          "t": "Worst 1W: "
-        },
-        {
-         "name": "Cotton",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "ectn"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "−5.98%",
-         "value": -5.98,
-         "src": {
-          "k": "ret",
-          "section": "commodity-components",
-          "id": "ectn",
-          "lookback": "1W"
-         },
-         "tone": "bad"
-        },
-        {
-         "t": ", "
         },
         {
          "name": "Natural Gas",
@@ -343,8 +318,8 @@
          "t": " "
         },
         {
-         "num": "−4.17%",
-         "value": -4.17,
+         "num": "−8.48%",
+         "value": -8.48,
          "src": {
           "k": "ret",
           "section": "commodity-components",
@@ -354,10 +329,35 @@
          "tone": "bad"
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "Cotton",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "ectn"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "−7.18%",
+         "value": -7.18,
+         "src": {
+          "k": "ret",
+          "section": "commodity-components",
+          "id": "ectn",
+          "lookback": "1W"
+         },
+         "tone": "bad"
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Worst 1W: Cotton −5.98%, Natural Gas −4.17%."
+       "text": "Worst 1W: Natural Gas −8.48%, Cotton −7.18%."
       }
      ],
      "notes": [
@@ -391,7 +391,7 @@
        {
         "id": "phpt",
         "label": "Platinum",
-        "value": 4.03,
+        "value": 6.2,
         "ref": {
          "k": "row",
          "section": "commodity-components",
@@ -399,35 +399,35 @@
         }
        },
        {
-        "id": "esoy",
-        "label": "Soybeans",
+        "id": "ecrn",
+        "label": "Corn",
         "value": 1.02,
         "ref": {
          "k": "row",
          "section": "commodity-components",
-         "id": "esoy"
+         "id": "ecrn"
         }
        }
       ],
       "worst": [
        {
-        "id": "ectn",
-        "label": "Cotton",
-        "value": -5.98,
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "ectn"
-        }
-       },
-       {
         "id": "engs",
         "label": "Natural Gas",
-        "value": -4.17,
+        "value": -8.48,
         "ref": {
          "k": "row",
          "section": "commodity-components",
          "id": "engs"
+        }
+       },
+       {
+        "id": "ectn",
+        "label": "Cotton",
+        "value": -7.18,
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "ectn"
         }
        }
       ],

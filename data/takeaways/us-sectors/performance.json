@@ -3,8 +3,8 @@
  "page": "us-sectors",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-29T13:58:56Z",
- "as_of": "2026-12-28",
+ "generated_at": "2026-12-29T19:08:47Z",
+ "as_of": "2026-12-29",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-28",
+     "as_of": "2026-12-29",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-29T13:58:56Z",
+     "last_success": "2026-12-29T19:08:47Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -39,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+3.39%",
-         "value": 3.39,
+         "num": "+2.64%",
+         "value": 2.64,
          "src": {
           "k": "ret",
           "section": "us-sectors",
@@ -51,40 +51,6 @@
         },
         {
          "t": ", "
-        },
-        {
-         "name": "Cons. Staples",
-         "ref": {
-          "k": "row",
-          "section": "us-sectors",
-          "id": "2b7d"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+2.98%",
-         "value": 2.98,
-         "src": {
-          "k": "ret",
-          "section": "us-sectors",
-          "id": "2b7d",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
-         "t": "."
-        }
-       ],
-       "text": "Best 1W: Energy +3.39%, Cons. Staples +2.98%."
-      },
-      {
-       "key": "worst",
-       "parts": [
-        {
-         "t": "Worst 1W: "
         },
         {
          "name": "Technology",
@@ -98,15 +64,49 @@
          "t": " "
         },
         {
-         "num": "−0.29%",
-         "value": -0.29,
+         "num": "+2.41%",
+         "value": 2.41,
          "src": {
           "k": "ret",
           "section": "us-sectors",
           "id": "qdve",
           "lookback": "1W"
          },
-         "tone": "bad"
+         "tone": "good"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Best 1W: Energy +2.64%, Technology +2.41%."
+      },
+      {
+       "key": "worst",
+       "parts": [
+        {
+         "t": "Worst 1W: "
+        },
+        {
+         "name": "Communications",
+         "ref": {
+          "k": "row",
+          "section": "us-sectors",
+          "id": "iu5c"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+0.91%",
+         "value": 0.91,
+         "src": {
+          "k": "ret",
+          "section": "us-sectors",
+          "id": "iu5c",
+          "lookback": "1W"
+         },
+         "tone": "good"
         },
         {
          "t": ", "
@@ -123,8 +123,8 @@
          "t": " "
         },
         {
-         "num": "+0.78%",
-         "value": 0.78,
+         "num": "+0.95%",
+         "value": 0.95,
          "src": {
           "k": "ret",
           "section": "us-sectors",
@@ -137,7 +137,7 @@
          "t": "."
         }
        ],
-       "text": "Worst 1W: Technology −0.29%, Cons. Discretionary +0.78%."
+       "text": "Worst 1W: Communications +0.91%, Cons. Discretionary +0.95%."
       }
      ],
      "notes": [],
@@ -147,7 +147,7 @@
        {
         "id": "qdvf",
         "label": "Energy",
-        "value": 3.39,
+        "value": 2.64,
         "ref": {
          "k": "row",
          "section": "us-sectors",
@@ -155,31 +155,31 @@
         }
        },
        {
-        "id": "2b7d",
-        "label": "Cons. Staples",
-        "value": 2.98,
-        "ref": {
-         "k": "row",
-         "section": "us-sectors",
-         "id": "2b7d"
-        }
-       }
-      ],
-      "worst": [
-       {
         "id": "qdve",
         "label": "Technology",
-        "value": -0.29,
+        "value": 2.41,
         "ref": {
          "k": "row",
          "section": "us-sectors",
          "id": "qdve"
         }
+       }
+      ],
+      "worst": [
+       {
+        "id": "iu5c",
+        "label": "Communications",
+        "value": 0.91,
+        "ref": {
+         "k": "row",
+         "section": "us-sectors",
+         "id": "iu5c"
+        }
        },
        {
         "id": "qdvk",
         "label": "Cons. Discretionary",
-        "value": 0.78,
+        "value": 0.95,
         "ref": {
          "k": "row",
          "section": "us-sectors",
