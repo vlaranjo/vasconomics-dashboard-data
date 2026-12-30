@@ -3,8 +3,8 @@
  "page": "commodities",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-30T13:10:49Z",
- "as_of": "2026-12-29",
+ "generated_at": "2026-12-30T18:43:10Z",
+ "as_of": "2026-12-30",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-30T13:10:49Z",
+     "last_success": "2026-12-30T18:43:10Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -60,10 +60,10 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-30T13:10:49Z",
+     "last_success": "2026-12-30T18:43:10Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -83,30 +83,6 @@
          "t": "Oversold (RSI below 30): "
         },
         {
-         "name": "Zinc",
-         "ref": {
-          "k": "row",
-          "section": "commodity-components",
-          "id": "eznc"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "17.6",
-         "value": 17.6,
-         "src": {
-          "k": "rsi",
-          "section": "commodity-components",
-          "id": "eznc"
-         },
-         "tone": null
-        },
-        {
-         "t": ", "
-        },
-        {
          "name": "Nickel",
          "ref": {
           "k": "row",
@@ -118,8 +94,8 @@
          "t": " "
         },
         {
-         "num": "26.7",
-         "value": 26.7,
+         "num": "24.0",
+         "value": 24.0,
          "src": {
           "k": "rsi",
           "section": "commodity-components",
@@ -155,7 +131,7 @@
          "t": "."
         }
        ],
-       "text": "Oversold (RSI below 30): Zinc 17.6, Nickel 26.7, Aluminium 27.1."
+       "text": "Oversold (RSI below 30): Nickel 24.0, Aluminium 27.1."
       }
      ],
      "notes": [
@@ -167,6 +143,43 @@
         }
        ],
        "text": "Latest 14-day RSI."
+      },
+      {
+       "key": "excluded",
+       "parts": [
+        {
+         "t": "Left out: "
+        },
+        {
+         "name": "Soybeans",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "esoy"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "Zinc",
+         "ref": {
+          "k": "row",
+          "section": "commodity-components",
+          "id": "eznc"
+         }
+        },
+        {
+         "t": " (stale)"
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Left out: Soybeans (stale), Zinc (stale)."
       }
      ],
      "facts": {
@@ -175,19 +188,9 @@
       "more_overbought": 0,
       "oversold": [
        {
-        "id": "eznc",
-        "label": "Zinc",
-        "rsi": 17.6,
-        "ref": {
-         "k": "row",
-         "section": "commodity-components",
-         "id": "eznc"
-        }
-       },
-       {
         "id": "enik",
         "label": "Nickel",
-        "rsi": 26.7,
+        "rsi": 24.0,
         "ref": {
          "k": "row",
          "section": "commodity-components",
@@ -206,8 +209,29 @@
        }
       ],
       "more_oversold": 0,
-      "n": 15,
-      "excluded": []
+      "n": 13,
+      "excluded": [
+       {
+        "id": "esoy",
+        "label": "Soybeans",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "esoy"
+        }
+       },
+       {
+        "id": "eznc",
+        "label": "Zinc",
+        "reason": "stale",
+        "ref": {
+         "k": "row",
+         "section": "commodity-components",
+         "id": "eznc"
+        }
+       }
+      ]
      }
     }
    ]

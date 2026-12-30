@@ -3,8 +3,8 @@
  "page": "eu-sectors",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2026-12-30T13:10:49Z",
- "as_of": "2026-12-29",
+ "generated_at": "2026-12-30T18:43:10Z",
+ "as_of": "2026-12-30",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "performance",
      "label": "Performance",
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-30T13:10:49Z",
+     "last_success": "2026-12-30T18:43:10Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -39,8 +39,8 @@
          "t": " "
         },
         {
-         "num": "+3.53%",
-         "value": 3.53,
+         "num": "+3.97%",
+         "value": 3.97,
          "src": {
           "k": "ret",
           "section": "eu-sectors",
@@ -53,23 +53,23 @@
          "t": ", "
         },
         {
-         "name": "Technology",
+         "name": "Energy",
          "ref": {
           "k": "row",
           "section": "eu-sectors",
-          "id": "stkx"
+          "id": "stnx"
          }
         },
         {
          "t": " "
         },
         {
-         "num": "+2.43%",
-         "value": 2.43,
+         "num": "+2.42%",
+         "value": 2.42,
          "src": {
           "k": "ret",
           "section": "eu-sectors",
-          "id": "stkx",
+          "id": "stnx",
           "lookback": "1W"
          },
          "tone": "good"
@@ -78,13 +78,38 @@
          "t": "."
         }
        ],
-       "text": "Best 1W: Materials +3.53%, Technology +2.43%."
+       "text": "Best 1W: Materials +3.97%, Energy +2.42%."
       },
       {
        "key": "worst",
        "parts": [
         {
          "t": "Worst 1W: "
+        },
+        {
+         "name": "Cons. Staples",
+         "ref": {
+          "k": "row",
+          "section": "eu-sectors",
+          "id": "stsx"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "+0.28%",
+         "value": 0.28,
+         "src": {
+          "k": "ret",
+          "section": "eu-sectors",
+          "id": "stsx",
+          "lookback": "1W"
+         },
+         "tone": "good"
+        },
+        {
+         "t": ", "
         },
         {
          "name": "Utilities",
@@ -98,8 +123,8 @@
          "t": " "
         },
         {
-         "num": "+0.90%",
-         "value": 0.9,
+         "num": "+0.30%",
+         "value": 0.3,
          "src": {
           "k": "ret",
           "section": "eu-sectors",
@@ -109,35 +134,10 @@
          "tone": "good"
         },
         {
-         "t": ", "
-        },
-        {
-         "name": "Communications",
-         "ref": {
-          "k": "row",
-          "section": "eu-sectors",
-          "id": "sttx"
-         }
-        },
-        {
-         "t": " "
-        },
-        {
-         "num": "+0.92%",
-         "value": 0.92,
-         "src": {
-          "k": "ret",
-          "section": "eu-sectors",
-          "id": "sttx",
-          "lookback": "1W"
-         },
-         "tone": "good"
-        },
-        {
          "t": "."
         }
        ],
-       "text": "Worst 1W: Utilities +0.90%, Communications +0.92%."
+       "text": "Worst 1W: Cons. Staples +0.28%, Utilities +0.30%."
       }
      ],
      "notes": [],
@@ -147,7 +147,7 @@
        {
         "id": "stpx",
         "label": "Materials",
-        "value": 3.53,
+        "value": 3.97,
         "ref": {
          "k": "row",
          "section": "eu-sectors",
@@ -155,35 +155,35 @@
         }
        },
        {
-        "id": "stkx",
-        "label": "Technology",
-        "value": 2.43,
+        "id": "stnx",
+        "label": "Energy",
+        "value": 2.42,
         "ref": {
          "k": "row",
          "section": "eu-sectors",
-         "id": "stkx"
+         "id": "stnx"
         }
        }
       ],
       "worst": [
        {
+        "id": "stsx",
+        "label": "Cons. Staples",
+        "value": 0.28,
+        "ref": {
+         "k": "row",
+         "section": "eu-sectors",
+         "id": "stsx"
+        }
+       },
+       {
         "id": "stux",
         "label": "Utilities",
-        "value": 0.9,
+        "value": 0.3,
         "ref": {
          "k": "row",
          "section": "eu-sectors",
          "id": "stux"
-        }
-       },
-       {
-        "id": "sttx",
-        "label": "Communications",
-        "value": 0.92,
-        "ref": {
-         "k": "row",
-         "section": "eu-sectors",
-         "id": "sttx"
         }
        }
       ],

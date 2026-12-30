@@ -4,8 +4,8 @@
  "title": "European sectors",
  "page": "eu-sectors",
  "kind": "funds",
- "generated_at": "2026-12-30T13:10:49Z",
- "as_of": "2026-12-29",
+ "generated_at": "2026-12-30T18:43:10Z",
+ "as_of": "2026-12-30",
  "lookbacks": [
   "1D",
   "1W",
@@ -30,59 +30,59 @@
    "hedged": false,
    "fund_name": "State Street SPDR MSCI Europe Communication Services UCITS ETF",
    "first_close": "2015-01-08",
-   "last_close": "2026-12-29",
+   "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-30T13:10:49Z",
+   "last_success": "2026-12-30T18:43:10Z",
    "returns": {
     "1D": {
-     "value": 0.0,
-     "start": "2026-12-28",
+     "value": 0.28,
+     "start": "2026-12-29",
      "status": "ok"
     },
     "1W": {
-     "value": 0.92,
-     "start": "2026-12-22",
+     "value": 0.58,
+     "start": "2026-12-23",
      "status": "ok"
     },
     "1M": {
-     "value": 7.25,
-     "start": "2026-11-27",
+     "value": 7.56,
+     "start": "2026-11-30",
      "status": "ok"
     },
     "3M": {
-     "value": 17.43,
-     "start": "2026-09-29",
+     "value": 18.6,
+     "start": "2026-09-30",
      "status": "ok"
     },
     "6M": {
-     "value": 17.34,
-     "start": "2026-06-29",
+     "value": 20.11,
+     "start": "2026-06-30",
      "status": "ok"
     },
     "YTD": {
-     "value": 15.62,
+     "value": 15.95,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 16.18,
-     "start": "2025-12-29",
+     "value": 15.95,
+     "start": "2025-12-30",
      "status": "ok"
     },
     "2Y": {
-     "value": 24.03,
-     "start": "2024-12-27",
+     "value": 24.39,
+     "start": "2024-12-30",
      "status": "ok"
     },
     "5Y": {
-     "value": 44.02,
-     "start": "2021-12-29",
+     "value": 45.02,
+     "start": "2021-12-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 42.06,
-     "start": "2016-12-14",
+     "value": 40.35,
+     "start": "2016-12-30",
      "status": "ok"
     }
    }
@@ -101,7 +101,7 @@
    "last_close": "2026-12-29",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-30T13:10:49Z",
+   "last_success": "2026-12-30T18:43:10Z",
    "returns": {
     "1D": {
      "value": -0.33,
@@ -166,58 +166,58 @@
    "hedged": false,
    "fund_name": "State Street SPDR MSCI Europe Consumer Staples UCITS ETF",
    "first_close": "2014-12-22",
-   "last_close": "2026-12-29",
+   "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-30T13:10:49Z",
+   "last_success": "2026-12-30T18:43:10Z",
    "returns": {
     "1D": {
-     "value": -0.96,
-     "start": "2026-12-28",
+     "value": 0.38,
+     "start": "2026-12-29",
      "status": "ok"
     },
     "1W": {
-     "value": 1.68,
-     "start": "2026-12-22",
+     "value": 0.28,
+     "start": "2026-12-23",
      "status": "ok"
     },
     "1M": {
-     "value": -0.83,
-     "start": "2026-11-27",
+     "value": -0.45,
+     "start": "2026-11-30",
      "status": "ok"
     },
     "3M": {
-     "value": 15.9,
-     "start": "2026-09-29",
+     "value": 16.34,
+     "start": "2026-09-30",
      "status": "ok"
     },
     "6M": {
-     "value": 9.05,
-     "start": "2026-06-29",
+     "value": 10.45,
+     "start": "2026-06-30",
      "status": "ok"
     },
     "YTD": {
-     "value": 15.31,
+     "value": 15.75,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 15.77,
-     "start": "2025-12-29",
+     "value": 15.75,
+     "start": "2025-12-30",
      "status": "ok"
     },
     "2Y": {
-     "value": 23.39,
-     "start": "2024-12-27",
+     "value": 24.8,
+     "start": "2024-12-30",
      "status": "ok"
     },
     "5Y": {
-     "value": 11.53,
-     "start": "2021-12-29",
+     "value": 11.95,
+     "start": "2021-12-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 61.73,
+     "value": 62.34,
      "start": "2016-12-27",
      "status": "ok"
     }
@@ -234,59 +234,59 @@
    "hedged": false,
    "fund_name": "State Street SPDR MSCI Europe Energy UCITS ETF",
    "first_close": "2014-12-12",
-   "last_close": "2026-12-29",
+   "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-30T13:10:49Z",
+   "last_success": "2026-12-30T18:43:10Z",
    "returns": {
     "1D": {
-     "value": 1.52,
-     "start": "2026-12-28",
+     "value": 0.05,
+     "start": "2026-12-29",
      "status": "ok"
     },
     "1W": {
-     "value": 2.14,
-     "start": "2026-12-22",
+     "value": 2.42,
+     "start": "2026-12-23",
      "status": "ok"
     },
     "1M": {
-     "value": 5.2,
-     "start": "2026-11-27",
+     "value": 3.74,
+     "start": "2026-11-30",
      "status": "ok"
     },
     "3M": {
-     "value": 6.25,
-     "start": "2026-09-29",
+     "value": 7.16,
+     "start": "2026-09-30",
      "status": "ok"
     },
     "6M": {
-     "value": 30.05,
-     "start": "2026-06-29",
+     "value": 29.44,
+     "start": "2026-06-30",
      "status": "ok"
     },
     "YTD": {
-     "value": 55.66,
+     "value": 55.73,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 57.02,
-     "start": "2025-12-29",
+     "value": 55.73,
+     "start": "2025-12-30",
      "status": "ok"
     },
     "2Y": {
-     "value": 79.62,
-     "start": "2024-12-27",
+     "value": 78.91,
+     "start": "2024-12-30",
      "status": "ok"
     },
     "5Y": {
-     "value": 152.05,
-     "start": "2021-12-29",
+     "value": 152.78,
+     "start": "2021-12-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 171.12,
-     "start": "2016-12-29",
+     "value": 172.2,
+     "start": "2016-12-30",
      "status": "ok"
     }
    }
@@ -302,58 +302,58 @@
    "hedged": false,
    "fund_name": "State Street SPDR MSCI Europe Financials UCITS ETF",
    "first_close": "2014-12-11",
-   "last_close": "2026-12-29",
+   "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-30T13:10:49Z",
+   "last_success": "2026-12-30T18:43:10Z",
    "returns": {
     "1D": {
-     "value": 0.33,
-     "start": "2026-12-28",
+     "value": 0.1,
+     "start": "2026-12-29",
      "status": "ok"
     },
     "1W": {
-     "value": 2.25,
-     "start": "2026-12-22",
+     "value": 1.12,
+     "start": "2026-12-23",
      "status": "ok"
     },
     "1M": {
-     "value": 1.54,
-     "start": "2026-11-27",
+     "value": 1.84,
+     "start": "2026-11-30",
      "status": "ok"
     },
     "3M": {
-     "value": -1.32,
-     "start": "2026-09-29",
+     "value": -0.42,
+     "start": "2026-09-30",
      "status": "ok"
     },
     "6M": {
-     "value": 4.26,
-     "start": "2026-06-29",
+     "value": 3.38,
+     "start": "2026-06-30",
      "status": "ok"
     },
     "YTD": {
-     "value": 14.23,
+     "value": 14.35,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 15.45,
-     "start": "2025-12-29",
+     "value": 14.35,
+     "start": "2025-12-30",
      "status": "ok"
     },
     "2Y": {
-     "value": 69.34,
-     "start": "2024-12-27",
+     "value": 69.79,
+     "start": "2024-12-30",
      "status": "ok"
     },
     "5Y": {
-     "value": 152.31,
-     "start": "2021-12-29",
+     "value": 152.04,
+     "start": "2021-12-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 205.32,
+     "value": 205.63,
      "start": "2016-12-28",
      "status": "ok"
     }
@@ -370,59 +370,59 @@
    "hedged": false,
    "fund_name": "State Street SPDR MSCI Europe Health Care UCITS ETF",
    "first_close": "2014-12-10",
-   "last_close": "2026-12-29",
+   "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-30T13:10:49Z",
+   "last_success": "2026-12-30T18:43:10Z",
    "returns": {
     "1D": {
-     "value": -0.83,
-     "start": "2026-12-28",
+     "value": 0.25,
+     "start": "2026-12-29",
      "status": "ok"
     },
     "1W": {
-     "value": 1.33,
-     "start": "2026-12-22",
+     "value": 0.36,
+     "start": "2026-12-23",
      "status": "ok"
     },
     "1M": {
-     "value": 1.37,
-     "start": "2026-11-27",
+     "value": 2.1,
+     "start": "2026-11-30",
      "status": "ok"
     },
     "3M": {
-     "value": 18.08,
-     "start": "2026-09-29",
+     "value": 18.82,
+     "start": "2026-09-30",
      "status": "ok"
     },
     "6M": {
-     "value": 12.11,
-     "start": "2026-06-29",
+     "value": 12.15,
+     "start": "2026-06-30",
      "status": "ok"
     },
     "YTD": {
-     "value": 16.4,
+     "value": 16.69,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 16.42,
-     "start": "2025-12-29",
+     "value": 16.69,
+     "start": "2025-12-30",
      "status": "ok"
     },
     "2Y": {
-     "value": 24.74,
-     "start": "2024-12-27",
+     "value": 25.86,
+     "start": "2024-12-30",
      "status": "ok"
     },
     "5Y": {
-     "value": 34.93,
-     "start": "2021-12-29",
+     "value": 34.61,
+     "start": "2021-12-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 122.6,
-     "start": "2016-12-28",
+     "value": 122.84,
+     "start": "2016-12-30",
      "status": "ok"
     }
    }
@@ -438,58 +438,58 @@
    "hedged": false,
    "fund_name": "State Street SPDR MSCI Europe Industrials UCITS ETF",
    "first_close": "2014-12-16",
-   "last_close": "2026-12-29",
+   "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-30T13:10:49Z",
+   "last_success": "2026-12-30T18:43:10Z",
    "returns": {
     "1D": {
-     "value": 0.0,
-     "start": "2026-12-28",
+     "value": 0.16,
+     "start": "2026-12-29",
      "status": "ok"
     },
     "1W": {
-     "value": 2.04,
-     "start": "2026-12-22",
+     "value": 0.78,
+     "start": "2026-12-23",
      "status": "ok"
     },
     "1M": {
-     "value": 7.06,
-     "start": "2026-11-27",
+     "value": 6.73,
+     "start": "2026-11-30",
      "status": "ok"
     },
     "3M": {
-     "value": 2.57,
-     "start": "2026-09-29",
+     "value": 3.48,
+     "start": "2026-09-30",
      "status": "ok"
     },
     "6M": {
-     "value": 2.12,
-     "start": "2026-06-29",
+     "value": 0.11,
+     "start": "2026-06-30",
      "status": "ok"
     },
     "YTD": {
-     "value": 11.56,
+     "value": 11.73,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 12.39,
-     "start": "2025-12-29",
+     "value": 11.73,
+     "start": "2025-12-30",
      "status": "ok"
     },
     "2Y": {
-     "value": 39.69,
-     "start": "2024-12-27",
+     "value": 40.85,
+     "start": "2024-12-30",
      "status": "ok"
     },
     "5Y": {
-     "value": 70.38,
-     "start": "2021-12-29",
+     "value": 70.48,
+     "start": "2021-12-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 219.1,
+     "value": 219.59,
      "start": "2016-12-07",
      "status": "ok"
     }
@@ -506,58 +506,58 @@
    "hedged": false,
    "fund_name": "State Street SPDR MSCI Europe Materials UCITS ETF",
    "first_close": "2015-01-23",
-   "last_close": "2026-12-29",
+   "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-30T13:10:49Z",
+   "last_success": "2026-12-30T18:43:10Z",
    "returns": {
     "1D": {
-     "value": -0.01,
-     "start": "2026-12-28",
+     "value": 0.42,
+     "start": "2026-12-29",
      "status": "ok"
     },
     "1W": {
-     "value": 3.53,
-     "start": "2026-12-22",
+     "value": 3.97,
+     "start": "2026-12-23",
      "status": "ok"
     },
     "1M": {
-     "value": 0.53,
-     "start": "2026-11-27",
+     "value": 0.41,
+     "start": "2026-11-30",
      "status": "ok"
     },
     "3M": {
-     "value": 0.24,
-     "start": "2026-09-29",
+     "value": 0.34,
+     "start": "2026-09-30",
      "status": "ok"
     },
     "6M": {
-     "value": 3.69,
-     "start": "2026-06-29",
+     "value": 3.18,
+     "start": "2026-06-30",
      "status": "ok"
     },
     "YTD": {
-     "value": 15.87,
+     "value": 16.36,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 17.14,
-     "start": "2025-12-29",
+     "value": 16.36,
+     "start": "2025-12-30",
      "status": "ok"
     },
     "2Y": {
-     "value": 30.48,
-     "start": "2024-12-27",
+     "value": 31.78,
+     "start": "2024-12-30",
      "status": "ok"
     },
     "5Y": {
-     "value": 30.19,
-     "start": "2021-12-29",
+     "value": 30.74,
+     "start": "2021-12-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 131.9,
+     "value": 132.88,
      "start": "2016-12-22",
      "status": "ok"
     }
@@ -574,58 +574,58 @@
    "hedged": false,
    "fund_name": "State Street SPDR MSCI Europe Technology UCITS ETF",
    "first_close": "2015-01-05",
-   "last_close": "2026-12-29",
+   "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-30T13:10:49Z",
+   "last_success": "2026-12-30T18:43:10Z",
    "returns": {
     "1D": {
-     "value": 0.38,
-     "start": "2026-12-28",
+     "value": 0.24,
+     "start": "2026-12-29",
      "status": "ok"
     },
     "1W": {
-     "value": 2.43,
-     "start": "2026-12-22",
+     "value": 1.75,
+     "start": "2026-12-23",
      "status": "ok"
     },
     "1M": {
-     "value": 6.05,
-     "start": "2026-11-27",
+     "value": 4.97,
+     "start": "2026-11-30",
      "status": "ok"
     },
     "3M": {
-     "value": -11.64,
-     "start": "2026-09-29",
+     "value": -11.2,
+     "start": "2026-09-30",
      "status": "ok"
     },
     "6M": {
-     "value": -11.59,
-     "start": "2026-06-29",
+     "value": -14.5,
+     "start": "2026-06-30",
      "status": "ok"
     },
     "YTD": {
-     "value": 27.4,
+     "value": 27.7,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 27.4,
-     "start": "2025-12-29",
+     "value": 27.7,
+     "start": "2025-12-30",
      "status": "ok"
     },
     "2Y": {
-     "value": 38.29,
-     "start": "2024-12-27",
+     "value": 40.49,
+     "start": "2024-12-30",
      "status": "ok"
     },
     "5Y": {
-     "value": 47.11,
-     "start": "2021-12-29",
+     "value": 46.53,
+     "start": "2021-12-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 246.44,
+     "value": 247.26,
      "start": "2016-12-29",
      "status": "ok"
     }
@@ -642,58 +642,58 @@
    "hedged": false,
    "fund_name": "State Street SPDR MSCI Europe Utilities UCITS ETF",
    "first_close": "2014-12-23",
-   "last_close": "2026-12-29",
+   "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-30T13:10:49Z",
+   "last_success": "2026-12-30T18:43:10Z",
    "returns": {
     "1D": {
-     "value": -0.44,
-     "start": "2026-12-28",
+     "value": 0.23,
+     "start": "2026-12-29",
      "status": "ok"
     },
     "1W": {
-     "value": 0.9,
-     "start": "2026-12-22",
+     "value": 0.3,
+     "start": "2026-12-23",
      "status": "ok"
     },
     "1M": {
-     "value": 2.74,
-     "start": "2026-11-27",
+     "value": 2.39,
+     "start": "2026-11-30",
      "status": "ok"
     },
     "3M": {
-     "value": 12.95,
-     "start": "2026-09-29",
+     "value": 12.69,
+     "start": "2026-09-30",
      "status": "ok"
     },
     "6M": {
-     "value": 6.12,
-     "start": "2026-06-29",
+     "value": 6.23,
+     "start": "2026-06-30",
      "status": "ok"
     },
     "YTD": {
-     "value": 25.26,
+     "value": 25.54,
      "start": "2025-12-30",
      "status": "ok"
     },
     "1Y": {
-     "value": 26.18,
-     "start": "2025-12-29",
+     "value": 25.54,
+     "start": "2025-12-30",
      "status": "ok"
     },
     "2Y": {
-     "value": 69.43,
-     "start": "2024-12-27",
+     "value": 69.72,
+     "start": "2024-12-30",
      "status": "ok"
     },
     "5Y": {
-     "value": 78.99,
-     "start": "2021-12-29",
+     "value": 79.29,
+     "start": "2021-12-30",
      "status": "ok"
     },
     "10Y": {
-     "value": 221.98,
+     "value": 222.72,
      "start": "2016-12-22",
      "status": "ok"
     }
