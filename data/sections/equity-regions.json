@@ -4,8 +4,8 @@
  "title": "Equity regions",
  "page": "countries-regions",
  "kind": "funds",
- "generated_at": "2026-12-31T13:29:25Z",
- "as_of": "2026-12-30",
+ "generated_at": "2026-12-31T19:00:06Z",
+ "as_of": "2026-12-31",
  "lookbacks": [
   "1D",
   "1W",
@@ -33,7 +33,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-31T13:29:25Z",
+   "last_success": "2026-12-31T19:00:06Z",
    "returns": {
     "1D": {
      "value": -0.35,
@@ -101,7 +101,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-31T13:29:25Z",
+   "last_success": "2026-12-31T19:00:06Z",
    "returns": {
     "1D": {
      "value": 0.18,
@@ -169,7 +169,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-31T13:29:25Z",
+   "last_success": "2026-12-31T19:00:06Z",
    "returns": {
     "1D": {
      "value": 0.2,
@@ -237,7 +237,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-31T13:29:25Z",
+   "last_success": "2026-12-31T19:00:06Z",
    "returns": {
     "1D": {
      "value": 0.59,
@@ -305,7 +305,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-31T13:29:25Z",
+   "last_success": "2026-12-31T19:00:06Z",
    "returns": {
     "1D": {
      "value": 0.21,
@@ -373,7 +373,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-31T13:29:25Z",
+   "last_success": "2026-12-31T19:00:06Z",
    "returns": {
     "1D": {
      "value": 0.72,
@@ -441,7 +441,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-31T13:29:25Z",
+   "last_success": "2026-12-31T19:00:06Z",
    "returns": {
     "1D": {
      "value": -0.43,
@@ -510,58 +510,58 @@
    "hedged": false,
    "fund_name": "Amundi MSCI Em Latin America UCITS ETF-C EUR",
    "first_close": "2011-04-28",
-   "last_close": "2026-12-30",
+   "last_close": "2026-12-31",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2026-12-31T13:29:25Z",
+   "last_success": "2026-12-31T19:00:06Z",
    "returns": {
     "1D": {
-     "value": -0.07,
-     "start": "2026-12-29",
+     "value": -0.32,
+     "start": "2026-12-30",
      "status": "ok"
     },
     "1W": {
-     "value": 0.22,
-     "start": "2026-12-23",
+     "value": 0.27,
+     "start": "2026-12-24",
      "status": "ok"
     },
     "1M": {
-     "value": -2.23,
+     "value": -2.54,
      "start": "2026-11-30",
      "status": "ok"
     },
     "3M": {
-     "value": -5.68,
+     "value": -5.99,
      "start": "2026-09-30",
      "status": "ok"
     },
     "6M": {
-     "value": -1.66,
+     "value": -1.97,
      "start": "2026-06-30",
      "status": "ok"
     },
     "YTD": {
-     "value": 11.64,
+     "value": 11.28,
      "start": "2025-12-31",
      "status": "ok"
     },
     "1Y": {
-     "value": 10.9,
-     "start": "2025-12-30",
+     "value": 11.28,
+     "start": "2025-12-31",
      "status": "ok"
     },
     "2Y": {
-     "value": 52.54,
-     "start": "2024-12-30",
+     "value": 52.66,
+     "start": "2024-12-31",
      "status": "ok"
     },
     "5Y": {
-     "value": 77.18,
-     "start": "2021-12-30",
+     "value": 76.3,
+     "start": "2021-12-31",
      "status": "ok"
     },
     "10Y": {
-     "value": 71.73,
+     "value": 71.18,
      "start": "2016-12-30",
      "status": "ok"
     }
