@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T03:09:24Z",
+ "generated_at": "2027-01-01T13:58:17Z",
  "run": {
-  "workflow": "markets",
-  "run_id": 53080232209,
-  "run_url": "https://github.com/vlaranjo/vasconomics-dashboard-data/actions/runs/53080232209",
-  "started_at": "2027-01-01T03:09:24Z",
-  "finished_at": "2027-01-01T03:09:24Z"
+  "workflow": "volatility",
+  "run_id": 53148352688,
+  "run_url": "https://github.com/vlaranjo/vasconomics-dashboard-data/actions/runs/53148352688",
+  "started_at": "2027-01-01T13:58:17Z",
+  "finished_at": "2027-01-01T13:58:47Z"
  },
  "sources": {
   "yahoo_markets": {
@@ -122,15 +122,17 @@
    "warnings": []
   },
   "volatility": {
-   "last_attempt": "2027-01-01T00:56:23Z",
-   "last_success": "2027-01-01T00:56:23Z",
-   "ok": true,
+   "last_attempt": "2027-01-01T13:58:17Z",
+   "last_success": "2027-01-01T13:58:17Z",
+   "ok": false,
    "expected_cadence_hours": 24,
    "stale": false,
-   "items_ok": 4,
+   "items_ok": 3,
    "items_total": 4,
-   "failed": []
+   "failed": [
+    "VX: newest settlement 2026-12-31 is older than the published 2027-01-01 (kept as published)"
+   ]
   }
  },
- "heartbeat": "2027-01-01T03:09:24Z"
+ "heartbeat": "2027-01-01T13:58:17Z"
 }
