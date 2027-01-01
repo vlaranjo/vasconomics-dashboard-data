@@ -3,7 +3,7 @@
  "page": "us-sectors",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2027-01-01T03:09:24Z",
+ "generated_at": "2027-01-01T13:57:38Z",
  "as_of": "2026-12-30",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-30",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2027-01-01T03:09:24Z",
+     "last_success": "2027-01-01T13:57:38Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
