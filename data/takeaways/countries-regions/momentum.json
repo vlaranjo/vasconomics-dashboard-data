@@ -3,8 +3,8 @@
  "page": "countries-regions",
  "topic": "momentum",
  "job": "markets",
- "generated_at": "2027-01-01T13:57:38Z",
- "as_of": "2026-12-25",
+ "generated_at": "2027-01-01T19:02:13Z",
+ "as_of": "2027-01-01",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "momentum",
      "label": "Momentum",
-     "as_of": "2026-12-25",
+     "as_of": "2027-01-01",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2027-01-01T13:57:38Z",
+     "last_success": "2027-01-01T19:02:13Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -88,16 +88,16 @@
       }
      ],
      "facts": {
-      "week": "2026-12-25",
+      "week": "2027-01-01",
       "benchmark": "MSCI ACWI",
       "leading": [
        {
         "id": "eunk",
         "label": "MSCI Europe",
         "quadrant": "Leading",
-        "x": 100.5615,
-        "y": 108.4236,
-        "distance": 8.4423,
+        "x": 100.7537,
+        "y": 107.654,
+        "distance": 7.691,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -110,9 +110,9 @@
         "id": "sxr1",
         "label": "MSCI Pacific ex Japan",
         "quadrant": "Leading",
-        "x": 100.7034,
-        "y": 106.5944,
-        "distance": 6.6318,
+        "x": 100.4631,
+        "y": 103.5473,
+        "distance": 3.5774,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -146,10 +146,10 @@
     {
      "id": "momentum",
      "label": "Momentum",
-     "as_of": "2026-12-25",
+     "as_of": "2027-01-01",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2027-01-01T13:57:38Z",
+     "last_success": "2027-01-01T19:02:13Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -160,22 +160,25 @@
          "t": "Leading, furthest from the centre: "
         },
         {
-         "name": "MSCI India",
+         "name": "MSCI Saudi Arabia",
          "ref": {
           "k": "mom",
           "chart": "equity-countries",
-          "id": "qdv5"
+          "id": "iuss"
          }
+        },
+        {
+         "t": " (moved up from Improving)"
         },
         {
          "t": ", "
         },
         {
-         "name": "MSCI Australia",
+         "name": "MSCI India",
          "ref": {
           "k": "mom",
           "chart": "equity-countries",
-          "id": "saus"
+          "id": "qdv5"
          }
         },
         {
@@ -193,7 +196,7 @@
          "t": "."
         }
        ],
-       "text": "Leading, furthest from the centre: MSCI India, MSCI Australia, FTSE 100."
+       "text": "Leading, furthest from the centre: MSCI Saudi Arabia (moved up from Improving), MSCI India, FTSE 100."
       }
      ],
      "notes": [
@@ -245,16 +248,31 @@
       }
      ],
      "facts": {
-      "week": "2026-12-25",
+      "week": "2027-01-01",
       "benchmark": "MSCI ACWI",
       "leading": [
+       {
+        "id": "iuss",
+        "label": "MSCI Saudi Arabia",
+        "quadrant": "Leading",
+        "x": 100.037,
+        "y": 120.677,
+        "distance": 20.677,
+        "prev_quadrant": "Improving",
+        "moved_up": true,
+        "ref": {
+         "k": "mom",
+         "chart": "equity-countries",
+         "id": "iuss"
+        }
+       },
        {
         "id": "qdv5",
         "label": "MSCI India",
         "quadrant": "Leading",
-        "x": 106.7105,
-        "y": 112.0568,
-        "distance": 13.7985,
+        "x": 107.7268,
+        "y": 110.8403,
+        "distance": 13.3122,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -264,27 +282,12 @@
         }
        },
        {
-        "id": "saus",
-        "label": "MSCI Australia",
-        "quadrant": "Leading",
-        "x": 101.2494,
-        "y": 112.6209,
-        "distance": 12.6826,
-        "prev_quadrant": "Leading",
-        "moved_up": false,
-        "ref": {
-         "k": "mom",
-         "chart": "equity-countries",
-         "id": "saus"
-        }
-       },
-       {
         "id": "sxrw",
         "label": "FTSE 100",
         "quadrant": "Leading",
-        "x": 102.4971,
-        "y": 111.7328,
-        "distance": 11.9956,
+        "x": 102.4617,
+        "y": 109.0526,
+        "distance": 9.3813,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {

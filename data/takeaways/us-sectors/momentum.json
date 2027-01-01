@@ -3,8 +3,8 @@
  "page": "us-sectors",
  "topic": "momentum",
  "job": "markets",
- "generated_at": "2027-01-01T13:57:38Z",
- "as_of": "2026-12-25",
+ "generated_at": "2027-01-01T19:02:13Z",
+ "as_of": "2027-01-01",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "momentum",
      "label": "Momentum",
-     "as_of": "2026-12-25",
+     "as_of": "2027-01-01",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2027-01-01T13:57:38Z",
+     "last_success": "2027-01-01T19:02:13Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -39,17 +39,6 @@
          "t": ", "
         },
         {
-         "name": "Materials",
-         "ref": {
-          "k": "mom",
-          "chart": "us-sectors",
-          "id": "2b7b"
-         }
-        },
-        {
-         "t": ", "
-        },
-        {
          "name": "Cons. Staples",
          "ref": {
           "k": "mom",
@@ -58,10 +47,21 @@
          }
         },
         {
+         "t": ", "
+        },
+        {
+         "name": "Cons. Discretionary",
+         "ref": {
+          "k": "mom",
+          "chart": "us-sectors",
+          "id": "qdvk"
+         }
+        },
+        {
          "t": "."
         }
        ],
-       "text": "Leading, furthest from the centre: Health Care, Materials, Cons. Staples."
+       "text": "Leading, furthest from the centre: Health Care, Cons. Staples, Cons. Discretionary."
       }
      ],
      "notes": [
@@ -76,16 +76,16 @@
       }
      ],
      "facts": {
-      "week": "2026-12-25",
+      "week": "2027-01-01",
       "benchmark": "S&P 500",
       "leading": [
        {
         "id": "qdvg",
         "label": "Health Care",
         "quadrant": "Leading",
-        "x": 109.4156,
-        "y": 114.1804,
-        "distance": 17.0217,
+        "x": 109.2553,
+        "y": 109.0805,
+        "distance": 12.966,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -95,33 +95,33 @@
         }
        },
        {
-        "id": "2b7b",
-        "label": "Materials",
-        "quadrant": "Leading",
-        "x": 102.0571,
-        "y": 113.2588,
-        "distance": 13.4174,
-        "prev_quadrant": "Leading",
-        "moved_up": false,
-        "ref": {
-         "k": "mom",
-         "chart": "us-sectors",
-         "id": "2b7b"
-        }
-       },
-       {
         "id": "2b7d",
         "label": "Cons. Staples",
         "quadrant": "Leading",
-        "x": 108.2094,
-        "y": 110.5881,
-        "distance": 13.3978,
+        "x": 108.4069,
+        "y": 108.7248,
+        "distance": 12.116,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
          "k": "mom",
          "chart": "us-sectors",
          "id": "2b7d"
+        }
+       },
+       {
+        "id": "qdvk",
+        "label": "Cons. Discretionary",
+        "quadrant": "Leading",
+        "x": 104.3337,
+        "y": 109.8748,
+        "distance": 10.7839,
+        "prev_quadrant": "Leading",
+        "moved_up": false,
+        "ref": {
+         "k": "mom",
+         "chart": "us-sectors",
+         "id": "qdvk"
         }
        }
       ],

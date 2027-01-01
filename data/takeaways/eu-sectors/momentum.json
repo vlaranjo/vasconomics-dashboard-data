@@ -3,8 +3,8 @@
  "page": "eu-sectors",
  "topic": "momentum",
  "job": "markets",
- "generated_at": "2027-01-01T13:57:38Z",
- "as_of": "2026-12-25",
+ "generated_at": "2027-01-01T19:02:13Z",
+ "as_of": "2027-01-01",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,10 +14,10 @@
     {
      "id": "momentum",
      "label": "Momentum",
-     "as_of": "2026-12-25",
+     "as_of": "2027-01-01",
      "as_of_from": null,
      "as_of_kind": "week",
-     "last_success": "2027-01-01T13:57:38Z",
+     "last_success": "2027-01-01T19:02:13Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
@@ -76,16 +76,16 @@
       }
      ],
      "facts": {
-      "week": "2026-12-25",
+      "week": "2027-01-01",
       "benchmark": "MSCI Europe",
       "leading": [
        {
         "id": "sttx",
         "label": "Communications",
         "quadrant": "Leading",
-        "x": 103.1475,
-        "y": 127.8921,
-        "distance": 28.0691,
+        "x": 103.7584,
+        "y": 132.7168,
+        "distance": 32.932,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -98,9 +98,9 @@
         "id": "stwx",
         "label": "Health Care",
         "quadrant": "Leading",
-        "x": 107.1949,
-        "y": 111.0361,
-        "distance": 13.1743,
+        "x": 107.3045,
+        "y": 109.3115,
+        "distance": 11.8347,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
@@ -113,9 +113,9 @@
         "id": "stsx",
         "label": "Cons. Staples",
         "quadrant": "Leading",
-        "x": 106.3552,
-        "y": 108.4767,
-        "distance": 10.5945,
+        "x": 106.0195,
+        "y": 105.6501,
+        "distance": 8.2558,
         "prev_quadrant": "Leading",
         "moved_up": false,
         "ref": {
