@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T00:57:32Z",
+ "generated_at": "2027-01-01T03:09:24Z",
  "run": {
   "workflow": "markets",
-  "run_id": 53065661682,
-  "run_url": "https://github.com/vlaranjo/vasconomics-dashboard-data/actions/runs/53065661682",
-  "started_at": "2027-01-01T00:57:32Z",
-  "finished_at": "2027-01-01T00:57:32Z"
+  "run_id": 53080232209,
+  "run_url": "https://github.com/vlaranjo/vasconomics-dashboard-data/actions/runs/53080232209",
+  "started_at": "2027-01-01T03:09:24Z",
+  "finished_at": "2027-01-01T03:09:24Z"
  },
  "sources": {
   "yahoo_markets": {
-   "last_attempt": "2027-01-01T00:57:32Z",
-   "last_success": "2027-01-01T00:57:32Z",
+   "last_attempt": "2027-01-01T03:09:24Z",
+   "last_success": "2027-01-01T03:09:24Z",
    "ok": false,
    "expected_cadence_hours": 24,
    "stale": true,
@@ -132,5 +132,5 @@
    "failed": []
   }
  },
- "heartbeat": "2027-01-01T00:57:32Z"
+ "heartbeat": "2027-01-01T03:09:24Z"
 }
