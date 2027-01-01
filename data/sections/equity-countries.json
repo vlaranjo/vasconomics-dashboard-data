@@ -4,7 +4,7 @@
  "title": "Equity countries",
  "page": "countries-regions",
  "kind": "funds",
- "generated_at": "2027-01-01T19:02:13Z",
+ "generated_at": "2027-01-01T22:54:39Z",
  "as_of": "2026-12-30",
  "lookbacks": [
   "1D",
@@ -33,7 +33,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": 0.24,
@@ -101,7 +101,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": 0.15,
@@ -177,7 +177,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": 0.26,
@@ -245,7 +245,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": 0.28,
@@ -317,7 +317,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": 0.59,
@@ -385,7 +385,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": -0.11,
@@ -453,7 +453,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": 1.62,
@@ -521,7 +521,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": -0.81,
@@ -593,7 +593,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": 0.23,
@@ -665,7 +665,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": 0.42,
@@ -737,7 +737,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": 0.3,
@@ -805,7 +805,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": 0.26,
@@ -873,7 +873,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": 0.08,
@@ -945,7 +945,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": 0.72,
@@ -1017,7 +1017,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": -0.51,
@@ -1085,7 +1085,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": 0.92,

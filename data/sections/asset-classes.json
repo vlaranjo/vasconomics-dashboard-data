@@ -4,7 +4,7 @@
  "title": "Asset classes",
  "page": "asset-classes",
  "kind": "funds",
- "generated_at": "2027-01-01T19:02:13Z",
+ "generated_at": "2027-01-01T22:54:39Z",
  "as_of": "2026-12-31",
  "lookbacks": [
   "1D",
@@ -33,7 +33,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": -0.35,
@@ -101,7 +101,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": -0.09,
@@ -173,7 +173,7 @@
    "last_close": "2026-12-31",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": -0.77,
@@ -241,7 +241,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": -1.31,
@@ -314,7 +314,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": -0.88,
@@ -382,7 +382,7 @@
    "last_close": "2026-12-31",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T19:02:13Z",
+   "last_success": "2027-01-01T22:54:39Z",
    "returns": {
     "1D": {
      "value": -0.03,

@@ -3,7 +3,7 @@
  "page": "fixed-income",
  "topic": "performance",
  "job": "markets",
- "generated_at": "2027-01-01T19:02:13Z",
+ "generated_at": "2027-01-01T22:54:39Z",
  "as_of": "2026-12-31",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-31",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2027-01-01T19:02:13Z",
+     "last_success": "2027-01-01T22:54:39Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
