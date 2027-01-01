@@ -3,8 +3,8 @@
  "page": "fx",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2026-12-31T22:51:46Z",
- "as_of": "2026-12-30",
+ "generated_at": "2027-01-01T00:57:32Z",
+ "as_of": "2026-12-31",
  "stale": false,
  "stale_reason": null,
  "blocks": [
@@ -14,21 +14,78 @@
     {
      "id": "technicals",
      "label": "Technicals",
-     "as_of": "2026-12-30",
+     "as_of": "2026-12-31",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2026-12-31T22:51:46Z",
+     "last_success": "2027-01-01T00:57:32Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
       {
-       "key": "none",
+       "key": "overbought",
        "parts": [
         {
-         "t": "No exchange rate has an RSI above 70 or below 30."
+         "t": "Overbought (RSI above 70): none."
         }
        ],
-       "text": "No exchange rate has an RSI above 70 or below 30."
+       "text": "Overbought (RSI above 70): none."
+      },
+      {
+       "key": "oversold",
+       "parts": [
+        {
+         "t": "Oversold (RSI below 30): "
+        },
+        {
+         "name": "EURUSD",
+         "ref": {
+          "k": "row",
+          "section": "fx",
+          "id": "eurusd"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "28.4",
+         "value": 28.4,
+         "src": {
+          "k": "rsi",
+          "section": "fx",
+          "id": "eurusd"
+         },
+         "tone": null
+        },
+        {
+         "t": ", "
+        },
+        {
+         "name": "EURCAD",
+         "ref": {
+          "k": "row",
+          "section": "fx",
+          "id": "eurcad"
+         }
+        },
+        {
+         "t": " "
+        },
+        {
+         "num": "28.9",
+         "value": 28.9,
+         "src": {
+          "k": "rsi",
+          "section": "fx",
+          "id": "eurcad"
+         },
+         "tone": null
+        },
+        {
+         "t": "."
+        }
+       ],
+       "text": "Oversold (RSI below 30): EURUSD 28.4, EURCAD 28.9."
       }
      ],
      "notes": [
@@ -46,7 +103,28 @@
       "rsi_period": 14,
       "overbought": [],
       "more_overbought": 0,
-      "oversold": [],
+      "oversold": [
+       {
+        "id": "eurusd",
+        "label": "EURUSD",
+        "rsi": 28.4,
+        "ref": {
+         "k": "row",
+         "section": "fx",
+         "id": "eurusd"
+        }
+       },
+       {
+        "id": "eurcad",
+        "label": "EURCAD",
+        "rsi": 28.9,
+        "ref": {
+         "k": "row",
+         "section": "fx",
+         "id": "eurcad"
+        }
+       }
+      ],
       "more_oversold": 0,
       "n": 18,
       "excluded": []
