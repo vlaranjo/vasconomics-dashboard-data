@@ -3,7 +3,7 @@
  "page": "us-sectors",
  "topic": "technicals",
  "job": "markets",
- "generated_at": "2027-01-02T00:56:57Z",
+ "generated_at": "2027-01-02T02:53:32Z",
  "as_of": "2026-12-30",
  "stale": false,
  "stale_reason": null,
@@ -17,7 +17,7 @@
      "as_of": "2026-12-30",
      "as_of_from": null,
      "as_of_kind": "date",
-     "last_success": "2027-01-02T00:56:57Z",
+     "last_success": "2027-01-02T02:53:32Z",
      "stale": false,
      "stale_reason": null,
      "lines": [
