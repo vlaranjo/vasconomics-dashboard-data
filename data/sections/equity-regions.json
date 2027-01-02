@@ -4,7 +4,7 @@
  "title": "Equity regions",
  "page": "countries-regions",
  "kind": "funds",
- "generated_at": "2027-01-01T22:54:39Z",
+ "generated_at": "2027-01-02T00:56:57Z",
  "as_of": "2026-12-31",
  "lookbacks": [
   "1D",
@@ -33,7 +33,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T22:54:39Z",
+   "last_success": "2027-01-02T00:56:57Z",
    "returns": {
     "1D": {
      "value": -0.35,
@@ -101,7 +101,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T22:54:39Z",
+   "last_success": "2027-01-02T00:56:57Z",
    "returns": {
     "1D": {
      "value": 0.18,
@@ -169,7 +169,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T22:54:39Z",
+   "last_success": "2027-01-02T00:56:57Z",
    "returns": {
     "1D": {
      "value": 0.2,
@@ -237,7 +237,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T22:54:39Z",
+   "last_success": "2027-01-02T00:56:57Z",
    "returns": {
     "1D": {
      "value": 0.59,
@@ -305,7 +305,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T22:54:39Z",
+   "last_success": "2027-01-02T00:56:57Z",
    "returns": {
     "1D": {
      "value": 0.21,
@@ -373,7 +373,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T22:54:39Z",
+   "last_success": "2027-01-02T00:56:57Z",
    "returns": {
     "1D": {
      "value": 0.72,
@@ -441,7 +441,7 @@
    "last_close": "2026-12-30",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T22:54:39Z",
+   "last_success": "2027-01-02T00:56:57Z",
    "returns": {
     "1D": {
      "value": -0.43,
@@ -513,7 +513,7 @@
    "last_close": "2026-12-31",
    "stale": false,
    "stale_reason": null,
-   "last_success": "2027-01-01T22:54:39Z",
+   "last_success": "2027-01-02T00:56:57Z",
    "returns": {
     "1D": {
      "value": -0.32,
